@@ -11,3 +11,5 @@ Daily geopolitics YouTube Shorts and Instagram Reels, made automatically. You ap
 - `.github/workflows/`: topics issue, production, and your replies (post / redo / skip)
 
 Run locally: `pipeline/produce.sh <episode-id>` (needs Node 20, Python 3, ffmpeg, Chrome).
+
+Credits: Earth imagery NASA Blue Marble / Black Marble / GIBS (cloud and night textures via three-globe, MIT). Flags: flag-icons (MIT).

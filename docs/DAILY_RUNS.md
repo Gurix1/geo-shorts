@@ -27,5 +27,8 @@ push to `main`, stop. Never post anything yourself: posting only happens when th
      hook style. Follow the style section in `docs/SPEC.md` closely; it changes the voice, structure and visuals.
    - Write `episodes/<id>/spec.json` following `docs/SPEC.md`. Validate: it parses as JSON, and every `say` phrase
      appears word-for-word in the script (ignoring [tags] and punctuation).
+   - **Fact-check pass (separate from writing):** after the spec is done, go through the script line by line as a sceptical editor.
+     Open the source page for each number, date, superlative and causal claim and confirm it says that. For anything surprising,
+     find a second independent source. Fix or cut what you can't confirm, then fill in `facts`. Never keep a claim from memory alone.
 3. Run `python3 pipeline/check_spec.py episodes/<id>` for each and fix everything it lists. Then commit all new specs in one commit "<ids>: specs" (and `git rm` any handled `redo.json`), push.
    The `produce` Action builds each video in parallel and posts a preview on its issue.

@@ -8,7 +8,7 @@ tl = json.load(open(f"{ep}/timeline.json"))
 base = cv2.imread(os.path.join(os.path.dirname(__file__), "..", "kit", "assets", "earth.jpg"))
 BH, BW = base.shape[:2]
 regions = []
-for b in tl["beats"]:
+for b in tl.get("cams") or tl["beats"]:
     c = b["cam"]
     if c["alt"] > 2.35: continue
     half = max(3.5, min(16.0, (c["alt"] - 1) * 14 + 3))   # about the visible ground at this distance, plus margin

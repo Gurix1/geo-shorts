@@ -1,7 +1,7 @@
 {
   "id": "test-bases",
   "title": "America's Net",
-  "script": "[intrigued] Look at this map. Every red dot... is an American military base. [short pause] And not one of them is in America. ...",
+  "script": "[intrigued] Look at this map. Every red dot... is an American military base. And not one of them is in America. The U.S. runs around seven hundred and fifty bases abroad, in about eighty countries. Russia? A few dozen. China? Officially... one. It started in 1945. America won the war... and then it just stayed. Germany. Japan. Korea. Today, Japan hosts more U.S. troops than any country on Earth. Over fifty thousand. South Korea has Camp Humphreys, America's biggest base overseas. Germany has Ramstein, the bridge between Europe and the Middle East. And then there are the quiet ones. Diego Garcia, a speck in the middle of the Indian Ocean. Djibouti, guarding the mouth of the Red Sea. Al Udeid in Qatar, the biggest U.S. base in the Middle East. Now connect the dots... and there's barely a corner of the planet left out of reach. That's not an army. That's a net. ",
   "markers": [
     {
       "name": "Kadena",
@@ -229,9 +229,10 @@
       "say": "Look at this map",
       "cam": {
         "lat": 24,
-        "lon": 45,
-        "alt": 4.6,
-        "drift": 1.5
+        "lon": 20,
+        "alt": 5.4,
+        "drift": 6,
+        "push": 0.06
       },
       "headline": [
         {
@@ -271,9 +272,6 @@
         "lon": -96,
         "alt": 4.3
       },
-      "outline": [
-        "840"
-      ],
       "headline": [
         {
           "text": "Not one of them",
@@ -286,12 +284,20 @@
           "say": "is in America"
         }
       ],
-      "labels": [
+      "labels": [],
+      "fill": [
         {
-          "text": "United States",
+          "id": "840",
+          "color": "sky",
+          "alpha": 0.3
+        }
+      ],
+      "flags": [
+        {
+          "code": "us",
           "lat": 39,
           "lon": -99,
-          "size": 46
+          "size": 120
         }
       ]
     },
@@ -316,7 +322,18 @@
         "say": "seven hundred and fifty",
         "label": "in about 80 countries",
         "y": 560
-      }
+      },
+      "shots": [
+        {
+          "say": "in about eighty",
+          "cam": {
+            "lat": 20,
+            "lon": 70,
+            "alt": 4.4,
+            "drift": 3
+          }
+        }
+      ]
     },
     {
       "say": "Russia",
@@ -333,21 +350,24 @@
             "label": "U.S.",
             "value": 750,
             "display": "~750",
-            "color": "red"
+            "color": "red",
+            "flag": "us"
           },
           {
             "label": "Russia",
             "value": 30,
             "display": "a few dozen",
             "color": "sky",
-            "say": "A few dozen"
+            "say": "A few dozen",
+            "flag": "ru"
           },
           {
             "label": "China",
             "value": 1,
             "display": "1",
             "color": "sky",
-            "say": "one"
+            "say": "one",
+            "flag": "cn"
           }
         ]
       }
@@ -355,10 +375,10 @@
     {
       "say": "It started in 1945",
       "cam": {
-        "lat": 36,
-        "lon": 72,
-        "alt": 4.6,
-        "drift": 1.5
+        "lat": 34,
+        "lon": 74,
+        "alt": 4.5,
+        "drift": 0
       },
       "headline": [
         {
@@ -385,35 +405,59 @@
           "say": "and then it just stayed"
         }
       ],
-      "labels": [
+      "labels": [],
+      "shots": [
         {
-          "text": "Germany",
-          "lat": 51.2,
-          "lon": 10.4,
-          "size": 52,
+          "say": "America won the war",
+          "cam": {
+            "lat": 36,
+            "lon": 75,
+            "alt": 5.5,
+            "push": 0.03
+          }
+        }
+      ],
+      "fill": [
+        {
+          "id": "276",
           "color": "yellow",
           "say": "Germany"
         },
         {
-          "text": "Japan",
-          "lat": 37.5,
-          "lon": 138.5,
-          "size": 52,
+          "id": "392",
           "color": "yellow",
-          "say": "Japan.",
-          "align": "right",
-          "dx": -16
+          "say": "Japan."
         },
         {
-          "text": "Korea",
-          "lat": 36.5,
-          "lon": 127.8,
-          "size": 52,
+          "id": "410",
           "color": "yellow",
-          "say": "Korea",
-          "align": "right",
-          "dx": -40,
-          "dy": -50
+          "say": "Korea"
+        }
+      ],
+      "flags": [
+        {
+          "code": "de",
+          "marker": "Stuttgart",
+          "size": 110,
+          "dy": -20,
+          "say": "Germany",
+          "dx": 30
+        },
+        {
+          "code": "jp",
+          "marker": "Yokota",
+          "size": 110,
+          "dy": -20,
+          "say": "Japan.",
+          "dx": -34
+        },
+        {
+          "code": "kr",
+          "marker": "Osan",
+          "size": 100,
+          "dx": -70,
+          "dy": 30,
+          "say": "Korea"
         }
       ]
     },
@@ -422,7 +466,7 @@
       "cam": {
         "lat": 33,
         "lon": 133,
-        "alt": 2.0,
+        "alt": 2.15,
         "tilt": 9
       },
       "focus": [
@@ -437,7 +481,8 @@
         {
           "text": "Japan",
           "size": 120,
-          "color": "yellow"
+          "color": "yellow",
+          "flag": "jp"
         },
         {
           "text": "Most U.S. troops of any country",
@@ -485,6 +530,24 @@
           "align": "right",
           "size": 34
         }
+      ],
+      "fill": [
+        {
+          "id": "392",
+          "color": "red",
+          "alpha": 0.22
+        }
+      ],
+      "shots": [
+        {
+          "say": "Over fifty thousand",
+          "cam": {
+            "lat": 31,
+            "lon": 131,
+            "alt": 1.75,
+            "tilt": 9
+          }
+        }
       ]
     },
     {
@@ -509,7 +572,8 @@
         {
           "text": "South Korea",
           "size": 60,
-          "weight": 700
+          "weight": 700,
+          "flag": "kr"
         },
         {
           "text": "Largest U.S. base abroad",
@@ -526,6 +590,13 @@
           "dy": 22,
           "align": "left",
           "size": 44
+        }
+      ],
+      "fill": [
+        {
+          "id": "410",
+          "color": "red",
+          "alpha": 0.22
         }
       ]
     },
@@ -550,7 +621,8 @@
         {
           "text": "Germany",
           "size": 60,
-          "weight": 700
+          "weight": 700,
+          "flag": "de"
         },
         {
           "text": "Europe’s bridge to the Middle East",
@@ -574,6 +646,27 @@
           "dy": -10,
           "align": "left"
         }
+      ],
+      "fill": [
+        {
+          "id": "276",
+          "color": "yellow",
+          "alpha": 0.3
+        }
+      ],
+      "props": [
+        {
+          "icon": "plane",
+          "marker": "Ramstein",
+          "to": {
+            "lat": 25.12,
+            "lon": 51.32
+          },
+          "dur": 2.6,
+          "say": "the bridge",
+          "size": 34,
+          "color": "white"
+        }
       ]
     },
     {
@@ -581,7 +674,8 @@
       "cam": {
         "lat": 6,
         "lon": 60,
-        "alt": 4.0
+        "alt": 4.0,
+        "night": true
       },
       "focus": [
         "Diego Garcia",
@@ -658,7 +752,8 @@
         {
           "text": "Djibouti",
           "size": 120,
-          "color": "yellow"
+          "color": "yellow",
+          "flag": "dj"
         },
         {
           "text": "Guarding the mouth of the Red Sea",
@@ -682,13 +777,28 @@
           "lon": 39.6,
           "color": "sky",
           "say": "Red Sea"
-        },
+        }
+      ],
+      "fill": [
         {
-          "text": "Gulf of Aden",
-          "lat": 12.4,
-          "lon": 48.5,
-          "color": "sky",
-          "size": 38
+          "id": "262",
+          "color": "red",
+          "alpha": 0.3
+        }
+      ],
+      "props": [
+        {
+          "icon": "ship",
+          "lat": 12.2,
+          "lon": 46.5,
+          "to": {
+            "lat": 12.75,
+            "lon": 43.25
+          },
+          "dur": 3.2,
+          "size": 34,
+          "color": "yellow",
+          "say": "guarding"
         }
       ]
     },
@@ -713,7 +823,8 @@
         {
           "text": "Qatar",
           "size": 60,
-          "weight": 700
+          "weight": 700,
+          "flag": "qa"
         },
         {
           "text": "Largest U.S. base in the Middle East",
@@ -742,6 +853,13 @@
           "lat": 23.5,
           "lon": 45.5,
           "color": "sky"
+        }
+      ],
+      "fill": [
+        {
+          "id": "634",
+          "color": "red",
+          "alpha": 0.3
         }
       ]
     },
@@ -831,5 +949,60 @@
     "caption": "Every red dot is a U.S. military base outside America. Around 750 sites, about 80 countries.\n\n#geopolitics #usmilitary #maps #geography #history #worldmap",
     "cover_ms": 2200
   },
-  "_run": 2
+  "_run": 3,
+  "facts": [
+    {
+      "claim": "About 750 U.S. base sites abroad",
+      "value": "750",
+      "source": "https://quincyinst.org/research/drawdown-improving-u-s-and-global-security-through-military-base-closures-abroad/"
+    },
+    {
+      "claim": "In about 80 foreign countries and territories",
+      "value": "80",
+      "source": "https://quincyinst.org/research/drawdown-improving-u-s-and-global-security-through-military-base-closures-abroad/"
+    },
+    {
+      "claim": "Russia has military bases in 9 other countries (a few dozen sites)",
+      "value": "a few dozen",
+      "source": "https://bigthink.com/strange-maps/the-worlds-five-military-empires",
+      "source2": "https://quincyinst.org/research/drawdown-improving-u-s-and-global-security-through-military-base-closures-abroad/"
+    },
+    {
+      "claim": "China has declared one overseas base, in Djibouti",
+      "value": "1",
+      "source": "https://www.brookings.edu/wp-content/uploads/2023/02/FP_20230207_sub_saharan_africa_basing_murphy.pdf"
+    },
+    {
+      "claim": "U.S. forces stayed in Germany, Japan and Korea after World War II ended in 1945",
+      "value": "1945",
+      "source": "https://www.voronoiapp.com/politics/-There-Are-Nearly-170K-US-Troops-Stationed-Overseas-1625"
+    },
+    {
+      "claim": "Japan hosts the most U.S. troops of any country: 54,288 active-duty (Dec 2025)",
+      "value": "50000",
+      "superlative": "most",
+      "source": "https://usafacts.org/articles/where-are-us-military-members-stationed-and-why/"
+    },
+    {
+      "claim": "Camp Humphreys is the largest U.S. base overseas",
+      "value": "",
+      "superlative": "largest",
+      "source": "https://www.pacom.mil/Media/News/Article/1608666/as-largest-oconus-military-base-camp-humphreys-becomes-major-hub-in-south-korea/"
+    },
+    {
+      "claim": "Al Udeid is the largest U.S. base in the Middle East",
+      "value": "",
+      "superlative": "largest",
+      "source": "https://aljazeera.com/news/2021/9/10/infographic-us-military-presence-around-the-world-interactive"
+    }
+  ],
+  "sources": [
+    "https://aljazeera.com/news/2021/9/10/infographic-us-military-presence-around-the-world-interactive",
+    "https://bigthink.com/strange-maps/the-worlds-five-military-empires",
+    "https://quincyinst.org/research/drawdown-improving-u-s-and-global-security-through-military-base-closures-abroad/",
+    "https://usafacts.org/articles/where-are-us-military-members-stationed-and-why/",
+    "https://www.brookings.edu/wp-content/uploads/2023/02/FP_20230207_sub_saharan_africa_basing_murphy.pdf",
+    "https://www.pacom.mil/Media/News/Article/1608666/as-largest-oconus-military-base-camp-humphreys-becomes-major-hub-in-south-korea/",
+    "https://www.voronoiapp.com/politics/-There-Are-Nearly-170K-US-Troops-Stationed-Overseas-1625"
+  ]
 }

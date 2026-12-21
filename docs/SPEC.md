@@ -106,6 +106,28 @@ later beat needs `say`: the **exact words** from the script where it starts (3�
 ```
 Any element with `say` appears on that word; without it, it appears at the beat start.
 
+### Making it lively (use these in every video)
+```json
+"fill":  [{"id": "392", "color": "red", "alpha": 0.25, "say": "Japan"}],                 // colour a country (ISO 3166 numeric code)
+"flags": [{"code": "jp", "marker": "Yokota", "size": 100, "dx": 0, "dy": -20, "say": "Japan"}],  // flag on a pole; lat/lon also works (ISO 2-letter code)
+"headline": [{"text": "Japan", "flag": "jp"}],                                           // flag beside a headline; also "flag" in `compare` rows
+"shots": [{"say": "over fifty thousand", "cam": {"lat": 31, "lon": 131, "alt": 1.75, "tilt": 9}}],   // extra camera moves inside a beat
+"cam":   {"push": 0.018, "night": true}                                                  // push = slow zoom-in speed (default on); night = city lights (alt > 3.7)
+```
+- Something new on screen every 2-3 s, a new camera move at least every 5 s. Leave 2 s or more between camera moves.
+- When a country is named: colour it and/or show its flag. When something travels (oil, ships, planes, troops, gas): move a `prop` along the route.
+- `night` suits secret, energy, economy or "while the world sleeps" moments. At most 1-2 beats per video.
+- **Never `fill` or `outline`** a country with disputed borders (India, China, Pakistan, Russia, Ukraine, Israel, Taiwan and others: the check
+  blocks them). Use a flag or marker instead.
+- Shorts get word-by-word captions automatically at about y 1420. Keep the key place in the middle third of the frame, not behind them.
+
+### Facts (the fact-check)
+```json
+"facts": [{"claim": "Japan hosts the most U.S. troops of any country: 54,288 (Dec 2025)", "value": "50000", "source": "https://…", "source2": "https://… (optional)"}]
+```
+One entry for every number, date and "biggest / first / only" in the script or on screen, each with the page where you read it.
+Shorts at least 4, long videos at least 12, from at least 3 different sites.
+
 ### Panels (both formats; they dim the globe behind them)
 ```json
 "card":     {"kicker": "Part 2", "text": "Why Hormuz matters", "sub": "one line", "source": "optional credit", "say": "…"},
