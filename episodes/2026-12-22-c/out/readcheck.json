@@ -4,9 +4,9 @@
   "aspects": {
     "9:16": {
       "passed": true,
-      "duration": 76.59,
-      "minPixelStd": 47.9,
-      "maxMotionDiff": 41.5,
+      "duration": 69.23,
+      "minPixelStd": 39.16,
+      "maxMotionDiff": 52.42,
       "issues": []
     }
   }
