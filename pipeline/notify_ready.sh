@@ -30,6 +30,13 @@ Text check: $QA ${WARN:+
 Timing: $WARN}
 
 Reply **post** to publish to YouTube + Instagram · **redo: your notes** to remake · **skip** to drop today."
-if [ -z "$ISSUE" ]; then echo "test build: no issue to notify. Video is in release ep-$ID"; exit 0; fi
+for l in episode ready posted; do gh label create "$l" --force >/dev/null 2>&1 || true; done
+if [ -z "$ISSUE" ]; then  # test build: open its own approval issue (uploads of test-* are always private)
+  gh issue create --title "🧪 Test video: $ID" --label episode --label ready --body "$BODY
+
+_Test: posting uploads it to YouTube as **private**, so only you can see it._
+
+<!-- ep:$ID -->"; exit 0
+fi
 gh issue comment "$ISSUE" --body "$BODY"
 gh issue edit "$ISSUE" --add-label ready

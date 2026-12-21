@@ -32,15 +32,15 @@ const sc=new THREE.Scene();sc.background=new THREE.Color("#050b17");const cam=ne
 const tex=await new THREE.TextureLoader().loadAsync("assets/earth.jpg");tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=Math.min(8,rd.capabilities.getMaxAnisotropy());
 const gmat=new THREE.ShaderMaterial({uniforms:{map:{value:tex},sun:{value:new THREE.Vector3()}},
  vertexShader:"varying vec2 vUv;varying vec3 vN;varying vec3 vW;void main(){vUv=uv;vN=normalize(mat3(modelMatrix)*normal);vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}",
- fragmentShader:"uniform sampler2D map;uniform vec3 sun;varying vec2 vUv;varying vec3 vN;varying vec3 vW;void main(){vec4 c=texture2D(map,vUv);vec3 col=c.rgb;vec3 V=normalize(cameraPosition-vW);float d=max(dot(vN,sun),0.);float lit=.82+.34*d;float sea=smoothstep(.02,.12,col.b-max(col.r,col.g));vec3 Hh=normalize(sun+V);float spec=pow(max(dot(vN,Hh),0.),60.)*.35*sea;float rim=pow(1.-max(dot(vN,V),0.),2.6);col=col*lit+vec3(.85,.9,1.)*spec;col=mix(col,vec3(.004,.012,.035),rim*.6);gl_FragColor=vec4(pow(col,vec3(1./2.2)),1.);}"});
+ fragmentShader:"uniform sampler2D map;uniform vec3 sun;varying vec2 vUv;varying vec3 vN;varying vec3 vW;void main(){vec4 c=texture2D(map,vUv);vec3 col=c.rgb;vec3 V=normalize(cameraPosition-vW);float d=max(dot(vN,sun),0.);float lit=.82+.34*d;float sea=smoothstep(.02,.12,col.b-max(col.r,col.g));vec3 Hh=normalize(sun+V);float sp=max(dot(vN,Hh),0.);sp*=sp;sp*=sp;sp*=sp;sp*=sp;sp*=sp;sp*=sp;float spec=sp*.35*sea;float rm=1.-max(dot(vN,V),0.);float rim=rm*rm*sqrt(rm);col=col*lit+vec3(.85,.9,1.)*spec;col=mix(col,vec3(.004,.012,.035),rim*.6);gl_FragColor=vec4(pow(col,vec3(1./2.2)),1.);}"});
 const globeMesh=new THREE.Mesh(new THREE.SphereGeometry(1,192,128),gmat);sc.add(globeMesh);
 // sharp close-up patches (pipeline/hires.py): sphere segments just above the globe, feathered edges
 const patchMats=[];
 for(const pt of TL.patches||[]){try{const tx=await new THREE.TextureLoader().loadAsync(pt.file);tx.colorSpace=THREE.SRGBColorSpace;tx.anisotropy=Math.min(8,rd.capabilities.getMaxAnisotropy());
- const m=gmat.clone();m.uniforms={map:{value:tx},sun:gmat.uniforms.sun};m.transparent=true;m.depthWrite=false;
- m.fragmentShader=gmat.fragmentShader.replace("gl_FragColor=vec4(pow(col,vec3(1./2.2)),1.);","float e=min(min(vUv.x,1.-vUv.x),min(vUv.y,1.-vUv.y));gl_FragColor=vec4(pow(col,vec3(1./2.2)),smoothstep(0.,.14,e));");
+ const m=gmat.clone();m.uniforms={map:{value:tx},sun:gmat.uniforms.sun,op:{value:1}};m.transparent=true;m.depthWrite=false;
+ m.fragmentShader=gmat.fragmentShader.replace("gl_FragColor=vec4(pow(col,vec3(1./2.2)),1.);","float e=min(min(vUv.x,1.-vUv.x),min(vUv.y,1.-vUv.y));gl_FragColor=vec4(pow(col,vec3(1./2.2)),op*smoothstep(0.,.14,e));").replace("uniform vec3 sun;","uniform vec3 sun;uniform float op;");
  const g=new THREE.SphereGeometry(1.0005,96,96,Math.PI+pt.lon0*R,(pt.lon1-pt.lon0)*R,Math.PI/2-pt.lat1*R,(pt.lat1-pt.lat0)*R);
- const mesh=new THREE.Mesh(g,m);mesh.renderOrder=1;sc.add(mesh);patchMats.push(m);}catch(e){console.log("patch failed",pt.file);}}
+ const mesh=new THREE.Mesh(g,m);mesh.renderOrder=1;sc.add(mesh);patchMats.push(mesh);}catch(e){console.log("patch failed",pt.file);}}
 const shell=(fs,side,blend,r)=>{const m=new THREE.Mesh(new THREE.SphereGeometry(r,128,96),new THREE.ShaderMaterial({vertexShader:"varying vec3 vN;varying vec3 vV;void main(){vec4 w=modelMatrix*vec4(position,1.);vN=normalize(mat3(modelMatrix)*normal);vV=normalize(cameraPosition-w.xyz);gl_Position=projectionMatrix*viewMatrix*w;}",fragmentShader:fs,side,blending:blend,transparent:true,depthWrite:false}));sc.add(m);};
 // atmosphere and limb darkening are drawn in 2D (see globeFX) — far cheaper than shader shells on CPU rendering
 {const rng=createRng(7),p=[];for(let i=0;i<1800;i++){const u=rng()*2-1,a=rng()*Math.PI*2,r=60;p.push(Math.sqrt(1-u*u)*Math.cos(a)*r,u*r,Math.sqrt(1-u*u)*Math.sin(a)*r);}
@@ -147,13 +147,16 @@ function drawTimeline(c,a,t){dim(a,.84);if(c.title)text(c.title,MX,PORTRAIT?300:
 function drawList(c,a,t){dim(a,.82);if(c.title)text(c.title,MX,PORTRAIT?300:170,{size:fit(c.title,PORTRAIT?72:64,800,W-2*MX),weight:800,color:col(c.titleColor||"yellow"),alpha:a});
  let y=PORTRAIT?470:300;const size=PORTRAIT?56:48;for(const it of c.items){const ia=a*P(t,it.at,it.at+.35,Easing.easeOutCubic);if(ia>0){text(it.icon||"•",MX,y,{size,weight:900,color:col(it.color||"yellow"),alpha:ia});
   let yy=y;for(const l of wrap(it.text,size,700,W-2*MX-80)){text(l,MX+70,yy,{size,weight:700,color:"#fff",alpha:ia});yy+=size*1.15;}y=yy+(PORTRAIT?36:24);}else y+=size*1.15+(PORTRAIT?36:24);}}
+// ---------- fast capture: flatten globe + overlay into one JPEG (used by pipeline/render.mjs)
+window.grabFrame=(t,q=.96)=>{const o=window._gc||(window._gc=Object.assign(document.createElement("canvas"),{width:st.canvas.width,height:st.canvas.height}));const x=o.getContext("2d",{alpha:false});window.seekTo(t);x.drawImage(rd.domElement,0,0,o.width,o.height);x.drawImage(st.canvas,0,0);return o.toDataURL("image/jpeg",q).slice(23);};
 // ---------- frame
-function globeFX(){const c=new THREE.Vector3(0,0,0).project(cam),cx=(c.x+1)/2*W,cy=(1-c.y)/2*H;const e=new THREE.Vector3().copy(cam.up).cross(cam.position).normalize();
+function globeFX(k=1){const c=new THREE.Vector3(0,0,0).project(cam),cx=(c.x+1)/2*W,cy=(1-c.y)/2*H;const e=new THREE.Vector3().copy(cam.up).cross(cam.position).normalize();
  const d=cam.position.length(),rw=Math.asin(Math.min(1,1/d));const edge=cam.position.clone().multiplyScalar(-1).normalize().applyAxisAngle(cam.up.clone().cross(cam.position).normalize(),0);
- const ang=Math.atan(Math.tan(rw)/Math.tan(20*R))*H/2;if(!isFinite(ang)||ang>H*3)return;ctx.save();ctx.globalCompositeOperation="lighter";const g=ctx.createRadialGradient(cx,cy,ang*.965,cx,cy,ang*1.14);g.addColorStop(0,"rgba(90,160,255,0)");g.addColorStop(.12,"rgba(100,170,255,.42)");g.addColorStop(.4,"rgba(60,130,255,.16)");g.addColorStop(1,"rgba(40,100,255,0)");ctx.fillStyle=g;ctx.beginPath();ctx.arc(cx,cy,ang*1.16,0,7);ctx.fill();ctx.restore();}
+ const ang=Math.atan(Math.tan(rw)/Math.tan(20*R))*H/2;if(!isFinite(ang)||ang>H*3)return;ctx.save();ctx.globalAlpha=k;ctx.globalCompositeOperation="lighter";const g=ctx.createRadialGradient(cx,cy,ang*.965,cx,cy,ang*1.14);g.addColorStop(0,"rgba(90,160,255,0)");g.addColorStop(.12,"rgba(100,170,255,.42)");g.addColorStop(.4,"rgba(60,130,255,.16)");g.addColorStop(1,"rgba(40,100,255,0)");ctx.fillStyle=g;ctx.beginPath();ctx.arc(cx,cy,ang*1.16,0,7);ctx.fill();ctx.restore();}
 function frame(t){
  ctx.setTransform(SS,0,0,SS,0,0);ctx.clearRect(0,0,W,H);
- const {a:alt,i:bi}=camAt(t);const b=beats[bi];rd.render(sc,cam);if(alt>1.25)globeFX();
+ const {a:alt,i:bi}=camAt(t);const b=beats[bi];{const po=smoothstep(2.9,2.45,alt);for(const m of patchMats){m.visible=po>0;m.material.uniforms.op.value=po;}} // too far away for the sharp imagery to show: skip it
+ rd.render(sc,cam);{const gx=smoothstep(2,2.8,alt);if(gx>0)globeFX(gx);} // the glow ring only fits when the whole globe is in view
  if(PORTRAIT){const g1=ctx.createLinearGradient(0,0,0,820);g1.addColorStop(0,"rgba(3,8,18,.86)");g1.addColorStop(.55,"rgba(3,8,18,.45)");g1.addColorStop(1,"rgba(3,8,18,0)");ctx.fillStyle=g1;ctx.fillRect(0,0,W,820);}
  else{const g1=ctx.createLinearGradient(0,0,W*.62,0);g1.addColorStop(0,"rgba(3,8,18,.82)");g1.addColorStop(.6,"rgba(3,8,18,.4)");g1.addColorStop(1,"rgba(3,8,18,0)");ctx.fillStyle=g1;ctx.fillRect(0,0,W*.62,H);}
  const g2=ctx.createLinearGradient(0,H-520,0,H);g2.addColorStop(0,"rgba(3,8,18,0)");g2.addColorStop(1,"rgba(3,8,18,.7)");ctx.fillStyle=g2;ctx.fillRect(0,H-520,W,520);

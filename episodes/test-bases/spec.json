@@ -809,7 +809,7 @@
   },
   "youtube": {
     "title": "Why America Has 750 Bases Abroad",
-    "description": "test",
+    "description": "Test upload from the geo-shorts pipeline.",
     "tags": [
       "geopolitics"
     ]
@@ -817,5 +817,5 @@
   "instagram": {
     "caption": "test"
   },
-  "_run": 1
+  "_run": 2
 }

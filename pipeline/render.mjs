@@ -1,5 +1,5 @@
 // High-quality renderer: steps the page clock, captures each frame at the target resolution
-// (page is laid out at 1080x1920 or 1920x1080 and rendered at `ss` times that), encodes x264 slow/CRF16.
+// (page is laid out at 1080x1920 or 1920x1080 and rendered at `ss` times that), encodes x264 veryfast/CRF16.
 // Usage: node pipeline/render.mjs <project-id> <out.mp4> --aspect 9:16 --fps 30 --ss 1.3334 [--out-size 1440x2560] [--from 0 --to 12.5]
 import { spawn } from "node:child_process";
 import { startStaticServer, REPO_ROOT } from "../vendor/core/render/server.mjs";
@@ -18,12 +18,11 @@ const dur = await p.evaluate(() => window.EXPLAINER_META.duration);
 const from = Number(opt("--from", "0")), to = Math.min(dur, Number(opt("--to", String(dur))));
 const n0 = Math.round(from * fps), n1 = Math.round(to * fps);
 const ff = spawn("ffmpeg", ["-v", "error", "-y", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", String(fps), "-i", "-",
-  "-vf", `scale=${outSize.replace("x", ":")}:flags=lanczos,format=yuv420p`, "-c:v", "libx264", "-preset", process.env.X264_PRESET || "slow",
+  "-vf", `scale=${outSize.replace("x", ":")}:flags=lanczos,format=yuv420p`, "-c:v", "libx264", "-preset", process.env.X264_PRESET || "veryfast",
   "-crf", process.env.X264_CRF || "16", "-profile:v", "high", "-tune", "animation", "-g", String(fps * 2), "-movflags", "+faststart", out], { stdio: ["pipe", "inherit", "inherit"] });
 const t0 = Date.now();
 for (let f = n0; f < n1; f++) {
-  await p.evaluate(t => window.seekTo(t), f / fps);
-  const jpg = await p.screenshot({ type: "jpeg", quality: 96 });
+  const jpg = Buffer.from(await p.evaluate(t => window.grabFrame(t), f / fps), "base64");
   if (!ff.stdin.write(jpg)) await new Promise(r => ff.stdin.once("drain", r));
   if ((f - n0) % (fps * 10) === 0) console.log(`frame ${f - n0}/${n1 - n0}  ${((Date.now() - t0) / 1000).toFixed(0)}s`);
 }
