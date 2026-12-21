@@ -66,7 +66,7 @@ function camAt(t){
  const om=dir0.angleTo(dir1),d=om<1e-5?dir1.clone():dir0.clone().multiplyScalar(Math.sin((1-k)*om)/Math.sin(om)).add(dir1.clone().multiplyScalar(Math.sin(k*om)/Math.sin(om)));
  const la=Math.asin(clamp(d.y,-1,1))/R,lo=Math.atan2(-d.z,d.x)/R,a0=camAlt(pq,t),a1=camAlt(q,t);
  let a=Math.exp(lerp(Math.log(a0),Math.log(a1),k));const bump=smoothstep(25,90,ang)*Math.max(0,3.4-Math.min(prev.alt,c.alt));a+=bump*Math.sin(Math.PI*k);
- const ti=lerp(prev.tilt||0,c.tilt||0,k);
+ if(!PORTRAIT)a*=1-.14*smoothstep(2.8,3.8,a);const ti=lerp(prev.tilt||0,c.tilt||0,k);
  cam.position.copy(vec(la-ti,lo,a));const w=smoothstep(3.2,1.7,a);cam.up.set(0,1,0);cam.lookAt(vec(la,lo,1).multiplyScalar(w));
  {const k=smoothstep(2.6,3.9,a);cam.setViewOffset(W,H,PORTRAIT?0:-W*.2*k,PORTRAIT?-280*k:0,W,H);}
  gmat.uniforms.wide.value=smoothstep(2.7,3.7,a);gmat.uniforms.sun.value.copy(vec(lerp(la+24,14,gmat.uniforms.wide.value),lo-lerp(38,lerp(54,118,lerp(prev.night?1:0,c.night?1:0,k)),gmat.uniforms.wide.value),1).normalize());gmat.uniforms.drift.value=-t*.0006;
@@ -124,7 +124,7 @@ const FLAG={};{const need=new Set();for(const b of beats){for(const f of b.flags
  for(const c of need){try{const im=new Image();im.width=640;im.height=480;im.src=`assets/flags/${c}.svg`;await im.decode();const k=document.createElement("canvas");k.width=400;k.height=300;k.getContext("2d").drawImage(im,0,0,400,300);FLAG[c]=k;}catch(e){console.log("flag missing",c);}}}
 function flag(code,x,y,w,a){const im=FLAG[code];if(!im||a<=0)return;const h=w*.75,r=w*.08;ctx.save();ctx.globalAlpha=a;ctx.shadowColor="rgba(0,0,0,.6)";ctx.shadowBlur=14;ctx.shadowOffsetY=4;ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fillStyle="#fff";ctx.fill();ctx.shadowBlur=0;ctx.shadowOffsetY=0;ctx.save();ctx.clip();ctx.drawImage(im,x,y,w,h);ctx.restore();ctx.strokeStyle="rgba(255,255,255,.95)";ctx.lineWidth=Math.max(3,w*.03);ctx.stroke();ctx.restore();}
 function drawFlags(B,t,bw){for(const f of B.flags||[]){const m=f.marker?byN[f.marker]:null,la=f.lat??m?.lat,lo=f.lon??m?.lon;if(la==null)continue;const k=Math.min(P(t,f.at,f.at+.35,Easing.easeOutBack),bw);if(k<=0)continue;const p3=vec(la,lo,1.002),q=proj(p3);if(!q.vis)continue;
-  const w=(f.size||92)*(.5+.5*k),x=q.x+(f.dx||0),y=q.y+(f.dy||0),fa=Math.min(1,k)*smoothstep(.05,.3,facing(p3));if(x<w/2+20||x>W-w/2-20||y-w*1.1<LABEL_MIN_Y)continue;
+  const w=(f.size||92)*(.5+.5*k),x=q.x+(f.dx||0),y=q.y+(f.dy||0),fa=Math.min(1,k)*smoothstep(.05,.3,facing(p3));if(x<w/2+20||x>W-w/2-20||(y-w*1.1<LABEL_MIN_Y&&(PORTRAIT||x-w/2<HEAD_W+MX+30)))continue;
   ctx.save();ctx.globalAlpha=fa;ctx.strokeStyle="#fff";ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(x-w/2,y);ctx.lineTo(x-w/2,y-w*1.05);ctx.stroke();ctx.restore();flag(f.code,x-w/2,y-w*1.05,w,fa);}}
 // ---------- word-by-word captions (Shorts only), kept above YouTube's own buttons
 const CAP_Y=1420,CAPS=PORTRAIT&&!THUMB?TL.captions||[]:[];
