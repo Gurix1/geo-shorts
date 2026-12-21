@@ -1,0 +1,13 @@
+{
+  "target": "projects/test-bases",
+  "passed": true,
+  "aspects": {
+    "9:16": {
+      "passed": true,
+      "duration": 57.18,
+      "minPixelStd": 32.35,
+      "maxMotionDiff": 38.36,
+      "issues": []
+    }
+  }
+}
