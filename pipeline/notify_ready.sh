@@ -7,7 +7,7 @@ gh release delete "ep-$ID" -y --cleanup-tag 2>/dev/null || true
 gh release create "ep-$ID" "$EP/out/final.mp4" "$EP/out/thumb.jpg" --title "Episode $ID" --notes "Preview for approval" --prerelease
 git config user.name geo-shorts-bot; git config user.email actions@users.noreply.github.com
 git add "$EP/out/thumb.jpg" "$EP/out/preview.jpg" "$EP/timeline.json" "$EP/out/readcheck.json" "$EP/voice.mp3" "$EP/alignment.json" 2>/dev/null || true
-git commit -qm "$ID: preview" || true; git pull --rebase -q && git push -q || true
+git commit -qm "$ID: preview" || true; git pull --rebase -q -X theirs && git push -q || true
 QA=$(python3 -c "
 import json,re
 t=open('$EP/out/readcheck.json').read(); m=re.search(r'\{.*\}',t,re.S)
