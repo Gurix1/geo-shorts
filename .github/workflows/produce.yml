@@ -1,0 +1,50 @@
+name: produce
+# Runs when the daily scheduled Claude task pushes episodes/<id>/spec.json.
+on:
+  push:
+    branches: [main]
+    paths: ["episodes/*/spec.json"]
+  workflow_dispatch:
+    inputs:
+      episode: { description: "episode id (folder name in episodes/)", required: true }
+permissions: { contents: write, issues: write }
+concurrency: { group: produce, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: Which episode
+        id: ep
+        env: { INPUT_EP: "${{ inputs.episode }}" }
+        run: |
+          ID="$INPUT_EP"
+          [ -n "$ID" ] || ID=$(git diff --name-only HEAD~1 HEAD -- 'episodes/*/spec.json' | head -1 | cut -d/ -f2)
+          [[ "$ID" =~ ^[0-9a-z-]+$ ]] || { echo "bad episode id: $ID"; exit 1; }
+          echo "id=$ID" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q requests numpy
+      - run: cd vendor && npm install --no-audit --no-fund --silent
+      - name: Voice, render, mix, thumbnail
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVEN_VOICE_ID: ${{ secrets.ELEVEN_VOICE_ID }}
+          ELEVEN_MODEL: ${{ vars.ELEVEN_MODEL || 'eleven_v3' }}
+          VOICE_BOOST_DB: ${{ vars.VOICE_BOOST_DB || '6' }}
+          CHROME_PATH: /usr/bin/google-chrome
+        run: pipeline/produce.sh "${{ steps.ep.outputs.id }}"
+      - name: Send preview for approval
+        env: { GH_TOKEN: "${{ github.token }}", ID: "${{ steps.ep.outputs.id }}" }
+        run: pipeline/notify_ready.sh "$ID"
+      - name: Report failure
+        if: failure()
+        env: { GH_TOKEN: "${{ github.token }}", ID: "${{ steps.ep.outputs.id }}", RUN: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" }
+        run: |
+          ISSUE=$(python3 -c "import json;print(json.load(open('episodes/$ID/choice.json'))['issue'])" 2>/dev/null || true)
+          [ -n "$ISSUE" ] && gh issue comment "$ISSUE" --body "⚠️ Building today's video failed. Log: $RUN — reply **redo** to try again." || true

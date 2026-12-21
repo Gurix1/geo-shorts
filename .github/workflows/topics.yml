@@ -1,0 +1,16 @@
+name: topics
+# Opens the daily issue when the morning Claude task pushes episodes/<id>/topics.json.
+on:
+  push:
+    branches: [main]
+    paths: ["episodes/*/topics.json"]
+permissions: { contents: read, issues: write }
+jobs:
+  open:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - env: { GH_TOKEN: "${{ github.token }}", OWNER: "${{ github.repository_owner }}" }
+        run: |
+          for f in $(git diff --name-only HEAD~1 HEAD -- 'episodes/*/topics.json'); do python3 pipeline/open_topics_issue.py "$f"; done

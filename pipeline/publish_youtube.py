@@ -1,0 +1,26 @@
+"""Upload final.mp4 to YouTube as a Short and set its thumbnail.
+Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN, optional YT_PRIVACY (default public).
+Usage: python pipeline/publish_youtube.py episodes/<id>   -> prints the video URL"""
+import json, os, sys, requests
+ep = sys.argv[1]; spec = json.load(open(f"{ep}/spec.json")); y = spec["youtube"]
+tok = requests.post("https://oauth2.googleapis.com/token", data={
+    "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+    "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=60)
+tok.raise_for_status(); H = {"Authorization": "Bearer " + tok.json()["access_token"]}
+title = y["title"] if "#shorts" in y["title"].lower() else (y["title"][:91] + " #Shorts")
+meta = {"snippet": {"title": title[:100], "description": y["description"], "tags": y.get("tags", [])[:15],
+                    "categoryId": y.get("categoryId", "25"), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+        "status": {"privacyStatus": os.environ.get("YT_PRIVACY", "public"), "selfDeclaredMadeForKids": False}}
+path = f"{ep}/out/final.mp4"; size = os.path.getsize(path)
+r = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+                  headers={**H, "Content-Type": "application/json", "X-Upload-Content-Type": "video/mp4",
+                           "X-Upload-Content-Length": str(size)}, json=meta, timeout=60)
+r.raise_for_status()
+with open(path, "rb") as f:
+    up = requests.put(r.headers["Location"], headers={**H, "Content-Type": "video/mp4"}, data=f, timeout=1800)
+up.raise_for_status(); vid = up.json()["id"]
+t = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
+                  headers={**H, "Content-Type": "image/jpeg"}, data=open(f"{ep}/out/thumb.jpg", "rb").read(), timeout=120)
+if t.status_code >= 300: print("thumbnail not set:", t.status_code, t.text[:200], file=sys.stderr)
+status = up.json().get("status", {}).get("privacyStatus")
+print(f"https://youtube.com/shorts/{vid}"); print("privacy:", status, file=sys.stderr)

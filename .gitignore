@@ -1,0 +1,6 @@
+node_modules/
+vendor/node_modules
+vendor/projects/
+episodes/*/out/*.mp4
+episodes/*/out/*.wav
+__pycache__/

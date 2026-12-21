@@ -1,0 +1,66 @@
+name: comments
+# Your replies on the daily issue: a topic pick, "post", "redo: notes" or "skip".
+on:
+  issue_comment:
+    types: [created]
+permissions: { contents: write, issues: write }
+concurrency: { group: "issue-${{ github.event.issue.number }}", cancel-in-progress: false }
+jobs:
+  route:
+    if: github.event.comment.user.login == github.repository_owner && !github.event.issue.pull_request
+    runs-on: ubuntu-latest
+    outputs: { action: "${{ steps.r.outputs.action }}", ep: "${{ steps.r.outputs.ep }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: r
+        env:
+          BODY: ${{ github.event.comment.body }}
+          ISSUE: ${{ github.event.issue.number }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          LABELS: ${{ toJson(github.event.issue.labels.*.name) }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 pipeline/route_comment.py
+  publish:
+    needs: route
+    if: needs.route.outputs.action == 'publish'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - name: Fetch the approved video
+        env: { GH_TOKEN: "${{ github.token }}", ID: "${{ needs.route.outputs.ep }}" }
+        run: mkdir -p "episodes/$ID/out" && gh release download "ep-$ID" -D "episodes/$ID/out" --clobber
+      - name: YouTube
+        id: yt
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
+          ID: ${{ needs.route.outputs.ep }}
+        run: echo "url=$(python3 pipeline/publish_youtube.py "episodes/$ID")" >> "$GITHUB_OUTPUT"
+      - name: Instagram
+        id: ig
+        continue-on-error: true
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          ID: ${{ needs.route.outputs.ep }}
+        run: echo "url=$(python3 pipeline/publish_instagram.py "episodes/$ID")" >> "$GITHUB_OUTPUT"
+      - name: Report
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+          YT: ${{ steps.yt.outputs.url }}
+          IG: ${{ steps.ig.outputs.url }}
+          YT_OK: ${{ steps.yt.outcome }}
+          IG_OK: ${{ steps.ig.outcome }}
+        run: |
+          MSG="Posted ✅"$'\n\n'"- YouTube: ${YT:-❌ failed ($YT_OK), see the Actions log}"$'\n'"- Instagram: ${IG:-❌ failed ($IG_OK), see the Actions log}"
+          gh issue comment "$ISSUE" --body "$MSG"
+          gh issue edit "$ISSUE" --remove-label ready --add-label posted
+          [ "$YT_OK" = success ] && [ "$IG_OK" = success ] && gh issue close "$ISSUE" || true
