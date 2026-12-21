@@ -793,7 +793,7 @@
     }
   ],
   "thumbnail": {
-    "beat": 1,
+    "beat": 14,
     "lines": [
       {
         "text": "750 BASES",
@@ -801,21 +801,35 @@
         "size": 170
       },
       {
-        "text": "0 IN THE U.S.",
+        "text": "IN 80 COUNTRIES",
         "color": "white",
         "size": 120
       }
     ]
   },
   "youtube": {
-    "title": "Why America Has 750 Bases Abroad",
-    "description": "Test upload from the geo-shorts pipeline.",
+    "title": "Why America Has 750 Military Bases Abroad",
+    "description": "Every red dot on this map is a U.S. military base outside America: around 750 sites in about 80 countries and territories. From Japan and Germany to tiny Diego Garcia, here is how they fit together, and why they look less like an army and more like a net.\n\nThe map shows selected major bases, not all 750. Base counts are estimates from 2021.\n\nSources:\n- Quincy Institute, Drawdown (2021): https://quincyinst.org/research/drawdown-improving-u-s-and-global-security-through-military-base-closures-abroad/\n- USAFacts, Where are US troops stationed? (Dec 2025 data): https://usafacts.org/articles/where-are-us-military-members-stationed-and-why/\n\nMap imagery: NASA Blue Marble / GIBS. Voice: AI-generated (ElevenLabs).\n\n#geopolitics #usmilitary #maps",
     "tags": [
-      "geopolitics"
+      "geopolitics",
+      "US military bases",
+      "American military bases abroad",
+      "US bases around the world",
+      "Diego Garcia",
+      "Ramstein Air Base",
+      "Camp Humphreys",
+      "Al Udeid",
+      "US troops in Japan",
+      "Djibouti base",
+      "military map",
+      "world map explained",
+      "geography",
+      "US foreign policy"
     ]
   },
   "instagram": {
-    "caption": "test"
+    "caption": "Every red dot is a U.S. military base outside America. Around 750 sites, about 80 countries.\n\n#geopolitics #usmilitary #maps #geography #history #worldmap",
+    "cover_ms": 2200
   },
   "_run": 2
 }

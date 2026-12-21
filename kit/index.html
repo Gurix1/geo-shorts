@@ -202,7 +202,7 @@ function frame(t){
 }
 if(THUMB){ // single still with big thumbnail text
  const T=TL.thumbnail||{};const tt=T.at??beats[Math.min(1,beats.length-1)].t0+1.5;
- st.start(()=>{frame(tt);ctx.fillStyle="rgba(3,8,18,.35)";ctx.fillRect(0,0,W,H);let y=T.y||430;for(const l of T.lines||[{text:TL.title,color:"yellow"}]){const size=fit(l.text,l.size||150,900,W-120);
+ st.start(()=>{frame(tt);const tg=ctx.createLinearGradient(0,0,0,H*.5);tg.addColorStop(0,"rgba(3,8,18,.6)");tg.addColorStop(1,"rgba(3,8,18,0)");ctx.fillStyle=tg;ctx.fillRect(0,0,W,H*.5);let y=T.y||430;for(const l of T.lines||[{text:TL.title,color:"yellow"}]){const size=fit(l.text,l.size||150,900,W-120);
    st.drawText(l.text,W/2,y,{family:F,size,weight:900,color:col(l.color),align:"center",strokeColor:"#000",strokeWidth:14,shadowBlur:30,shadowColor:"rgba(0,0,0,.9)",letterSpacing:-size*.02});y+=size*1.05;}});
 }else st.start(frame);
 window.EXPLAINER_META=st.meta;

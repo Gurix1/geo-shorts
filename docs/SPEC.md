@@ -131,6 +131,12 @@ Chart and timeline data must be real and sourced.
 - Highlight one word/number per beat in yellow; use red only for the final punch line.
 - Labels: short (1–3 words), 32–46 px. Labels hidden behind headlines are dropped automatically.
 
+## Titles, descriptions, tags
+- Title: main search phrase near the front, max 70 characters, true to the video, no ALL CAPS.
+- Description: 2-3 plain sentences using the main search phrase, then any limits on the data (estimates, year), then
+  `Sources:` with links, then `Map imagery: NASA Blue Marble / GIBS. Voice: AI-generated (ElevenLabs).`, then 3 hashtags.
+- Tags: 10-14 specific phrases (places, names, topic). Under 450 characters in total.
+
 ## Thumbnail
 2 lines, max ~14 characters each, punchy and curious, a little witty but not clickbait or exaggerated
-(no "SHOCKING", no fake claims). Pick a `beat` whose globe view fits the topic.
+(no "SHOCKING", no fake or misleading claims). Pick a `beat` whose globe view fits the topic.

@@ -32,7 +32,7 @@ jobs:
       - run: pip install -q requests
       - name: Fetch the approved video
         env: { GH_TOKEN: "${{ github.token }}", ID: "${{ needs.route.outputs.ep }}" }
-        run: mkdir -p "episodes/$ID/out" && gh release download "ep-$ID" -D "episodes/$ID/out" --clobber
+        run: mkdir -p "episodes/$ID/out" && gh release download "ep-$ID" -p final.mp4 -D "episodes/$ID/out" --clobber  # thumbnail comes from the repo, so it can be changed without a new render
       - name: YouTube
         id: yt
         continue-on-error: true

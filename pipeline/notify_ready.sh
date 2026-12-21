@@ -15,6 +15,8 @@ try: d=json.loads(m.group(0)); print('✅ passed' if d.get('passed') else '⚠�
 except Exception: print('not run')")
 WARN=$(grep -h WARNING "$EP/out/timeline.log" || true)
 TITLE=$(python3 -c "import json;print(json.load(open('$EP/spec.json'))['youtube']['title'])")
+YTMETA=$(python3 -c "
+import json;d=json.load(open('$EP/spec.json'))['youtube'];print('**Description:**\n\n'+'\n'.join('> '+l for l in d['description'].split('\n'))+'\n\n**Tags:** '+', '.join(d.get('tags',[])))")
 CAP=$(python3 -c "import json;print(json.load(open('$EP/spec.json'))['instagram']['caption'][:400])")
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$EP/out/final.mp4" | cut -d. -f1)
 BODY="## Ready to post ✅
@@ -24,6 +26,8 @@ BODY="## Ready to post ✅
 **▶ Watch the video (${DUR}s):** https://github.com/$REPO/releases/tag/ep-$ID
 
 **YouTube title:** $TITLE
+$YTMETA
+
 **Instagram caption:** $CAP
 
 Text check: $QA ${WARN:+
