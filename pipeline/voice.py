@@ -4,7 +4,7 @@ Needs env ELEVENLABS_API_KEY, ELEVEN_VOICE_ID; optional ELEVEN_MODEL (default el
 import base64, json, os, re, sys, requests
 ep = sys.argv[1]
 spec = json.load(open(f"{ep}/spec.json"))
-key, voice = os.environ["ELEVENLABS_API_KEY"], os.environ["ELEVEN_VOICE_ID"]
+key, voice = os.environ["ELEVENLABS_API_KEY"], (spec.get("voice_id") or os.environ["ELEVEN_VOICE_ID"]).strip()  # a spec can override the default voice
 url = f"https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps?output_format=mp3_44100_128"
 def call(model, text):
     r = requests.post(url, headers={"xi-api-key": key, "Content-Type": "application/json"},
