@@ -1,18 +1,13 @@
-Traceback (most recent call last):
-  File "<string>", line 4, in <module>
-ModuleNotFoundError: No module named 'PIL'
-Readcheck error: Command failed: python3 -c 
-import json, sys
-import numpy as np
-from PIL import Image
-
-paths = sys.argv[1:]
-arrs = [np.asarray(Image.open(p).convert("L"), dtype=np.float32) for p in paths]
-stds = [float(a.std()) for a in arrs]
-diffs = [float(np.abs(arrs[i+1] - arrs[i]).mean()) for i in range(len(arrs)-1)] if len(arrs) > 1 else [10.0]
-print(json.dumps({"minStd": min(stds) if stds else 0.0, "maxDiff": max(diffs) if diffs else 0.0}))
- /tmp/readcheck-ITFQ0a/s_1.jpg /tmp/readcheck-ITFQ0a/s_4.jpg /tmp/readcheck-ITFQ0a/s_7.jpg
-Traceback (most recent call last):
-  File "<string>", line 4, in <module>
-ModuleNotFoundError: No module named 'PIL'
-
+{
+  "target": "projects/test-bases",
+  "passed": true,
+  "aspects": {
+    "9:16": {
+      "passed": true,
+      "duration": 57.18,
+      "minPixelStd": 45.08,
+      "maxMotionDiff": 39.51,
+      "issues": []
+    }
+  }
+}
