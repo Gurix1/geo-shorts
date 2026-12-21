@@ -1,26 +1,31 @@
 # What the daily Claude runs do
 
-All times are India time (IST). Each run starts fresh: clone the repo, read this file, do one job, push, stop.
-Never post anything yourself: posting only happens when the owner replies "post" on the issue.
+All times are India time (IST). Each run starts fresh: clone the repo, read this file and `docs/SPEC.md`, do one job,
+push to `main`, stop. Never post anything yourself: posting only happens when the owner replies "post" on a video's issue.
 
-## Run 1: topics (morning)
-1. `git pull`. Today's id is the date, `YYYY-MM-DD` (IST). If `episodes/<id>/topics.json` exists, stop.
-2. Research the last 48 hours of world news (web search, several queries: conflicts, trade, elections, borders,
-   straits, alliances, resources). Prefer stories that are **visual on a globe** (places, routes, distances).
-3. Skip topics used in `episodes/*/spec.json` in the last 30 days.
-4. Write `episodes/<id>/topics.json`:
-   `{"topics": [{"title": "…", "angle": "one-sentence hook", "why_now": "the news peg, with date"}, … 3 items]}`
-5. Commit "<id>: topics" and push to `main`. A GitHub Action opens the issue and notifies the owner.
+## Run 1: ideas (morning)
+1. `git pull`. Today's date `D` = `YYYY-MM-DD` (IST). If `episodes/D/topics.json` exists, stop.
+2. Long-video day? Yes if no `episodes/*-long/` folder exists for D-1 (one long video every 2 days).
+3. Research the last 48 hours of world news (several web searches: conflicts, trade, elections, borders, straits,
+   alliances, resources, sanctions). Prefer stories that are **visual on a globe** (places, routes, distances).
+   Skip topics used in `episodes/*/spec.json` in the last 30 days.
+4. Write `episodes/D/topics.json`:
+   `{"shorts": [5 × {"title", "angle": "one-sentence hook", "why_now": "news peg with date"}],
+     "long": [3 × the same]}` (omit `"long"` on non-long days). Long ideas need depth: history, several places, numbers.
+5. Commit "D: ideas" and push. A GitHub Action opens the issue and notifies the owner, who replies e.g. `1, 4, L2`.
+   The Action then creates one issue per picked video and writes `episodes/<id>/choice.json`
+   (ids: `D-a`, `D-b`, `D-long`).
 
-## Run 2: production (late morning, afternoon, evening)
-1. `git pull`. Find the newest `episodes/<id>/` (last 3 days) that has `choice.json` and either no `spec.json`
-   or a `redo.json`. If none, stop: nothing to do.
-2. Read the choice ("1", "2", "3" refers to `topics.json`; anything else is the owner's own topic or notes).
-   For a redo, read `redo.json` notes and the old spec, and change what was asked.
-3. Research the chosen topic properly (5–10 sources). Check every number, date and coordinate.
-4. Run `python3 pipeline/pick_length.py <id> short` for this episode's target length and hook style.
-   Write `episodes/<id>/spec.json` following `docs/SPEC.md` exactly. Validate it:
-   `python3 -c "import json;json.load(open('episodes/<id>/spec.json'))"`, and check every `say` phrase appears
-   word-for-word in the script (ignoring [tags] and punctuation).
-5. Commit "<id>: spec" and push. The `produce` Action voices, renders and sends the preview for approval.
-   If a redo, also `git rm episodes/<id>/redo.json` in the same commit.
+## Run 2: production (about 11:50, 14:50, 18:50)
+1. `git pull`. Find every `episodes/<id>/` from the last 3 days that has `choice.json` and either no `spec.json`
+   or a `redo.json`. If none, stop.
+2. For each one (Shorts first, then the long video):
+   - `choice.json` holds the picked topic (`topic`) and `kind` (`short` or `long`). For a redo, read `redo.json`
+     notes and the old spec and change what was asked.
+   - Research properly (Shorts 5–10 sources, long videos 10–20). Check every number, date and coordinate.
+   - `python3 pipeline/pick_length.py <id> <kind>` gives this video's **script style**, target length, word range and
+     hook style. Follow the style section in `docs/SPEC.md` closely; it changes the voice, structure and visuals.
+   - Write `episodes/<id>/spec.json` following `docs/SPEC.md`. Validate: it parses as JSON, and every `say` phrase
+     appears word-for-word in the script (ignoring [tags] and punctuation).
+3. Commit all new specs in one commit "<ids>: specs" (and `git rm` any handled `redo.json`), push.
+   The `produce` Action builds each video in parallel and posts a preview on its issue.

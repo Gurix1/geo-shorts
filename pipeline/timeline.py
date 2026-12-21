@@ -50,6 +50,14 @@ for n, B in enumerate(beats):
     if b.get("counter"): o["counter"] = dict(b["counter"], at=at(b["counter"]))
     if b.get("compare"):
         c = dict(b["compare"]); c["rows"] = [dict(r, at=at(r, k)) for k, r in enumerate(c["rows"])]; o["compare"] = c
+    o["props"] = [dict(pr, at=at(pr, k + 1)) for k, pr in enumerate(b.get("props", []))]
+    if b.get("card"): o["card"] = dict(b["card"], at=at(b["card"]))
+    if b.get("chart"): o["chart"] = dict(b["chart"], at=at(b["chart"]))
+    if b.get("timeline"):
+        c = dict(b["timeline"]); c["at"] = at(c); c["events"] = [dict(e, at=at(e, k)) for k, e in enumerate(c["events"])]; o["timeline"] = c
+    if b.get("list"):
+        c = dict(b["list"]); c["items"] = [dict(e, at=at(e, k)) for k, e in enumerate(c["items"])]; o["list"] = c
+    if b.get("chapter"): o["chapter"] = b["chapter"]
     if b.get("net"): o["net"] = at(b["net"] if isinstance(b["net"], dict) else {})
     if b.get("coverage"): o["coverage"] = at(b["coverage"] if isinstance(b["coverage"], dict) else {})
     out.append(o)
@@ -61,14 +69,16 @@ def add(t, sfx, g):
     ev.append({"t": round(t, 2), "sfx": sfx, "gain": g}); last = t if sfx == "data_tick" else last
 for n, o in enumerate(out):
     if n: add(o["t0"] - 0.1, "whoosh", 0.28)
-    for h in o["headline"][1:] + o["labels"]: add(h["at"], "data_tick", 0.22)
+    for h in o["headline"][1:] + o["labels"] + o["props"]: add(h["at"], "data_tick", 0.22)
     if o.get("counter"): add(o["counter"]["at"] + o["counter"].get("dur", 1.4), "impact", 0.3)
     if o.get("net") is not None: add(o["net"], "riser", 0.16)
 add(out[-1]["t0"] + 0.1, "impact", 0.4)
 ev.sort(key=lambda e: e["t"])
 th = dict(spec.get("thumbnail", {}))
 if "beat" in th: th["at"] = out[min(th.pop("beat"), len(out) - 1)]["t0"] + 1.6
-tl = {"id": spec["id"], "title": spec["title"], "duration": DUR, "bgm": spec.get("bgm", "docu_drone"),
+chapters = [{"t": round(o["t0"], 1), "title": o["chapter"]} for o in out if o.get("chapter")]
+if chapters: chapters[0]["t"] = 0.0
+tl = {"id": spec["id"], "title": spec["title"], "kind": spec.get("kind", "short"), "chapters": chapters, "duration": DUR, "bgm": spec.get("bgm", "docu_drone"),
       "markers": spec.get("markers", []), "beats": out, "events": ev, "thumbnail": th}
 json.dump(tl, open(f"{ep}/timeline.json", "w"), indent=1)
 json.dump(ev, open(f"{ep}/events.json", "w"))

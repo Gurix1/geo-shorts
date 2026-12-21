@@ -1,6 +1,8 @@
 {
  "id": "test-bases",
  "title": "America's Net",
+ "kind": "short",
+ "chapters": [],
  "duration": 57.18,
  "bgm": "docu_drone",
  "markers": [
@@ -1151,5 +1153,6 @@
    }
   ],
   "at": 3.3600000000000003
- }
+ },
+ "patches": []
 }

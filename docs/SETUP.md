@@ -42,11 +42,19 @@ Your Instagram must be a Business or Creator account linked to a Facebook Page.
 Actions → produce → Run workflow → episode `test-bases`. About 15 minutes later you'll have a video
 in Releases. (It needs ElevenLabs only; it reuses the test voice if you add `--skip-voice`.)
 
+## Optional settings (Settings → Secrets and variables → Actions → Variables)
+| Variable | Default | What it does |
+|---|---|---|
+| `QUALITY` | `free` | `free`: Shorts 1440×2560, long videos 1080p 25 fps, fits the 2,000 free minutes. `max`: Shorts supersampled, long videos 1440p 30 fps (make the repo public for unlimited free minutes, or expect a GitHub bill). |
+| `VOICE_BOOST_DB` | `6` | How much louder the voice is than the music (6 = twice as loud). |
+| `YT_PRIVACY` | `public` | Use `private` until Google approves the API audit. |
+| `SKIP_INSTAGRAM` | – | `true` to post to YouTube only. |
+
 ## Daily flow
 | When (IST) | Who | What |
 |---|---|---|
-| ~08:40 | Claude | posts 3 topic ideas as an issue, you get a notification |
-| any time | you | reply `1`, `2`, `3` or your own topic |
+| ~08:40 | Claude | posts 5 Short ideas (+3 long-video ideas every 2nd day) as an issue |
+| any time | you | reply e.g. `1, 4` or `1, 4, L2`; one issue per video is created |
 | ~11:50 / 14:50 / 18:50 | Claude | writes the script and scenes for your pick |
 | +15 min | GitHub Actions | voice, render, thumbnail, preview comment |
 | any time | you | reply `post`, `redo: your notes`, or `skip` |

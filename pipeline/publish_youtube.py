@@ -7,8 +7,15 @@ tok = requests.post("https://oauth2.googleapis.com/token", data={
     "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
     "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=60)
 tok.raise_for_status(); H = {"Authorization": "Bearer " + tok.json()["access_token"]}
-title = y["title"] if "#shorts" in y["title"].lower() else (y["title"][:91] + " #Shorts")
-meta = {"snippet": {"title": title[:100], "description": y["description"], "tags": y.get("tags", [])[:15],
+long = spec.get("kind") == "long"
+title = y["title"] if long or "#shorts" in y["title"].lower() else (y["title"][:91] + " #Shorts")
+desc = y["description"]
+try:
+    ch = json.load(open(f"{ep}/timeline.json")).get("chapters") or []
+    if long and len(ch) >= 3:
+        desc = "\n".join(f"{int(c['t'])//60}:{int(c['t'])%60:02d} {c['title']}" for c in ch) + "\n\n" + desc
+except Exception: pass
+meta = {"snippet": {"title": title[:100], "description": desc[:4900], "tags": y.get("tags", [])[:15],
                     "categoryId": y.get("categoryId", "25"), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
         "status": {"privacyStatus": os.environ.get("YT_PRIVACY", "public"), "selfDeclaredMadeForKids": False}}
 path = f"{ep}/out/final.mp4"; size = os.path.getsize(path)

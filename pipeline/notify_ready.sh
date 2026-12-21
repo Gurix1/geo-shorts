@@ -2,7 +2,7 @@
 # Publishes the preview as a GitHub release, commits the thumbnail and asks for approval on the day's issue.
 set -euo pipefail
 ID="$1"; EP="episodes/$ID"; REPO="$GITHUB_REPOSITORY"
-ISSUE=$(python3 -c "import json;print(json.load(open('$EP/choice.json'))['issue'])")
+ISSUE=$(python3 -c "import json;print(json.load(open('$EP/choice.json'))['issue'])" 2>/dev/null || true)
 gh release delete "ep-$ID" -y --cleanup-tag 2>/dev/null || true
 gh release create "ep-$ID" "$EP/out/final.mp4" "$EP/out/thumb.jpg" --title "Episode $ID" --notes "Preview for approval" --prerelease
 git config user.name geo-shorts-bot; git config user.email actions@users.noreply.github.com
@@ -30,5 +30,6 @@ Text check: $QA ${WARN:+
 Timing: $WARN}
 
 Reply **post** to publish to YouTube + Instagram · **redo: your notes** to remake · **skip** to drop today."
+if [ -z "$ISSUE" ]; then echo "test build: no issue to notify. Video is in release ep-$ID"; exit 0; fi
 gh issue comment "$ISSUE" --body "$BODY"
 gh issue edit "$ISSUE" --add-label ready

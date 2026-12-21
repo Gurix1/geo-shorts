@@ -8,51 +8,51 @@ on:
     inputs:
       episode: { description: "episode id (folder name in episodes/)", required: true }
 permissions: { contents: write, issues: write }
-concurrency: { group: produce, cancel-in-progress: false }
 jobs:
-  build:
+  find:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    outputs: { ids: "${{ steps.f.outputs.ids }}" }
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }
-      - name: Which episode
-        id: ep
+      - id: f
         env: { INPUT_EP: "${{ inputs.episode }}" }
         run: |
-          ID="$INPUT_EP"
-          [ -n "$ID" ] || ID=$(git diff --name-only HEAD~1 HEAD -- 'episodes/*/spec.json' | head -1 | cut -d/ -f2)
-          [ -n "$ID" ] || { echo "no new spec in this push, nothing to build"; echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0; }
-          [[ "$ID" =~ ^[0-9a-z-]+$ ]] || { echo "bad episode id: $ID"; exit 1; }
-          echo "id=$ID" >> "$GITHUB_OUTPUT"
-      - if: steps.ep.outputs.skip != '1'
-        uses: actions/setup-node@v4
+          if [ -n "$INPUT_EP" ]; then IDS="$INPUT_EP"; else IDS=$(git diff --name-only HEAD~1 HEAD -- 'episodes/*/spec.json' | cut -d/ -f2 | sort -u | tr '\n' ' '); fi
+          python3 -c "import json,re,sys;ids=[i for i in sys.argv[1:] if re.fullmatch(r'[0-9a-z-]+',i)];print('ids='+json.dumps(ids))" $IDS >> "$GITHUB_OUTPUT"
+  build:
+    needs: find
+    if: needs.find.outputs.ids != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy: { fail-fast: false, matrix: { id: "${{ fromJson(needs.find.outputs.ids) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - if: steps.ep.outputs.skip != '1'
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - if: steps.ep.outputs.skip != '1'
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - if: steps.ep.outputs.skip != '1'
-        run: pip install -q requests numpy
-      - if: steps.ep.outputs.skip != '1'
-        run: cd vendor && npm install --no-audit --no-fund --silent
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q requests numpy opencv-python-headless
+      - run: cd vendor && npm install --no-audit --no-fund --silent
       - name: Voice, render, mix, thumbnail
-        if: steps.ep.outputs.skip != '1'
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVEN_VOICE_ID: ${{ secrets.ELEVEN_VOICE_ID }}
           ELEVEN_MODEL: ${{ vars.ELEVEN_MODEL || 'eleven_v3' }}
           VOICE_BOOST_DB: ${{ vars.VOICE_BOOST_DB || '6' }}
+          QUALITY: ${{ vars.QUALITY || 'free' }}
+          SKIP_VOICE: ${{ vars.SKIP_VOICE_FOR_TESTS }}
           CHROME_PATH: /usr/bin/google-chrome
-        run: pipeline/produce.sh "${{ steps.ep.outputs.id }}"
+          ID: ${{ matrix.id }}
+        run: |
+          if [ -f "episodes/$ID/voice.mp3" ] && [ "$ID" = test-bases ]; then pipeline/produce.sh "$ID" --skip-voice; else pipeline/produce.sh "$ID"; fi
       - name: Send preview for approval
-        if: steps.ep.outputs.skip != '1'
-        env: { GH_TOKEN: "${{ github.token }}", ID: "${{ steps.ep.outputs.id }}" }
+        env: { GH_TOKEN: "${{ github.token }}", ID: "${{ matrix.id }}" }
         run: pipeline/notify_ready.sh "$ID"
       - name: Report failure
         if: failure()
-        env: { GH_TOKEN: "${{ github.token }}", ID: "${{ steps.ep.outputs.id }}", RUN: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" }
+        env: { GH_TOKEN: "${{ github.token }}", ID: "${{ matrix.id }}", RUN: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" }
         run: |
           ISSUE=$(python3 -c "import json;print(json.load(open('episodes/$ID/choice.json'))['issue'])" 2>/dev/null || true)
-          [ -n "$ISSUE" ] && gh issue comment "$ISSUE" --body "⚠️ Building today's video failed. Log: $RUN — reply **redo** to try again." || true
+          [ -n "$ISSUE" ] && gh issue comment "$ISSUE" --body "⚠️ Building this video failed. Log: $RUN — reply **redo** to try again." || true

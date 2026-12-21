@@ -46,11 +46,16 @@ jobs:
       - name: Instagram
         id: ig
         continue-on-error: true
+        if: hashFiles(format('episodes/{0}/spec.json', needs.route.outputs.ep)) != '' && vars.SKIP_INSTAGRAM != 'true'
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           ID: ${{ needs.route.outputs.ep }}
-        run: echo "url=$(python3 pipeline/publish_instagram.py "episodes/$ID")" >> "$GITHUB_OUTPUT"
+        run: |
+          KIND=$(python3 -c "import json;print(json.load(open('episodes/$ID/spec.json')).get('kind','short'))")
+          [ "$KIND" = long ] && { echo "url=(long video: YouTube only)" >> "$GITHUB_OUTPUT"; exit 0; }
+          [ -n "$IG_USER_ID" ] || { echo "url=(Instagram not set up yet)" >> "$GITHUB_OUTPUT"; exit 0; }
+          echo "url=$(python3 pipeline/publish_instagram.py "episodes/$ID")" >> "$GITHUB_OUTPUT"
       - name: Report
         env:
           GH_TOKEN: ${{ github.token }}

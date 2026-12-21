@@ -25,6 +25,45 @@ Plain English with ElevenLabs v3 audio tags in square brackets, e.g.
 [short pause] [building energy] [storytelling] [confident] [scoffs]`. Use 4–8 tags, never inside a phrase you `say`.
 Write numbers as words where pronunciation matters ("seven hundred and fifty").
 
+## Script styles (rotate; `pick_length.py` tells you which one this video uses)
+Write in the style's *approach*. Never copy any creator's lines, catchphrases, intros, branding or name, and never say the
+video is by or like them. The narrator must not invent personal experiences (no "when I visited…").
+
+**`fast-facts`** (inspired by fast map-fact Shorts, e.g. GeoGlobeTales):
+- One punchy fact per sentence, 6–12 words each, no warm-up. A new map move, label or prop on almost every sentence.
+- Numbers, places and distances do the talking. Present tense. End on the single most surprising fact.
+- Visuals: lots of `props`, labels, arcs, counters; quick camera hops between places.
+
+**`investigative`** (inspired by curious, investigative explainers, e.g. Johnny Harris):
+- Curious first person plural ("let's look closer", "here's what we found"), conversational, a little suspense.
+- Start from one odd detail or a document/quote that doesn't add up, follow the clues, reveal the reason.
+- Show the evidence on screen: `card` with a short quote + `source`, `timeline`, map zooms that "discover" things.
+- Allowed: "I wanted to know why…". Not allowed: made-up trips, meetings or experiences.
+
+**`big-question`** (inspired by question-driven geography explainers, e.g. RealLifeLore):
+- Open with one big "why / what if / how" question in the first line, then answer it step by step with logic.
+- Clear signposting ("First… Second… But here's the problem…"), calm, analytical, numbers as evidence.
+- Visuals: `compare`, `chart`, `list`, wide globe views that zoom in as the argument narrows. End by answering the question.
+
+## Props (map icons)
+Small icons pinned to a place; they pop in on a word and can travel along a route. Use them wherever they make a fact
+concrete (a tanker in a strait, planes from a base, barrels at an oil field, a warning sign at a flashpoint):
+```json
+"props": [{"icon": "tanker", "lat": 26.6, "lon": 56.3, "say": "one in five barrels", "label": "21m barrels/day",
+           "to": {"lat": 25.2, "lon": 57.8}, "dur": 3, "color": "yellow", "size": 38}]
+```
+Icons: `ship tanker plane barrel factory missile troops money warning pin gas chip nuke`. `marker` can replace lat/lon.
+`to` moves it (planes/missiles turn to face the direction). 1–3 props per beat at most; fast-facts uses the most.
+
+## Shorts vs long videos
+- `"kind": "short"` (default): vertical 9:16, 35–70 s. One idea, fast visual changes every 3–5 s.
+- `"kind": "long"`: widescreen 16:9, 6–11 min (use `pick_length.py <id> long`). Structure:
+  cold open (15–30 s hook) → 4–7 chapters → short conclusion. Give the first beat of each chapter
+  `"chapter": "Short title"` (they become YouTube chapters; first one starts at 0:00, at least 3).
+  Change the visual every 6–12 s and mix scene types: globe moves, `chart`, `timeline`, `list`, `card`,
+  `compare`, `counter`. Never more than 3 globe-only beats in a row. Use `card` to open chapters.
+  Long videos are YouTube only (not Instagram).
+
 ## Top-level fields
 ```json
 {
@@ -66,6 +105,17 @@ later beat needs `say`: the **exact words** from the script where it starts (3�
 }
 ```
 Any element with `say` appears on that word; without it, it appears at the beat start.
+
+### Panels (both formats; they dim the globe behind them)
+```json
+"card":     {"kicker": "Part 2", "text": "Why Hormuz matters", "sub": "one line", "source": "optional credit", "say": "…"},
+"chart":    {"type": "line" | "bar", "title": "Oil through Hormuz", "unit": "million barrels/day",
+             "points": [["2019", 21], ["2023", 20.9]], "prefix": "", "suffix": "m", "highlight": 1, "color": "yellow", "say": "…", "dur": 2.4},
+"timeline": {"title": "How it escalated", "events": [{"year": 1979, "text": "Revolution", "say": "…"}, …]},   // 3–6 events
+"list":     {"title": "Three reasons", "items": [{"text": "…", "say": "…"}, …]}                                     // 2–4 items
+```
+Bar `points` may carry a third value as the label shown on the bar (e.g. `["U.S.", 750, "~750"]`).
+Chart and timeline data must be real and sourced.
 
 ### Camera guide
 - `lat`/`lon` = the point the camera looks at. `alt` = distance from Earth's centre (Earth radius = 1).
