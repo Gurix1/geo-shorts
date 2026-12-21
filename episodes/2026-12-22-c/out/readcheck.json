@@ -1,0 +1,13 @@
+{
+  "target": "projects/2026-12-22-c",
+  "passed": true,
+  "aspects": {
+    "9:16": {
+      "passed": true,
+      "duration": 76.59,
+      "minPixelStd": 47.9,
+      "maxMotionDiff": 41.5,
+      "issues": []
+    }
+  }
+}
