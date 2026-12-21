@@ -42,7 +42,9 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
           ID: ${{ needs.route.outputs.ep }}
-        run: echo "url=$(python3 pipeline/publish_youtube.py "episodes/$ID")" >> "$GITHUB_OUTPUT"
+        run: |
+          if URL=$(python3 pipeline/publish_youtube.py "episodes/$ID" 2>/tmp/yt.err); then cat /tmp/yt.err >&2; echo "url=$URL" >> "$GITHUB_OUTPUT"
+          else cat /tmp/yt.err >&2; echo "why=$(tail -n 1 /tmp/yt.err | cut -c1-300)" >> "$GITHUB_OUTPUT"; exit 1; fi
       - name: Instagram
         id: ig
         continue-on-error: true
@@ -55,17 +57,19 @@ jobs:
           KIND=$(python3 -c "import json;print(json.load(open('episodes/$ID/spec.json')).get('kind','short'))")
           [ "$KIND" = long ] && { echo "url=(long video: YouTube only)" >> "$GITHUB_OUTPUT"; exit 0; }
           [ -n "$IG_USER_ID" ] || { echo "url=(Instagram not set up yet)" >> "$GITHUB_OUTPUT"; exit 0; }
-          echo "url=$(python3 pipeline/publish_instagram.py "episodes/$ID")" >> "$GITHUB_OUTPUT"
+          URL=$(python3 pipeline/publish_instagram.py "episodes/$ID"); echo "url=$URL" >> "$GITHUB_OUTPUT"
       - name: Report
         env:
           GH_TOKEN: ${{ github.token }}
           ISSUE: ${{ github.event.issue.number }}
           YT: ${{ steps.yt.outputs.url }}
           IG: ${{ steps.ig.outputs.url }}
+          YT_WHY: ${{ steps.yt.outputs.why }}
           YT_OK: ${{ steps.yt.outcome }}
           IG_OK: ${{ steps.ig.outcome }}
         run: |
-          MSG="Posted ✅"$'\n\n'"- YouTube: ${YT:-❌ failed ($YT_OK), see the Actions log}"$'\n'"- Instagram: ${IG:-❌ failed ($IG_OK), see the Actions log}"
+          HEAD="Posted ✅"; [ "$YT_OK" = success ] || HEAD="⚠️ Not posted to YouTube. Once it is fixed, reply **post** to try again."
+          MSG="$HEAD"$'\n\n'"- YouTube: ${YT:-❌ ${YT_WHY:-see the Actions log}}"$'\n'"- Instagram: ${IG:-❌ failed, see the Actions log}"
           gh issue comment "$ISSUE" --body "$MSG"
-          gh issue edit "$ISSUE" --remove-label ready --add-label posted
+          [ "$YT_OK" = success ] && gh issue edit "$ISSUE" --remove-label ready --add-label posted
           [ "$YT_OK" = success ] && [ "$IG_OK" = success ] && gh issue close "$ISSUE" || true

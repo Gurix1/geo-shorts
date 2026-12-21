@@ -1,13 +1,21 @@
 """Upload final.mp4 to YouTube as a Short and set its thumbnail.
 Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN, optional YT_PRIVACY (default public).
 Usage: python pipeline/publish_youtube.py episodes/<id>   -> prints the video URL"""
-import json, os, sys, requests
+import json, os, re, sys, requests
 ep = sys.argv[1]; spec = json.load(open(f"{ep}/spec.json")); y = spec["youtube"]
+def secret(name, pattern, hint):  # tolerate stray spaces, quotes, line breaks or a "NAME = " prefix pasted into the secret
+    v = os.environ.get(name, ""); m = re.search(pattern, v)
+    if not m: sys.exit(f"The GitHub secret {name} is {'empty' if not v.strip() else 'not in the right format'}. It should {hint}.")
+    return m.group(0)
+cid = secret("YT_CLIENT_ID", r"\d{6,}-[0-9a-z]+\.apps\.googleusercontent\.com", "look like 1234567890-abc123.apps.googleusercontent.com")
+csec = secret("YT_CLIENT_SECRET", r"GOCSPX-[\w-]+", "start with GOCSPX-")
+rtok = secret("YT_REFRESH_TOKEN", r"1//[\w-]+", "start with 1//")
 tok = requests.post("https://oauth2.googleapis.com/token", data={
-    "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
-    "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=60)
+    "client_id": cid, "client_secret": csec, "refresh_token": rtok, "grant_type": "refresh_token"}, timeout=60)
 def check(r, step):
     if r.status_code >= 300: sys.exit(f"{step} failed: HTTP {r.status_code} {r.text[:600]}")
+if "invalid_client" in tok.text: sys.exit("Google does not recognise YT_CLIENT_ID / YT_CLIENT_SECRET (wrong or deleted client). Copy both again from Google Cloud > Clients.")
+if "invalid_grant" in tok.text: sys.exit("The YouTube sign-in has expired or belongs to another client. Run get_youtube_token.py again and update YT_REFRESH_TOKEN.")
 check(tok, "YouTube sign-in"); H = {"Authorization": "Bearer " + tok.json()["access_token"]}
 long = spec.get("kind") == "long"
 privacy = "private" if os.path.basename(ep.rstrip("/")).startswith("test-") else os.environ.get("YT_PRIVACY", "public")
