@@ -5,7 +5,7 @@
 set -euo pipefail
 ID="$1"; ROOT="$(cd "$(dirname "$0")/.." && pwd)"; EP="$ROOT/episodes/$ID"; OUT="$EP/out"; mkdir -p "$OUT"
 # fail in seconds, not after the render, if something is missing
-python3 -c "import numpy, scipy, cv2, requests"; for c in ffmpeg ffprobe node; do command -v "$c" >/dev/null || { echo "missing: $c"; exit 1; }; done
+python3 -c "import numpy, scipy, cv2, requests, PIL"; for c in ffmpeg ffprobe node; do command -v "$c" >/dev/null || { echo "missing: $c"; exit 1; }; done
 KIND=$(python3 -c "import json;print(json.load(open('$EP/spec.json')).get('kind','short'))")
 Q="${QUALITY:-free}"
 if [ "$KIND" = long ]; then ASPECT=16:9
