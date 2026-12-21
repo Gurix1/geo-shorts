@@ -4,6 +4,7 @@
 # QUALITY=free (default, fits GitHub's 2,000 free minutes on a private repo) or QUALITY=max (public repo / own machine).
 set -euo pipefail
 ID="$1"; ROOT="$(cd "$(dirname "$0")/.." && pwd)"; EP="$ROOT/episodes/$ID"; OUT="$EP/out"; mkdir -p "$OUT"
+python3 "$ROOT/pipeline/check_spec.py" "$EP"
 # fail in seconds, not after the render, if something is missing
 python3 -c "import numpy, scipy, cv2, requests, PIL"; for c in ffmpeg ffprobe node; do command -v "$c" >/dev/null || { echo "missing: $c"; exit 1; }; done
 KIND=$(python3 -c "import json;print(json.load(open('$EP/spec.json')).get('kind','short'))")

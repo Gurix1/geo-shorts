@@ -136,7 +136,10 @@ Chart and timeline data must be real and sourced.
 - Description: 2-3 plain sentences using the main search phrase, then any limits on the data (estimates, year), then
   `Sources:` with links, then `Map imagery: NASA Blue Marble / GIBS. Voice: AI-generated (ElevenLabs).`, then 3 hashtags.
 - Tags: 10-14 specific phrases (places, names, topic). Under 450 characters in total.
+- Good example: `episodes/test-bases/spec.json`. Before committing, run `python3 pipeline/check_spec.py episodes/<id>` and fix
+  everything it lists. The build runs the same check and stops if it fails.
 
 ## Thumbnail
 2 lines, max ~14 characters each, punchy and curious, a little witty but not clickbait or exaggerated
-(no "SHOCKING", no fake or misleading claims). Pick a `beat` whose globe view fits the topic.
+(no "SHOCKING", no fake or misleading claims).
+Pick the most striking beat (net, arcs, coverage, many markers), not a plain globe. Read the words alone: they must be true by themselves. Pick a `beat` whose globe view fits the topic.

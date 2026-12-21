@@ -27,5 +27,5 @@ push to `main`, stop. Never post anything yourself: posting only happens when th
      hook style. Follow the style section in `docs/SPEC.md` closely; it changes the voice, structure and visuals.
    - Write `episodes/<id>/spec.json` following `docs/SPEC.md`. Validate: it parses as JSON, and every `say` phrase
      appears word-for-word in the script (ignoring [tags] and punctuation).
-3. Commit all new specs in one commit "<ids>: specs" (and `git rm` any handled `redo.json`), push.
+3. Run `python3 pipeline/check_spec.py episodes/<id>` for each and fix everything it lists. Then commit all new specs in one commit "<ids>: specs" (and `git rm` any handled `redo.json`), push.
    The `produce` Action builds each video in parallel and posts a preview on its issue.
