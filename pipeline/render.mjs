@@ -16,7 +16,8 @@ await p.goto(`${srv.baseUrl}/projects/${id}/index.html?aspect=${aspect}&capture=
 await p.waitForFunction(() => window.READY === true, null, { timeout: 180000 });
 const dur = await p.evaluate(() => window.EXPLAINER_META.duration);
 const from = Number(opt("--from", "0")), to = Math.min(dur, Number(opt("--to", String(dur))));
-const n0 = Math.round(from * fps), n1 = Math.round(to * fps);
+let n0 = Math.round(from * fps), n1 = Math.round(to * fps);
+const part = opt("--part", ""); if (part) { const [k, n] = part.split("/").map(Number), T = n1; n0 = Math.floor(T * k / n); n1 = Math.floor(T * (k + 1) / n); }  // --part 2/6 = third of six slices
 const ff = spawn("ffmpeg", ["-v", "error", "-y", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", String(fps), "-i", "-",
   "-vf", `scale=${outSize.replace("x", ":")}:flags=lanczos,format=yuv420p`, "-c:v", "libx264", "-preset", process.env.X264_PRESET || "veryfast",
   "-crf", process.env.X264_CRF || "16", "-profile:v", "high", "-tune", "animation", "-g", String(fps * 2), "-movflags", "+faststart", out], { stdio: ["pipe", "inherit", "inherit"] });
