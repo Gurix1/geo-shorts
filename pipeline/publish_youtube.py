@@ -6,8 +6,11 @@ ep = sys.argv[1]; spec = json.load(open(f"{ep}/spec.json")); y = spec["youtube"]
 tok = requests.post("https://oauth2.googleapis.com/token", data={
     "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
     "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=60)
-tok.raise_for_status(); H = {"Authorization": "Bearer " + tok.json()["access_token"]}
+def check(r, step):
+    if r.status_code >= 300: sys.exit(f"{step} failed: HTTP {r.status_code} {r.text[:600]}")
+check(tok, "YouTube sign-in"); H = {"Authorization": "Bearer " + tok.json()["access_token"]}
 long = spec.get("kind") == "long"
+privacy = "private" if os.path.basename(ep.rstrip("/")).startswith("test-") else os.environ.get("YT_PRIVACY", "public")
 title = y["title"] if long or "#shorts" in y["title"].lower() else (y["title"][:91] + " #Shorts")
 desc = y["description"]
 try:
@@ -17,15 +20,15 @@ try:
 except Exception: pass
 meta = {"snippet": {"title": title[:100], "description": desc[:4900], "tags": y.get("tags", [])[:15],
                     "categoryId": y.get("categoryId", "25"), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
-        "status": {"privacyStatus": os.environ.get("YT_PRIVACY", "public"), "selfDeclaredMadeForKids": False}}
+        "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}}
 path = f"{ep}/out/final.mp4"; size = os.path.getsize(path)
 r = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                   headers={**H, "Content-Type": "application/json", "X-Upload-Content-Type": "video/mp4",
                            "X-Upload-Content-Length": str(size)}, json=meta, timeout=60)
-r.raise_for_status()
+check(r, "Starting upload")
 with open(path, "rb") as f:
     up = requests.put(r.headers["Location"], headers={**H, "Content-Type": "video/mp4"}, data=f, timeout=1800)
-up.raise_for_status(); vid = up.json()["id"]
+check(up, "Upload"); vid = up.json()["id"]
 t = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
                   headers={**H, "Content-Type": "image/jpeg"}, data=open(f"{ep}/out/thumb.jpg", "rb").read(), timeout=120)
 if t.status_code >= 300: print("thumbnail not set:", t.status_code, t.text[:200], file=sys.stderr)
