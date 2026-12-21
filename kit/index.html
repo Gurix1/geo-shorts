@@ -119,6 +119,13 @@ function drawProps(B,t,bw){for(const pr of B.props||[]){const f=ICON[pr.icon]||I
   if(pr.badge!==false){ctx.fillStyle="rgba(5,15,28,.78)";ctx.beginPath();ctx.arc(0,0,s*1.25,0,7);ctx.fill();ctx.shadowBlur=0;ctx.strokeStyle=col(pr.color||"yellow");ctx.lineWidth=3;ctx.stroke();}
   ctx.rotate(pr.icon==="plane"||pr.icon==="missile"||pr.icon==="ship"||pr.icon==="tanker"?(pr.icon==="ship"||pr.icon==="tanker"?0:ang):0);ctx.scale(s*.78,s*.78);f(ctx,col(pr.color||"yellow"));ctx.restore();
   if(pr.label)text(pr.label,q.x+(pr.dx||0),q.y+(pr.dy||0)+s*1.25+30,{size:30,weight:700,color:"#fff",align:"center",alpha:a*fa,strokeColor:"rgba(3,10,22,.8)",strokeWidth:6,role:"map"});}}
+// ---------- sea/air routes through waypoints, and circular areas (ice, range, exclusion zone)
+const ROUTE_PTS=new Map();function routePts(r){let o=ROUTE_PTS.get(r);if(o)return o;o=[];const V=r.points.map(q=>vec(q[0],q[1]));for(let i=0;i<V.length-1;i++){const om=V[i].angleTo(V[i+1]),n=Math.max(2,Math.ceil(om/R/1.2));for(let k=i?1:0;k<=n;k++){const f=k/n;o.push(V[i].clone().multiplyScalar(Math.sin((1-f)*om)/Math.sin(om)).add(V[i+1].clone().multiplyScalar(Math.sin(f*om)/Math.sin(om))).multiplyScalar(1.002));}}
+ let L=[0];for(let i=1;i<o.length;i++)L.push(L[i-1]+o[i].distanceTo(o[i-1]));o.len=L;ROUTE_PTS.set(r,o);return o;}
+function drawRoute(r,t){const a=Math.min(P(t,r.at,r.at+.2),1-P(t,r.t1-.3,r.t1));if(a<=0)return;const o=routePts(r),T=o.len[o.len.length-1]*P(t,r.at,r.at+(r.dur||2.4),Easing.easeInOutCubic);let i=1;while(i<o.length-1&&o.len[i]<T)i++;const f=clamp((T-o.len[i-1])/Math.max(1e-6,o.len[i]-o.len[i-1]),0,1),head=o[i-1].clone().lerp(o[i],f),pts=o.slice(0,i).concat([head]),c=col(r.color||"yellow");
+ ctx.save();if(r.dashed)ctx.setLineDash([18,16]);strokePts(pts,1,"rgba(3,8,18,.55)",(r.width||8)+7,a);strokePts(pts,1,c,r.width||8,a,14);ctx.restore();
+ const q=proj(head);if(q.vis&&r.icon!==false){const s=r.size||34,f2=ICON[r.icon||"ship"];ctx.save();ctx.globalAlpha=a*smoothstep(0,.2,facing(head));ctx.translate(q.x,q.y);ctx.fillStyle="rgba(5,15,28,.88)";ctx.beginPath();ctx.arc(0,0,s*1.25,0,7);ctx.fill();ctx.strokeStyle=c;ctx.lineWidth=4;ctx.stroke();ctx.scale(s*.78,s*.78);f2(ctx,c);ctx.restore();}}
+function drawArea(z,t){const a=Math.min(P(t,z.at,z.at+.7,Easing.easeOutCubic),1-P(t,z.t1-.3,z.t1));if(a<=0)return;const m={p:vec(z.lat,z.lon,1.001)},k=(z.radius+((z.to??z.radius)-z.radius)*P(t,z.at+.3,z.at+.3+(z.dur||2.5)))*R;ringAt(m,k*(.85+.15*a),hexA(z.color||"white",(z.alpha??.4)*a));ctx.save();ctx.strokeStyle=hexA(z.color||"white",.9*a);ctx.lineWidth=4;ctx.stroke();ctx.restore();}
 // ---------- flags (flag-icons, MIT), pre-drawn once
 const FLAG={};{const need=new Set();for(const b of beats){for(const f of b.flags||[])need.add(f.code);for(const h of b.headline||[])if(h.flag)need.add(h.flag);for(const r of b.compare?.rows||[])if(r.flag)need.add(r.flag);}
  for(const c of need){try{const im=new Image();im.width=640;im.height=480;im.src=`assets/flags/${c}.svg`;await im.decode();const k=document.createElement("canvas");k.width=400;k.height=300;k.getContext("2d").drawImage(im,0,0,400,300);FLAG[c]=k;}catch(e){console.log("flag missing",c);}}}
@@ -187,6 +194,8 @@ function frame(t){
   for(const f of B.fill||[]){const k=P(t,f.at,f.at+.6,Easing.easeOutCubic)*bw;if(k>0)outline(f.id,k,hexA(f.color||"yellow",f.alpha??.34),hexA(f.color||"yellow",.95));}
   for(const r of B.arcs||[]){const A=byN[r.from],Bm=byN[r.to];if(!A||!Bm)continue;const k=P(t,r.at,r.at+(r.dur||1.4));if(k<=0)continue;const e=strokePts(arcPts(A.p,Bm.p,r.lift??.07),k,col(r.color||"yellow"),7,bw,18);
    if(k<1&&e&&e.vis){ctx.save();ctx.globalAlpha=bw;ctx.fillStyle="#fff";ctx.shadowColor=col(r.color||"yellow");ctx.shadowBlur=26;ctx.beginPath();ctx.arc(e.x,e.y,11,0,7);ctx.fill();ctx.restore();}}}
+ for(const B of beats){for(const z of B.areas||[])if(t>=z.at&&t<=z.t1)drawArea(z,t);}
+ for(const B of beats){for(const r of B.routes||[])if(t>=r.at&&t<=r.t1)drawRoute(r,t);}
  // net + coverage (persist after their start)
  const netB=beats.find(B=>B.net!=null),covB=beats.find(B=>B.coverage!=null);
  if(netB&&t>netB.net){const flash=1+1.2*Math.exp(-Math.max(0,t-(TL.duration-1))*3)*(t>TL.duration-1?1:0);E.forEach((e,k)=>{const s=netB.net+((M[e[0]].lon+180)/360)*1.2+(k%5)*.03;const kk=P(t,s,s+1);if(kk>0)strokePts(arcPts(M[e[0]].p,M[e[1]].p,Math.min(.18,e[2]*.35),48),kk,"#ff8f7f",3.2,.85,14*flash);});}

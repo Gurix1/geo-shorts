@@ -114,6 +114,12 @@ Any element with `say` appears on that word; without it, it appears at the beat 
 "shots": [{"say": "over fifty thousand", "cam": {"lat": 31, "lon": 131, "alt": 1.75, "tilt": 9}}],   // extra camera moves inside a beat
 "cam":   {"push": 0.018, "night": true}                                                  // push = slow zoom-in speed (default on); night = city lights (alt > 3.7)
 ```
+```json
+"routes": [{"points": [[31, 122.5], [25, 120], [1.3, 104.3]], "color": "orange", "icon": "ship", "dur": 3, "dashed": false, "hold": 1, "say": "through Suez"}],
+"areas":  [{"lat": 90, "lon": 0, "radius": 10.9, "to": 7, "color": "white", "alpha": 0.4, "hold": 1, "say": "ice"}]
+```
+- `routes` draw a line through real waypoints ([lat, lon]) with a moving icon at its tip. Use them for shipping lanes, pipelines, flights. Put enough
+  waypoints that the line never crosses land. `areas` are circles (radius in degrees, 1° = 111 km; `to` makes it grow or shrink). `hold` keeps them for more beats.
 - Something new on screen every 2-3 s, a new camera move at least every 5 s. Leave 2 s or more between camera moves.
 - When a country is named: colour it and/or show its flag. When something travels (oil, ships, planes, troops, gas): move a `prop` along the route.
 - `night` suits secret, energy, economy or "while the world sleeps" moments. At most 1-2 beats per video.

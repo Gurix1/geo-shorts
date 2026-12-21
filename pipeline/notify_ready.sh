@@ -36,9 +36,10 @@ Timing: $WARN}
 Reply **post** to publish to YouTube + Instagram · **redo: your notes** to remake · **skip** to drop today."
 for l in episode ready posted; do gh label create "$l" --force >/dev/null 2>&1 || true; done
 if [ -z "$ISSUE" ]; then  # test build: open its own approval issue (uploads of test-* are always private)
-  gh issue create --title "🧪 Test video: $ID" --label episode --label ready --body "$BODY
+  case "$ID" in test-*) T="🧪 Test video: $ID"; NOTE="_Test: posting uploads it to YouTube as **private**, so only you can see it._";; *) T="🎬 $TITLE"; NOTE="";; esac
+  gh issue create --title "$T" --label episode --label ready --body "$BODY
 
-_Test: posting uploads it to YouTube as **private**, so only you can see it._
+$NOTE
 
 <!-- ep:$ID -->"; exit 0
 fi

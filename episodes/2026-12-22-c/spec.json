@@ -1,0 +1,1692 @@
+{
+  "id": "2026-12-22-c",
+  "title": "The shortcut over the North Pole",
+  "kind": "short",
+  "script": "[intrigued] On a flat map, the top of the world looks like a dead end. [short pause] On a globe, it's a shortcut. So why does China want to sail across the Arctic? [confident] First, distance. Shanghai to Rotterdam, through Suez, is more than nineteen thousand kilometres. Along Russia's Arctic coast? Under fifteen thousand. [storytelling] Last year, a Chinese container ship reached Britain that way in just twenty days. Through Suez, it's usually around forty. [serious] Second, chokepoints. Malacca. The Red Sea. Suez. The Arctic skips them all. But here's the catch. Russia controls that route. [whispers] So China is looking even further north, straight across the top of the world, through international waters. [short pause] The problem? Ice. The most optimistic forecasts say cargo ships could cross as early as twenty thirty-two. [building energy] The last great trade routes were dug. This one is melting open.",
+  "markers": [
+    {
+      "name": "Shanghai",
+      "lat": 31.2,
+      "lon": 121.6,
+      "color": "yellow"
+    },
+    {
+      "name": "Rotterdam",
+      "lat": 51.95,
+      "lon": 4.1,
+      "color": "yellow"
+    },
+    {
+      "name": "Felixstowe",
+      "lat": 51.95,
+      "lon": 1.32,
+      "color": "white"
+    },
+    {
+      "name": "Malacca",
+      "lat": 2.5,
+      "lon": 101.5
+    },
+    {
+      "name": "Red Sea",
+      "lat": 12.6,
+      "lon": 43.4
+    },
+    {
+      "name": "Suez",
+      "lat": 30.0,
+      "lon": 32.55
+    }
+  ],
+  "beats": [
+    {
+      "say": "On a flat map",
+      "cam": {
+        "lat": 8,
+        "lon": 60,
+        "alt": 4.9,
+        "drift": 5
+      },
+      "headline": [
+        {
+          "text": "The top of the world?",
+          "size": 88
+        },
+        {
+          "text": "Looks like a dead end.",
+          "size": 72,
+          "color": "yellow",
+          "say": "looks like a dead end"
+        }
+      ]
+    },
+    {
+      "say": "On a globe",
+      "cam": {
+        "lat": 72,
+        "lon": 75,
+        "alt": 4.3,
+        "drift": 7
+      },
+      "headline": [
+        {
+          "text": "On a globe…",
+          "size": 88
+        },
+        {
+          "text": "it’s a shortcut.",
+          "size": 112,
+          "color": "yellow",
+          "say": "it's a shortcut"
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              31,
+              122.6
+            ],
+            [
+              32.8,
+              127
+            ],
+            [
+              34.4,
+              129.5
+            ],
+            [
+              38,
+              133
+            ],
+            [
+              43,
+              138.3
+            ],
+            [
+              45.8,
+              141.8
+            ],
+            [
+              46.6,
+              146
+            ],
+            [
+              49.5,
+              155.6
+            ],
+            [
+              55,
+              164.5
+            ],
+            [
+              60,
+              174
+            ],
+            [
+              64,
+              -173
+            ],
+            [
+              66,
+              -169
+            ],
+            [
+              71,
+              -171
+            ],
+            [
+              80,
+              -176
+            ],
+            [
+              86.5,
+              175
+            ],
+            [
+              88.5,
+              20
+            ],
+            [
+              84,
+              6
+            ],
+            [
+              79,
+              3
+            ],
+            [
+              72,
+              4
+            ],
+            [
+              64,
+              1.5
+            ],
+            [
+              56,
+              3.2
+            ],
+            [
+              52.2,
+              3.7
+            ]
+          ],
+          "color": "yellow",
+          "dur": 1.3,
+          "hold": 1,
+          "dashed": true
+        }
+      ]
+    },
+    {
+      "say": "So why does China",
+      "cam": {
+        "lat": 58,
+        "lon": 105,
+        "alt": 3.7,
+        "drift": 4
+      },
+      "headline": [
+        {
+          "text": "Why does China",
+          "size": 88,
+          "flag": "cn"
+        },
+        {
+          "text": "want the Arctic?",
+          "size": 104,
+          "color": "yellow",
+          "say": "sail across"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Arctic Ocean",
+          "lat": 80,
+          "lon": 100,
+          "color": "sky",
+          "size": 46,
+          "say": "the Arctic"
+        }
+      ]
+    },
+    {
+      "say": "First, distance",
+      "cam": {
+        "lat": 24,
+        "lon": 68,
+        "alt": 5.5,
+        "drift": 0
+      },
+      "dots": [
+        "Shanghai",
+        "Rotterdam"
+      ],
+      "focus": [
+        "Shanghai",
+        "Rotterdam"
+      ],
+      "headline": [
+        {
+          "text": "1. Distance",
+          "size": 104
+        }
+      ],
+      "labels": [
+        {
+          "text": "Shanghai",
+          "marker": "Shanghai",
+          "size": 42,
+          "dy": 52,
+          "align": "right",
+          "dx": -10
+        },
+        {
+          "text": "Rotterdam",
+          "marker": "Rotterdam",
+          "size": 42,
+          "dy": -44
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              31,
+              122.6
+            ],
+            [
+              25.2,
+              120
+            ],
+            [
+              21.5,
+              117.5
+            ],
+            [
+              12,
+              111.5
+            ],
+            [
+              5,
+              106.3
+            ],
+            [
+              1.3,
+              104.4
+            ],
+            [
+              2.9,
+              101
+            ],
+            [
+              5.9,
+              97.2
+            ],
+            [
+              6,
+              94
+            ],
+            [
+              5.5,
+              80.5
+            ],
+            [
+              8.3,
+              73
+            ],
+            [
+              12.3,
+              52
+            ],
+            [
+              12.3,
+              45
+            ],
+            [
+              12.6,
+              43.3
+            ],
+            [
+              16,
+              41
+            ],
+            [
+              21,
+              38
+            ],
+            [
+              27,
+              34.4
+            ],
+            [
+              29.7,
+              32.6
+            ],
+            [
+              31.5,
+              32.4
+            ],
+            [
+              33.6,
+              27.5
+            ],
+            [
+              35.6,
+              20
+            ],
+            [
+              36.8,
+              13
+            ],
+            [
+              37.6,
+              10.6
+            ],
+            [
+              37.8,
+              5
+            ],
+            [
+              36.2,
+              -2.5
+            ],
+            [
+              35.95,
+              -5.6
+            ],
+            [
+              36.4,
+              -9
+            ],
+            [
+              39,
+              -10.3
+            ],
+            [
+              43.6,
+              -10
+            ],
+            [
+              48.7,
+              -6
+            ],
+            [
+              50.1,
+              -1
+            ],
+            [
+              51.1,
+              1.6
+            ],
+            [
+              52,
+              3.7
+            ]
+          ],
+          "color": "orange",
+          "dur": 3.4,
+          "say": "Shanghai to Rotterdam",
+          "hold": 0
+        }
+      ],
+      "shots": [
+        {
+          "say": "is more than",
+          "cam": {
+            "lat": 24,
+            "lon": 58,
+            "alt": 4.9
+          }
+        }
+      ],
+      "counter": {
+        "value": 19400,
+        "suffix": " km",
+        "label": "through Suez",
+        "say": "nineteen thousand",
+        "size": 150,
+        "color": "orange",
+        "y": 470
+      }
+    },
+    {
+      "say": "Along Russia's Arctic coast",
+      "cam": {
+        "lat": 64,
+        "lon": 88,
+        "alt": 4.1,
+        "drift": 2
+      },
+      "focus": [
+        "Shanghai",
+        "Rotterdam"
+      ],
+      "headline": [
+        {
+          "text": "Along Russia’s coast",
+          "size": 84,
+          "flag": "ru"
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              31,
+              122.6
+            ],
+            [
+              32.8,
+              127
+            ],
+            [
+              34.4,
+              129.5
+            ],
+            [
+              38,
+              133
+            ],
+            [
+              43,
+              138.3
+            ],
+            [
+              45.8,
+              141.8
+            ],
+            [
+              46.6,
+              146
+            ],
+            [
+              49.5,
+              155.6
+            ],
+            [
+              55,
+              164.5
+            ],
+            [
+              60,
+              174
+            ],
+            [
+              64,
+              -173
+            ],
+            [
+              66,
+              -169
+            ],
+            [
+              68.8,
+              -173
+            ],
+            [
+              70.6,
+              179
+            ],
+            [
+              70.6,
+              168
+            ],
+            [
+              72.5,
+              152
+            ],
+            [
+              74.4,
+              141
+            ],
+            [
+              76,
+              125
+            ],
+            [
+              78,
+              103
+            ],
+            [
+              77,
+              90
+            ],
+            [
+              77.3,
+              72
+            ],
+            [
+              76,
+              52
+            ],
+            [
+              73,
+              32
+            ],
+            [
+              71.8,
+              19
+            ],
+            [
+              66.5,
+              6
+            ],
+            [
+              61.5,
+              2.4
+            ],
+            [
+              56,
+              3.2
+            ],
+            [
+              52.2,
+              3.7
+            ]
+          ],
+          "color": "sky",
+          "dur": 2.4
+        }
+      ],
+      "counter": {
+        "value": 14500,
+        "suffix": " km",
+        "label": "about 5,000 km shorter",
+        "say": "Under fifteen thousand",
+        "size": 150,
+        "color": "sky",
+        "y": 470
+      }
+    },
+    {
+      "say": "Last year",
+      "cam": {
+        "lat": 60,
+        "lon": 14,
+        "alt": 2.7,
+        "tilt": 5
+      },
+      "dots": [
+        "Felixstowe"
+      ],
+      "focus": [
+        "Felixstowe"
+      ],
+      "headline": [
+        {
+          "text": "October 2025",
+          "size": 72,
+          "weight": 700
+        },
+        {
+          "text": "China → Britain",
+          "size": 100,
+          "color": "yellow",
+          "flag": "gb"
+        },
+        {
+          "text": "“Istanbul Bridge”, 20 days",
+          "size": 62,
+          "weight": 700,
+          "say": "twenty days"
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              78,
+              103
+            ],
+            [
+              77,
+              90
+            ],
+            [
+              77.3,
+              72
+            ],
+            [
+              76,
+              52
+            ],
+            [
+              73,
+              32
+            ],
+            [
+              71.8,
+              19
+            ],
+            [
+              66.5,
+              6
+            ],
+            [
+              61.5,
+              2.4
+            ],
+            [
+              56,
+              3.2
+            ],
+            [
+              52.0,
+              1.9
+            ]
+          ],
+          "color": "sky",
+          "dur": 2.8
+        }
+      ],
+      "labels": [
+        {
+          "text": "Felixstowe",
+          "marker": "Felixstowe",
+          "size": 42,
+          "dy": 50
+        }
+      ],
+      "shots": [
+        {
+          "say": "twenty days",
+          "cam": {
+            "lat": 55.5,
+            "lon": 2,
+            "alt": 1.7,
+            "tilt": 8
+          }
+        }
+      ]
+    },
+    {
+      "say": "Through Suez, it's usually",
+      "cam": {
+        "lat": 45,
+        "lon": 40,
+        "alt": 4.8,
+        "drift": 2
+      },
+      "compare": {
+        "title": "China to Europe by sea",
+        "rows": [
+          {
+            "label": "Arctic",
+            "value": 20,
+            "display": "20 days",
+            "color": "sky"
+          },
+          {
+            "label": "Suez",
+            "value": 40,
+            "display": "~40 days",
+            "color": "orange",
+            "say": "around forty"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Second, chokepoints",
+      "cam": {
+        "lat": -6,
+        "lon": 70,
+        "alt": 4.7,
+        "drift": 0
+      },
+      "dots": [
+        "Malacca",
+        "Red Sea",
+        "Suez"
+      ],
+      "focus": [
+        "Malacca",
+        "Red Sea",
+        "Suez"
+      ],
+      "headline": [
+        {
+          "text": "2. Chokepoints",
+          "size": 104
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              31,
+              122.6
+            ],
+            [
+              25.2,
+              120
+            ],
+            [
+              21.5,
+              117.5
+            ],
+            [
+              12,
+              111.5
+            ],
+            [
+              5,
+              106.3
+            ],
+            [
+              1.3,
+              104.4
+            ],
+            [
+              2.9,
+              101
+            ],
+            [
+              5.9,
+              97.2
+            ],
+            [
+              6,
+              94
+            ],
+            [
+              5.5,
+              80.5
+            ],
+            [
+              8.3,
+              73
+            ],
+            [
+              12.3,
+              52
+            ],
+            [
+              12.3,
+              45
+            ],
+            [
+              12.6,
+              43.3
+            ],
+            [
+              16,
+              41
+            ],
+            [
+              21,
+              38
+            ],
+            [
+              27,
+              34.4
+            ],
+            [
+              29.7,
+              32.6
+            ],
+            [
+              31.5,
+              32.4
+            ],
+            [
+              33.6,
+              27.5
+            ],
+            [
+              35.6,
+              20
+            ],
+            [
+              36.8,
+              13
+            ],
+            [
+              37.6,
+              10.6
+            ],
+            [
+              37.8,
+              5
+            ],
+            [
+              36.2,
+              -2.5
+            ],
+            [
+              35.95,
+              -5.6
+            ],
+            [
+              36.4,
+              -9
+            ],
+            [
+              39,
+              -10.3
+            ],
+            [
+              43.6,
+              -10
+            ],
+            [
+              48.7,
+              -6
+            ],
+            [
+              50.1,
+              -1
+            ],
+            [
+              51.1,
+              1.6
+            ],
+            [
+              52,
+              3.7
+            ]
+          ],
+          "color": "orange",
+          "dur": 1.2,
+          "icon": false,
+          "hold": 0
+        }
+      ],
+      "labels": [
+        {
+          "text": "Malacca",
+          "marker": "Malacca",
+          "size": 48,
+          "color": "yellow",
+          "say": "Malacca"
+        },
+        {
+          "text": "Red Sea",
+          "marker": "Red Sea",
+          "size": 48,
+          "color": "yellow",
+          "say": "The Red Sea",
+          "dy": 54
+        },
+        {
+          "text": "Suez",
+          "marker": "Suez",
+          "size": 48,
+          "color": "yellow",
+          "say": "Suez. The",
+          "dy": -46
+        }
+      ],
+      "props": [
+        {
+          "icon": "warning",
+          "marker": "Malacca",
+          "size": 32,
+          "dy": 70,
+          "badge": false,
+          "say": "Malacca",
+          "color": "red"
+        },
+        {
+          "icon": "warning",
+          "marker": "Red Sea",
+          "size": 32,
+          "dx": -80,
+          "badge": false,
+          "say": "The Red Sea",
+          "color": "red"
+        },
+        {
+          "icon": "warning",
+          "marker": "Suez",
+          "size": 32,
+          "dx": -80,
+          "badge": false,
+          "say": "Suez. The",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "say": "The Arctic skips them all",
+      "cam": {
+        "lat": 68,
+        "lon": 80,
+        "alt": 4.2,
+        "drift": 4
+      },
+      "headline": [
+        {
+          "text": "The Arctic",
+          "size": 88
+        },
+        {
+          "text": "skips them all.",
+          "size": 104,
+          "color": "yellow"
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              31,
+              122.6
+            ],
+            [
+              32.8,
+              127
+            ],
+            [
+              34.4,
+              129.5
+            ],
+            [
+              38,
+              133
+            ],
+            [
+              43,
+              138.3
+            ],
+            [
+              45.8,
+              141.8
+            ],
+            [
+              46.6,
+              146
+            ],
+            [
+              49.5,
+              155.6
+            ],
+            [
+              55,
+              164.5
+            ],
+            [
+              60,
+              174
+            ],
+            [
+              64,
+              -173
+            ],
+            [
+              66,
+              -169
+            ],
+            [
+              68.8,
+              -173
+            ],
+            [
+              70.6,
+              179
+            ],
+            [
+              70.6,
+              168
+            ],
+            [
+              72.5,
+              152
+            ],
+            [
+              74.4,
+              141
+            ],
+            [
+              76,
+              125
+            ],
+            [
+              78,
+              103
+            ],
+            [
+              77,
+              90
+            ],
+            [
+              77.3,
+              72
+            ],
+            [
+              76,
+              52
+            ],
+            [
+              73,
+              32
+            ],
+            [
+              71.8,
+              19
+            ],
+            [
+              66.5,
+              6
+            ],
+            [
+              61.5,
+              2.4
+            ],
+            [
+              56,
+              3.2
+            ],
+            [
+              52.2,
+              3.7
+            ]
+          ],
+          "color": "sky",
+          "dur": 1.6,
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "say": "But here's the catch",
+      "cam": {
+        "lat": 70,
+        "lon": 100,
+        "alt": 3.0,
+        "tilt": 3,
+        "drift": 3
+      },
+      "headline": [
+        {
+          "text": "The catch:",
+          "size": 80
+        },
+        {
+          "text": "Russia controls it.",
+          "size": 104,
+          "color": "red",
+          "say": "Russia controls"
+        }
+      ],
+      "flags": [
+        {
+          "code": "ru",
+          "lat": 64,
+          "lon": 100,
+          "size": 130,
+          "say": "Russia controls"
+        }
+      ]
+    },
+    {
+      "say": "So China is looking",
+      "cam": {
+        "lat": 76,
+        "lon": 60,
+        "alt": 4.2,
+        "drift": 6,
+        "night": true
+      },
+      "headline": [
+        {
+          "text": "So China looks",
+          "size": 88,
+          "flag": "cn"
+        },
+        {
+          "text": "even further north.",
+          "size": 100,
+          "color": "yellow",
+          "say": "further north"
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              31,
+              122.6
+            ],
+            [
+              32.8,
+              127
+            ],
+            [
+              34.4,
+              129.5
+            ],
+            [
+              38,
+              133
+            ],
+            [
+              43,
+              138.3
+            ],
+            [
+              45.8,
+              141.8
+            ],
+            [
+              46.6,
+              146
+            ],
+            [
+              49.5,
+              155.6
+            ],
+            [
+              55,
+              164.5
+            ],
+            [
+              60,
+              174
+            ],
+            [
+              64,
+              -173
+            ],
+            [
+              66,
+              -169
+            ],
+            [
+              71,
+              -171
+            ],
+            [
+              80,
+              -176
+            ],
+            [
+              86.5,
+              175
+            ],
+            [
+              88.5,
+              20
+            ],
+            [
+              84,
+              6
+            ],
+            [
+              79,
+              3
+            ],
+            [
+              72,
+              4
+            ],
+            [
+              64,
+              1.5
+            ],
+            [
+              56,
+              3.2
+            ],
+            [
+              52.2,
+              3.7
+            ]
+          ],
+          "color": "yellow",
+          "dur": 3.6,
+          "say": "straight across",
+          "hold": 1
+        }
+      ],
+      "shots": [
+        {
+          "say": "straight across",
+          "cam": {
+            "lat": 84,
+            "lon": 85,
+            "alt": 2.9,
+            "drift": 5
+          }
+        }
+      ],
+      "labels": [
+        {
+          "text": "International waters",
+          "lat": 87,
+          "lon": 60,
+          "size": 42,
+          "color": "white",
+          "say": "international waters",
+          "dy": 70
+        }
+      ]
+    },
+    {
+      "say": "The problem",
+      "cam": {
+        "lat": 82,
+        "lon": 70,
+        "alt": 3.3,
+        "drift": 5
+      },
+      "headline": [
+        {
+          "text": "The problem?",
+          "size": 88
+        },
+        {
+          "text": "Ice.",
+          "size": 170,
+          "color": "sky",
+          "say": "Ice."
+        }
+      ],
+      "areas": [
+        {
+          "lat": 87,
+          "lon": -160,
+          "radius": 11,
+          "color": "white",
+          "alpha": 0.55,
+          "say": "Ice.",
+          "hold": 0
+        }
+      ],
+      "labels": [
+        {
+          "text": "Sept 2026 ice: 4.6 million km²",
+          "lat": 77,
+          "lon": 75,
+          "size": 38,
+          "say": "Ice.",
+          "dy": 40
+        }
+      ]
+    },
+    {
+      "say": "The most optimistic",
+      "cam": {
+        "lat": 78,
+        "lon": 40,
+        "alt": 4.2,
+        "drift": 6
+      },
+      "shots": [
+        {
+          "say": "as early as",
+          "cam": {
+            "lat": 80,
+            "lon": 75,
+            "alt": 3.6,
+            "drift": 5
+          }
+        }
+      ],
+      "headline": [
+        {
+          "text": "Cargo ships could cross",
+          "size": 72,
+          "weight": 700
+        },
+        {
+          "text": "as early as 2032",
+          "size": 112,
+          "color": "yellow",
+          "say": "as early as"
+        },
+        {
+          "text": "in the most optimistic forecasts",
+          "size": 54,
+          "weight": 700,
+          "say": "as early as"
+        }
+      ],
+      "areas": [
+        {
+          "lat": 87,
+          "lon": -160,
+          "radius": 11,
+          "to": 6,
+          "dur": 3.5,
+          "color": "white",
+          "alpha": 0.5
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              31,
+              122.6
+            ],
+            [
+              32.8,
+              127
+            ],
+            [
+              34.4,
+              129.5
+            ],
+            [
+              38,
+              133
+            ],
+            [
+              43,
+              138.3
+            ],
+            [
+              45.8,
+              141.8
+            ],
+            [
+              46.6,
+              146
+            ],
+            [
+              49.5,
+              155.6
+            ],
+            [
+              55,
+              164.5
+            ],
+            [
+              60,
+              174
+            ],
+            [
+              64,
+              -173
+            ],
+            [
+              66,
+              -169
+            ],
+            [
+              71,
+              -171
+            ],
+            [
+              80,
+              -176
+            ],
+            [
+              86.5,
+              175
+            ],
+            [
+              88.5,
+              20
+            ],
+            [
+              84,
+              6
+            ],
+            [
+              79,
+              3
+            ],
+            [
+              72,
+              4
+            ],
+            [
+              64,
+              1.5
+            ],
+            [
+              56,
+              3.2
+            ],
+            [
+              52.2,
+              3.7
+            ]
+          ],
+          "color": "yellow",
+          "dur": 3,
+          "say": "cargo ships could",
+          "hold": 2
+        }
+      ]
+    },
+    {
+      "say": "The last great trade",
+      "cam": {
+        "lat": 34,
+        "lon": 36,
+        "alt": 2.3,
+        "tilt": 5
+      },
+      "focus": [
+        "Suez"
+      ],
+      "headline": [
+        {
+          "text": "The last great routes",
+          "size": 84
+        },
+        {
+          "text": "were dug.",
+          "size": 112,
+          "color": "orange",
+          "say": "were dug"
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              31,
+              122.6
+            ],
+            [
+              25.2,
+              120
+            ],
+            [
+              21.5,
+              117.5
+            ],
+            [
+              12,
+              111.5
+            ],
+            [
+              5,
+              106.3
+            ],
+            [
+              1.3,
+              104.4
+            ],
+            [
+              2.9,
+              101
+            ],
+            [
+              5.9,
+              97.2
+            ],
+            [
+              6,
+              94
+            ],
+            [
+              5.5,
+              80.5
+            ],
+            [
+              8.3,
+              73
+            ],
+            [
+              12.3,
+              52
+            ],
+            [
+              12.3,
+              45
+            ],
+            [
+              12.6,
+              43.3
+            ],
+            [
+              16,
+              41
+            ],
+            [
+              21,
+              38
+            ],
+            [
+              27,
+              34.4
+            ],
+            [
+              29.7,
+              32.6
+            ],
+            [
+              31.5,
+              32.4
+            ],
+            [
+              33.6,
+              27.5
+            ],
+            [
+              35.6,
+              20
+            ],
+            [
+              36.8,
+              13
+            ],
+            [
+              37.6,
+              10.6
+            ],
+            [
+              37.8,
+              5
+            ],
+            [
+              36.2,
+              -2.5
+            ],
+            [
+              35.95,
+              -5.6
+            ],
+            [
+              36.4,
+              -9
+            ],
+            [
+              39,
+              -10.3
+            ],
+            [
+              43.6,
+              -10
+            ],
+            [
+              48.7,
+              -6
+            ],
+            [
+              50.1,
+              -1
+            ],
+            [
+              51.1,
+              1.6
+            ],
+            [
+              52,
+              3.7
+            ]
+          ],
+          "color": "orange",
+          "dur": 0.8,
+          "icon": false
+        }
+      ],
+      "labels": [
+        {
+          "text": "Suez Canal",
+          "marker": "Suez",
+          "size": 46
+        }
+      ]
+    },
+    {
+      "say": "This one is melting",
+      "cam": {
+        "lat": 76,
+        "lon": 70,
+        "alt": 4.4,
+        "drift": 7
+      },
+      "headline": [
+        {
+          "text": "This one is",
+          "size": 92
+        },
+        {
+          "text": "melting open.",
+          "size": 132,
+          "color": "sky",
+          "say": "melting open"
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "beat": 14,
+    "y": 400,
+    "lines": [
+      {
+        "text": "CHINA’S SHORTCUT",
+        "color": "yellow",
+        "size": 140
+      },
+      {
+        "text": "OVER THE POLE",
+        "color": "white",
+        "size": 130
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Why China Wants an Arctic Shipping Route to Europe",
+    "description": "Why does China want an Arctic shipping route? On a globe, the top of the world is a shortcut between Asia and Europe: about 5,000 km shorter than going through the Suez Canal, and far from the chokepoints at Malacca and the Red Sea. The catch: Russia controls today’s Northern Sea Route, so Beijing is also looking at a future route straight across the Central Arctic Ocean.\n\nNotes: distances are for Shanghai–Rotterdam and vary by source and route. The 40-day Suez time is the figure quoted by Chinese state media; a direct sailing can be faster. The Arctic routes are mostly seasonal, and 2032 is an optimistic projection. Lines on the map are simplified, and the ice circle shows approximate size, not shape.\n\nSources:\n- Lloyd’s List, 18 Dec 2026: https://www.lloydslist.com/LL1159643/China-eyes-central-Arctic-shipping-route-beyond-Russia%E2%80%99s-control\n- PierNext (Port of Barcelona), route distances: https://piernext.portdebarcelona.cat/?p=20925\n- The Maritime Executive, Istanbul Bridge voyage: https://maritime-executive.com/article/video-china-sets-speed-record-as-boxship-completes-arctic-transit-to-uk\n- NSIDC, 2026 Arctic sea ice minimum: https://nsidc.org/sea-ice-today/analyses/arctic-sea-ice-minimum-ties-tenth-lowest-0\n\nMap imagery: NASA Blue Marble / GIBS. Voice: AI-generated (ElevenLabs).\n\n#geopolitics #arctic #china",
+    "tags": [
+      "Arctic shipping route",
+      "China Arctic",
+      "Northern Sea Route",
+      "Transpolar Sea Route",
+      "North Pole shipping",
+      "Polar Silk Road",
+      "Suez Canal alternative",
+      "China Europe trade route",
+      "Russia Arctic",
+      "Arctic sea ice",
+      "shipping routes map",
+      "geopolitics",
+      "geography explained"
+    ]
+  },
+  "instagram": {
+    "caption": "On a flat map it’s a dead end. On a globe, it’s a shortcut. Why China wants to ship over the top of the world.\n\n#geopolitics #arctic #china #shipping #maps #geography",
+    "cover_ms": 2200
+  },
+  "facts": [
+    {
+      "claim": "Shanghai to Rotterdam is about 19,416 km via Suez (19,600 km in another source)",
+      "value": "19400, 1",
+      "source": "https://piernext.portdebarcelona.cat/?p=20925",
+      "source2": "https://carbone4.com/en/articles/The Opening of the Northern Sea Passage: False Good News"
+    },
+    {
+      "claim": "Shanghai to Rotterdam is about 14,503 km via the Arctic route, roughly 5000 km shorter",
+      "value": "14500, 2",
+      "source": "https://piernext.portdebarcelona.cat/?p=20925"
+    },
+    {
+      "claim": "Container ship Istanbul Bridge reached Felixstowe on 13 October 2025 after 20 days; Suez takes about 40 days",
+      "value": "2025, 20, 40",
+      "source": "https://maritime-executive.com/article/video-china-sets-speed-record-as-boxship-completes-arctic-transit-to-uk",
+      "source2": "https://jamestown.org/beijing-eyes-nsr-through-russia-to-advance-arctic-goals"
+    },
+    {
+      "claim": "The Northern Sea Route lies in Russia's exclusive economic zone and Russia controls it",
+      "value": "",
+      "source": "https://www.insurancejournal.com/news/international/2025/10/17/843889.htm",
+      "source2": "https://www.scmp.com/opinion/world-opinion/article/3373877/thawing-arctic-sea-lanes-could-heat-geopolitical-rivalries"
+    },
+    {
+      "claim": "China's long-term focus is a central Arctic high-seas route that bypasses Russian waters; commercial shipping possible as early as 2032 in the most optimistic projections",
+      "value": "2032",
+      "source": "https://www.lloydslist.com/LL1159643/China-eyes-central-Arctic-shipping-route-beyond-Russia%E2%80%99s-control"
+    },
+    {
+      "claim": "Arctic sea ice minimum on 12 September 2026 was 4.60 million square km",
+      "value": "4.6, 2026",
+      "source": "https://nsidc.org/sea-ice-today/analyses/arctic-sea-ice-minimum-ties-tenth-lowest-0"
+    }
+  ],
+  "sources": [
+    "https://maritime-executive.com/article/video-china-sets-speed-record-as-boxship-completes-arctic-transit-to-uk",
+    "https://nsidc.org/sea-ice-today/analyses/arctic-sea-ice-minimum-ties-tenth-lowest-0",
+    "https://piernext.portdebarcelona.cat/?p=20925",
+    "https://www.insurancejournal.com/news/international/2025/10/17/843889.htm",
+    "https://www.lloydslist.com/LL1159643/China-eyes-central-Arctic-shipping-route-beyond-Russia%E2%80%99s-control"
+  ]
+}

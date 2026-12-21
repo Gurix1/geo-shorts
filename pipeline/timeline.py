@@ -46,6 +46,8 @@ for n, B in enumerate(beats):
          "dimOthers": b.get("dimOthers", False), "outline": b.get("outline", [])}
     o["fill"] = [dict(f, at=at(f, k)) for k, f in enumerate(b.get("fill", []))]
     o["flags"] = [dict(f, at=at(f, k + 1)) for k, f in enumerate(b.get("flags", []))]
+    for kind in ("routes", "areas"):   # stay on screen for `hold` more beats after this one
+        o[kind] = [dict(r, at=at(r, k), t1=(beats[n + 1 + r.get("hold", 0)]["t0"] if n + 1 + r.get("hold", 0) < len(beats) else DUR + 1)) for k, r in enumerate(b.get(kind, []))]
     o["headline"] = [dict(h, at=at(h, k)) for k, h in enumerate(b.get("headline", []))]
     o["labels"] = [dict(l, at=at(l, k + 1)) for k, l in enumerate(b.get("labels", []))]
     o["arcs"] = [dict(a, at=at(a, 1)) for a in b.get("arcs", [])]
@@ -111,7 +113,7 @@ def add(t, sfx, g):
     ev.append({"t": round(t, 2), "sfx": sfx, "gain": g}); last = t if sfx == "data_tick" else last
 for n, o in enumerate(out):
     if n: add(o["t0"] - 0.1, "whoosh", 0.28)
-    for h in o["headline"][1:] + o["labels"] + o["props"] + o["flags"]: add(h["at"], "data_tick", 0.22)
+    for h in o["headline"][1:] + o["labels"] + o["props"] + o["flags"] + o["routes"]: add(h["at"], "data_tick", 0.22)
     if o.get("counter"): add(o["counter"]["at"] + o["counter"].get("dur", 1.4), "impact", 0.3)
     if o.get("net") is not None: add(o["net"], "riser", 0.16)
 add(out[-1]["t0"] + 0.1, "impact", 0.4)
