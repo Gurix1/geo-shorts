@@ -6,7 +6,12 @@ every `say` phrase against the ElevenLabs voice timing, and `kit/index.html` dra
 
 ## Content rules (most important)
 - Audience: English-speaking, global. Geopolitics explained for a smart 16-year-old.
-- 45–60 s of speech: **120–150 words**. Hook in the first sentence (a surprising fact, a contrast, or "look at this map").
+- **Length and hook vary per episode.** Run `python3 pipeline/pick_length.py <id> short` and follow it:
+  write within `target_words`, use its `hook_style` for the first sentence, and roughly its number of `beats`.
+  Never pad or cut to hit an exact number; ±10% is fine.
+- Also vary the rest from day to day so the channel never looks templated: which colour is highlighted, whether
+  there is a counter or comparison, the ending (question, punch line, or a "watch this space" line), and the
+  thumbnail wording. Look at the last 5 `episodes/*/spec.json` and don't repeat their structure.
 - Every number, date and claim must come from a source you opened today. List them in `sources` and in the YouTube description.
   If sources disagree, use the cautious figure and say "about" / "around".
 - Neutral tone. No opinions on parties or leaders, no calls to action about politics. Describe, don't judge.

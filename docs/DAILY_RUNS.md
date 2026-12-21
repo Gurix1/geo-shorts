@@ -18,7 +18,8 @@ Never post anything yourself: posting only happens when the owner replies "post"
 2. Read the choice ("1", "2", "3" refers to `topics.json`; anything else is the owner's own topic or notes).
    For a redo, read `redo.json` notes and the old spec, and change what was asked.
 3. Research the chosen topic properly (5–10 sources). Check every number, date and coordinate.
-4. Write `episodes/<id>/spec.json` following `docs/SPEC.md` exactly. Validate it:
+4. Run `python3 pipeline/pick_length.py <id> short` for this episode's target length and hook style.
+   Write `episodes/<id>/spec.json` following `docs/SPEC.md` exactly. Validate it:
    `python3 -c "import json;json.load(open('episodes/<id>/spec.json'))"`, and check every `say` phrase appears
    word-for-word in the script (ignoring [tags] and punctuation).
 5. Commit "<id>: spec" and push. The `produce` Action voices, renders and sends the preview for approval.
