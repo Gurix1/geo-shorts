@@ -48,4 +48,16 @@ ffmpeg -v error -y -i "$OUT/raw.mp4" -i "$OUT/mix.wav" -map 0:v -map 1:a -c:v co
 ffmpeg -v error -i "$OUT/final.mp4" -f null - 2>&1 | head -3 | grep . && { echo "final.mp4 failed to decode"; exit 1; } || true
 node "$ROOT/pipeline/thumb.mjs" "$ID" "$OUT/thumb.jpg" "$ASPECT"
 ffmpeg -v error -y -ss 2.2 -i "$OUT/final.mp4" -frames:v 1 -vf scale=540:-1 "$OUT/preview.jpg"
+python3 - "$EP" <<'PY' || true
+import json, math, subprocess, sys
+import cv2, numpy as np
+ep = sys.argv[1]; t = json.load(open(f"{ep}/timeline.json")); ims = []
+for b in t["beats"]:
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(max(0, b["t1"] - .5)), "-i", f"{ep}/out/final.mp4", "-frames:v", "1", "-vf", "scale=300:-2" if t["kind"] != "long" else "scale=480:-2", "-f", "image2pipe", "-c:v", "png", "-"], capture_output=True).stdout
+    im = cv2.imdecode(np.frombuffer(raw, np.uint8), cv2.IMREAD_COLOR)
+    if im is not None: ims.append(im)
+c = 8 if t["kind"] != "long" else 5
+while len(ims) % c: ims.append(np.zeros_like(ims[0]))
+cv2.imwrite(f"{ep}/out/sheet.jpg", np.vstack([np.hstack(ims[i:i + c]) for i in range(0, len(ims), c)]), [cv2.IMWRITE_JPEG_QUALITY, 80])
+PY
 echo "done: $OUT/final.mp4"

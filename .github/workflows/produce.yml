@@ -111,8 +111,21 @@ jobs:
           CHROME_PATH: /usr/bin/google-chrome
         run: pipeline/produce.sh "$ID"
       - name: Send preview for approval
-        env: { GH_TOKEN: "${{ github.token }}", ID: "${{ matrix.id }}" }
+        env: { GH_TOKEN: "${{ github.token }}", ID: "${{ matrix.id }}", AUTO: "${{ vars.AUTO_POST != 'off' && !startsWith(matrix.id, 'test-') && '1' || '' }}" }
         run: pipeline/notify_ready.sh "$ID"
+      - name: Post automatically   # set the repository variable AUTO_POST to off to pause posting
+        if: vars.AUTO_POST != 'off' && !startsWith(matrix.id, 'test-')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          SKIP_INSTAGRAM: ${{ vars.SKIP_INSTAGRAM }}
+          ID: ${{ matrix.id }}
+        run: pipeline/publish.sh "$ID" "$(cat "episodes/$ID/out/issue.txt")" --auto
   report:
     needs: [find, prep, render, finish]
     if: failure()
@@ -121,7 +134,4 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
       - env: { GH_TOKEN: "${{ github.token }}", IDS: "${{ needs.find.outputs.ids }}", RUN: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" }
         run: |
-          for ID in $(python3 -c "import json,os;print(' '.join(json.loads(os.environ['IDS'])))"); do
-            ISSUE=$(python3 -c "import json;print(json.load(open('episodes/$ID/choice.json'))['issue'])" 2>/dev/null || true)
-            [ -n "$ISSUE" ] && gh issue comment "$ISSUE" --body "⚠️ A build that includes this video failed. Log: $RUN. If no preview appears here, reply **redo** to try again." || true
-          done
+          gh issue create --title "⚠️ A video build failed" --body "@${{ github.repository_owner }} Building $IDS stopped with an error. The next daily run will look at it and try again. Log: $RUN"

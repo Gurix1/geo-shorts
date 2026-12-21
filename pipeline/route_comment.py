@@ -2,7 +2,7 @@
 - On the morning ideas issue: your picks ("1, 4" / "1, 4, L2" / your own topic) -> one issue per video + choice.json
 - On a video's issue: "post", "redo: notes", "skip"."""
 import json, os, re, subprocess
-body = os.environ["BODY"].strip(); issue = int(os.environ["ISSUE"]); labels = json.loads(os.environ["LABELS"] or "[]")
+body = re.split(r"\n\s*---\s*\n", os.environ["BODY"])[0].strip(); issue = int(os.environ["ISSUE"]); labels = json.loads(os.environ["LABELS"] or "[]")
 ib = os.environ.get("ISSUE_BODY", ""); out = open(os.environ["GITHUB_OUTPUT"], "a"); low = body.lower()
 def say(n, msg): subprocess.run(["gh", "issue", "comment", str(n), "--body", msg], check=True)
 def git(*a): return subprocess.run(["git", *a]).returncode

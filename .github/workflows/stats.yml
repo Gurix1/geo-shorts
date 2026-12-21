@@ -1,0 +1,17 @@
+name: stats
+# Daily numbers for posted videos, read by the scheduled runs before they choose topics.
+on:
+  schedule: [{ cron: "23 2 * * *" }]
+  workflow_dispatch: {}
+permissions: { contents: write }
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - run: pip install -q requests
+      - env: { YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}" }
+        run: python3 pipeline/stats.py
+      - run: |
+          git config user.name geo-shorts-bot; git config user.email actions@users.noreply.github.com
+          git add docs/STATS.json; git commit -qm "stats" || exit 0; git pull --rebase -q; git push -q
