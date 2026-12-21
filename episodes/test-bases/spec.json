@@ -1,820 +1,821 @@
 {
- "id": "test-bases",
- "title": "America's Net",
- "script": "[intrigued] Look at this map. Every red dot... is an American military base. [short pause] And not one of them is in America. ...",
- "markers": [
-  {
-   "name": "Kadena",
-   "lat": 26.35,
-   "lon": 127.77
-  },
-  {
-   "name": "Yokota",
-   "lat": 35.75,
-   "lon": 139.35
-  },
-  {
-   "name": "Yokosuka",
-   "lat": 35.29,
-   "lon": 139.67
-  },
-  {
-   "name": "Misawa",
-   "lat": 40.7,
-   "lon": 141.37
-  },
-  {
-   "name": "Iwakuni",
-   "lat": 34.15,
-   "lon": 132.24
-  },
-  {
-   "name": "Sasebo",
-   "lat": 33.16,
-   "lon": 129.72
-  },
-  {
-   "name": "Camp Humphreys",
-   "lat": 36.96,
-   "lon": 127.03
-  },
-  {
-   "name": "Osan",
-   "lat": 37.09,
-   "lon": 127.03
-  },
-  {
-   "name": "Kunsan",
-   "lat": 35.9,
-   "lon": 126.62
-  },
-  {
-   "name": "Ramstein",
-   "lat": 49.44,
-   "lon": 7.6
-  },
-  {
-   "name": "Spangdahlem",
-   "lat": 49.97,
-   "lon": 6.69
-  },
-  {
-   "name": "Grafenw\u00f6hr",
-   "lat": 49.7,
-   "lon": 11.94
-  },
-  {
-   "name": "Stuttgart",
-   "lat": 48.72,
-   "lon": 9.15
-  },
-  {
-   "name": "Aviano",
-   "lat": 46.03,
-   "lon": 12.6
-  },
-  {
-   "name": "Vicenza",
-   "lat": 45.55,
-   "lon": 11.55
-  },
-  {
-   "name": "Sigonella",
-   "lat": 37.4,
-   "lon": 14.92
-  },
-  {
-   "name": "Naples",
-   "lat": 40.88,
-   "lon": 14.29
-  },
-  {
-   "name": "Lakenheath",
-   "lat": 52.41,
-   "lon": 0.56
-  },
-  {
-   "name": "Rota",
-   "lat": 36.64,
-   "lon": -6.35
-  },
-  {
-   "name": "Mor\u00f3n",
-   "lat": 37.17,
-   "lon": -5.62
-  },
-  {
-   "name": "Lajes",
-   "lat": 38.76,
-   "lon": -27.09
-  },
-  {
-   "name": "Keflav\u00edk",
-   "lat": 63.98,
-   "lon": -22.6
-  },
-  {
-   "name": "Redzikowo",
-   "lat": 54.48,
-   "lon": 17.1
-  },
-  {
-   "name": "MK Air Base",
-   "lat": 44.36,
-   "lon": 28.49
-  },
-  {
-   "name": "Incirlik",
-   "lat": 37.0,
-   "lon": 35.43
-  },
-  {
-   "name": "Souda Bay",
-   "lat": 35.53,
-   "lon": 24.15
-  },
-  {
-   "name": "Bondsteel",
-   "lat": 42.37,
-   "lon": 21.25
-  },
-  {
-   "name": "Al Udeid",
-   "lat": 25.12,
-   "lon": 51.32
-  },
-  {
-   "name": "NSA Bahrain",
-   "lat": 26.21,
-   "lon": 50.61
-  },
-  {
-   "name": "Camp Arifjan",
-   "lat": 28.88,
-   "lon": 48.15
-  },
-  {
-   "name": "Al Dhafra",
-   "lat": 24.25,
-   "lon": 54.55
-  },
-  {
-   "name": "Prince Sultan",
-   "lat": 24.06,
-   "lon": 47.58
-  },
-  {
-   "name": "Muwaffaq Salti",
-   "lat": 31.83,
-   "lon": 36.79
-  },
-  {
-   "name": "Erbil",
-   "lat": 36.24,
-   "lon": 43.96
-  },
-  {
-   "name": "Camp Lemonnier",
-   "lat": 11.55,
-   "lon": 43.15
-  },
-  {
-   "name": "Manda Bay",
-   "lat": -2.25,
-   "lon": 40.91
-  },
-  {
-   "name": "Diego Garcia",
-   "lat": -7.31,
-   "lon": 72.41
-  },
-  {
-   "name": "Sembawang",
-   "lat": 1.46,
-   "lon": 103.82
-  },
-  {
-   "name": "Basa",
-   "lat": 14.99,
-   "lon": 120.49
-  },
-  {
-   "name": "Darwin",
-   "lat": -12.42,
-   "lon": 130.88
-  },
-  {
-   "name": "Pine Gap",
-   "lat": -23.8,
-   "lon": 133.74
-  },
-  {
-   "name": "Guant\u00e1namo Bay",
-   "lat": 19.9,
-   "lon": -75.13
-  },
-  {
-   "name": "Soto Cano",
-   "lat": 14.38,
-   "lon": -87.62
-  },
-  {
-   "name": "Pituffik",
-   "lat": 76.53,
-   "lon": -68.7
-  }
- ],
- "beats": [
-  {
-   "say": "Look at this map",
-   "cam": {
-    "lat": 24,
-    "lon": 45,
-    "alt": 4.6,
-    "drift": 1.5
-   },
-   "headline": [
+  "id": "test-bases",
+  "title": "America's Net",
+  "script": "[intrigued] Look at this map. Every red dot... is an American military base. [short pause] And not one of them is in America. ...",
+  "markers": [
     {
-     "text": "Look at this map.",
-     "size": 96,
-     "color": "white"
-    }
-   ]
-  },
-  {
-   "say": "Every red dot",
-   "cam": {
-    "lat": 26,
-    "lon": 50,
-    "alt": 4.4,
-    "drift": 1.2
-   },
-   "dots": "all",
-   "headline": [
-    {
-     "text": "Every red dot",
-     "size": 108
+      "name": "Kadena",
+      "lat": 26.35,
+      "lon": 127.77
     },
     {
-     "text": "is a U.S. military base",
-     "size": 64,
-     "color": "yellow",
-     "weight": 700,
-     "say": "is an American military base"
-    }
-   ]
-  },
-  {
-   "say": "And not one of them",
-   "cam": {
-    "lat": 36,
-    "lon": -96,
-    "alt": 4.3
-   },
-   "outline": [
-    "840"
-   ],
-   "headline": [
-    {
-     "text": "Not one of them",
-     "size": 100
+      "name": "Yokota",
+      "lat": 35.75,
+      "lon": 139.35
     },
     {
-     "text": "is in the U.S.",
-     "size": 100,
-     "color": "yellow",
-     "say": "is in America"
-    }
-   ],
-   "labels": [
+      "name": "Yokosuka",
+      "lat": 35.29,
+      "lon": 139.67
+    },
     {
-     "text": "United States",
-     "lat": 39,
-     "lon": -99,
-     "size": 46
-    }
-   ]
-  },
-  {
-   "say": "The U.S. runs around",
-   "cam": {
-    "lat": 22,
-    "lon": 30,
-    "alt": 4.8,
-    "drift": 3
-   },
-   "headline": [
+      "name": "Misawa",
+      "lat": 40.7,
+      "lon": 141.37
+    },
     {
-     "text": "U.S. bases abroad",
-     "size": 64,
-     "weight": 700
+      "name": "Iwakuni",
+      "lat": 34.15,
+      "lon": 132.24
+    },
+    {
+      "name": "Sasebo",
+      "lat": 33.16,
+      "lon": 129.72
+    },
+    {
+      "name": "Camp Humphreys",
+      "lat": 36.96,
+      "lon": 127.03
+    },
+    {
+      "name": "Osan",
+      "lat": 37.09,
+      "lon": 127.03
+    },
+    {
+      "name": "Kunsan",
+      "lat": 35.9,
+      "lon": 126.62
+    },
+    {
+      "name": "Ramstein",
+      "lat": 49.44,
+      "lon": 7.6
+    },
+    {
+      "name": "Spangdahlem",
+      "lat": 49.97,
+      "lon": 6.69
+    },
+    {
+      "name": "Grafenwöhr",
+      "lat": 49.7,
+      "lon": 11.94
+    },
+    {
+      "name": "Stuttgart",
+      "lat": 48.72,
+      "lon": 9.15
+    },
+    {
+      "name": "Aviano",
+      "lat": 46.03,
+      "lon": 12.6
+    },
+    {
+      "name": "Vicenza",
+      "lat": 45.55,
+      "lon": 11.55
+    },
+    {
+      "name": "Sigonella",
+      "lat": 37.4,
+      "lon": 14.92
+    },
+    {
+      "name": "Naples",
+      "lat": 40.88,
+      "lon": 14.29
+    },
+    {
+      "name": "Lakenheath",
+      "lat": 52.41,
+      "lon": 0.56
+    },
+    {
+      "name": "Rota",
+      "lat": 36.64,
+      "lon": -6.35
+    },
+    {
+      "name": "Morón",
+      "lat": 37.17,
+      "lon": -5.62
+    },
+    {
+      "name": "Lajes",
+      "lat": 38.76,
+      "lon": -27.09
+    },
+    {
+      "name": "Keflavík",
+      "lat": 63.98,
+      "lon": -22.6
+    },
+    {
+      "name": "Redzikowo",
+      "lat": 54.48,
+      "lon": 17.1
+    },
+    {
+      "name": "MK Air Base",
+      "lat": 44.36,
+      "lon": 28.49
+    },
+    {
+      "name": "Incirlik",
+      "lat": 37.0,
+      "lon": 35.43
+    },
+    {
+      "name": "Souda Bay",
+      "lat": 35.53,
+      "lon": 24.15
+    },
+    {
+      "name": "Bondsteel",
+      "lat": 42.37,
+      "lon": 21.25
+    },
+    {
+      "name": "Al Udeid",
+      "lat": 25.12,
+      "lon": 51.32
+    },
+    {
+      "name": "NSA Bahrain",
+      "lat": 26.21,
+      "lon": 50.61
+    },
+    {
+      "name": "Camp Arifjan",
+      "lat": 28.88,
+      "lon": 48.15
+    },
+    {
+      "name": "Al Dhafra",
+      "lat": 24.25,
+      "lon": 54.55
+    },
+    {
+      "name": "Prince Sultan",
+      "lat": 24.06,
+      "lon": 47.58
+    },
+    {
+      "name": "Muwaffaq Salti",
+      "lat": 31.83,
+      "lon": 36.79
+    },
+    {
+      "name": "Erbil",
+      "lat": 36.24,
+      "lon": 43.96
+    },
+    {
+      "name": "Camp Lemonnier",
+      "lat": 11.55,
+      "lon": 43.15
+    },
+    {
+      "name": "Manda Bay",
+      "lat": -2.25,
+      "lon": 40.91
+    },
+    {
+      "name": "Diego Garcia",
+      "lat": -7.31,
+      "lon": 72.41
+    },
+    {
+      "name": "Sembawang",
+      "lat": 1.46,
+      "lon": 103.82
+    },
+    {
+      "name": "Basa",
+      "lat": 14.99,
+      "lon": 120.49
+    },
+    {
+      "name": "Darwin",
+      "lat": -12.42,
+      "lon": 130.88
+    },
+    {
+      "name": "Pine Gap",
+      "lat": -23.8,
+      "lon": 133.74
+    },
+    {
+      "name": "Guantánamo Bay",
+      "lat": 19.9,
+      "lon": -75.13
+    },
+    {
+      "name": "Soto Cano",
+      "lat": 14.38,
+      "lon": -87.62
+    },
+    {
+      "name": "Pituffik",
+      "lat": 76.53,
+      "lon": -68.7
     }
-   ],
-   "counter": {
-    "value": 750,
-    "prefix": "~",
-    "say": "seven hundred and fifty",
-    "label": "in about 80 countries",
-    "y": 560
-   }
-  },
-  {
-   "say": "Russia",
-   "cam": {
-    "lat": 24,
-    "lon": 70,
-    "alt": 4.8,
-    "drift": 2
-   },
-   "compare": {
-    "title": "Bases abroad",
-    "rows": [
-     {
-      "label": "U.S.",
-      "value": 750,
-      "display": "~750",
-      "color": "red"
-     },
-     {
-      "label": "Russia",
-      "value": 30,
-      "display": "a few dozen",
-      "color": "sky",
-      "say": "A few dozen"
-     },
-     {
-      "label": "China",
-      "value": 1,
-      "display": "1",
-      "color": "sky",
-      "say": "one"
-     }
+  ],
+  "beats": [
+    {
+      "say": "Look at this map",
+      "cam": {
+        "lat": 24,
+        "lon": 45,
+        "alt": 4.6,
+        "drift": 1.5
+      },
+      "headline": [
+        {
+          "text": "Look at this map.",
+          "size": 96,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "say": "Every red dot",
+      "cam": {
+        "lat": 26,
+        "lon": 50,
+        "alt": 4.4,
+        "drift": 1.2
+      },
+      "dots": "all",
+      "headline": [
+        {
+          "text": "Every red dot",
+          "size": 108
+        },
+        {
+          "text": "is a U.S. military base",
+          "size": 64,
+          "color": "yellow",
+          "weight": 700,
+          "say": "is an American military base"
+        }
+      ]
+    },
+    {
+      "say": "And not one of them",
+      "cam": {
+        "lat": 36,
+        "lon": -96,
+        "alt": 4.3
+      },
+      "outline": [
+        "840"
+      ],
+      "headline": [
+        {
+          "text": "Not one of them",
+          "size": 100
+        },
+        {
+          "text": "is in the U.S.",
+          "size": 100,
+          "color": "yellow",
+          "say": "is in America"
+        }
+      ],
+      "labels": [
+        {
+          "text": "United States",
+          "lat": 39,
+          "lon": -99,
+          "size": 46
+        }
+      ]
+    },
+    {
+      "say": "The U.S. runs around",
+      "cam": {
+        "lat": 22,
+        "lon": 30,
+        "alt": 4.8,
+        "drift": 3
+      },
+      "headline": [
+        {
+          "text": "U.S. bases abroad",
+          "size": 64,
+          "weight": 700
+        }
+      ],
+      "counter": {
+        "value": 750,
+        "prefix": "~",
+        "say": "seven hundred and fifty",
+        "label": "in about 80 countries",
+        "y": 560
+      }
+    },
+    {
+      "say": "Russia",
+      "cam": {
+        "lat": 24,
+        "lon": 70,
+        "alt": 4.8,
+        "drift": 2
+      },
+      "compare": {
+        "title": "Bases abroad",
+        "rows": [
+          {
+            "label": "U.S.",
+            "value": 750,
+            "display": "~750",
+            "color": "red"
+          },
+          {
+            "label": "Russia",
+            "value": 30,
+            "display": "a few dozen",
+            "color": "sky",
+            "say": "A few dozen"
+          },
+          {
+            "label": "China",
+            "value": 1,
+            "display": "1",
+            "color": "sky",
+            "say": "one"
+          }
+        ]
+      }
+    },
+    {
+      "say": "It started in 1945",
+      "cam": {
+        "lat": 36,
+        "lon": 72,
+        "alt": 4.6,
+        "drift": 1.5
+      },
+      "headline": [
+        {
+          "text": "It started in",
+          "size": 72,
+          "weight": 700
+        },
+        {
+          "text": "1945",
+          "size": 220,
+          "color": "yellow",
+          "say": "1945"
+        },
+        {
+          "text": "America won the war…",
+          "size": 58,
+          "weight": 700,
+          "say": "America won the war"
+        },
+        {
+          "text": "…and stayed.",
+          "size": 58,
+          "weight": 700,
+          "say": "and then it just stayed"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Germany",
+          "lat": 51.2,
+          "lon": 10.4,
+          "size": 52,
+          "color": "yellow",
+          "say": "Germany"
+        },
+        {
+          "text": "Japan",
+          "lat": 37.5,
+          "lon": 138.5,
+          "size": 52,
+          "color": "yellow",
+          "say": "Japan.",
+          "align": "right",
+          "dx": -16
+        },
+        {
+          "text": "Korea",
+          "lat": 36.5,
+          "lon": 127.8,
+          "size": 52,
+          "color": "yellow",
+          "say": "Korea",
+          "align": "right",
+          "dx": -40,
+          "dy": -50
+        }
+      ]
+    },
+    {
+      "say": "Today, Japan hosts",
+      "cam": {
+        "lat": 33,
+        "lon": 133,
+        "alt": 2.0,
+        "tilt": 9
+      },
+      "focus": [
+        "Kadena",
+        "Yokota",
+        "Yokosuka",
+        "Misawa",
+        "Iwakuni",
+        "Sasebo"
+      ],
+      "headline": [
+        {
+          "text": "Japan",
+          "size": 120,
+          "color": "yellow"
+        },
+        {
+          "text": "Most U.S. troops of any country",
+          "size": 60,
+          "weight": 700
+        }
+      ],
+      "counter": {
+        "value": 50000,
+        "suffix": "+",
+        "say": "Over fifty thousand",
+        "label": "U.S. troops",
+        "size": 150
+      },
+      "labels": [
+        {
+          "text": "Kadena",
+          "marker": "Kadena",
+          "dx": 40,
+          "dy": 0,
+          "align": "left",
+          "size": 34
+        },
+        {
+          "text": "Yokosuka",
+          "marker": "Yokosuka",
+          "dx": 30,
+          "dy": 26,
+          "align": "left",
+          "size": 34
+        },
+        {
+          "text": "Misawa",
+          "marker": "Misawa",
+          "dx": 36,
+          "dy": 0,
+          "align": "left",
+          "size": 34
+        },
+        {
+          "text": "Sasebo",
+          "marker": "Sasebo",
+          "dx": -30,
+          "dy": 0,
+          "align": "right",
+          "size": 34
+        }
+      ]
+    },
+    {
+      "say": "South Korea has Camp Humphreys",
+      "cam": {
+        "lat": 37,
+        "lon": 127.3,
+        "alt": 1.5,
+        "tilt": 6.5
+      },
+      "focus": [
+        "Camp Humphreys",
+        "Osan",
+        "Kunsan"
+      ],
+      "headline": [
+        {
+          "text": "Camp Humphreys",
+          "size": 104,
+          "color": "yellow"
+        },
+        {
+          "text": "South Korea",
+          "size": 60,
+          "weight": 700
+        },
+        {
+          "text": "Largest U.S. base abroad",
+          "size": 56,
+          "weight": 700,
+          "say": "America's biggest base"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Camp Humphreys",
+          "marker": "Camp Humphreys",
+          "dx": 40,
+          "dy": 22,
+          "align": "left",
+          "size": 44
+        }
+      ]
+    },
+    {
+      "say": "Germany has Ramstein",
+      "cam": {
+        "lat": 40,
+        "lon": 29,
+        "alt": 3.0,
+        "tilt": 6
+      },
+      "focus": [
+        "Ramstein",
+        "Al Udeid"
+      ],
+      "headline": [
+        {
+          "text": "Ramstein",
+          "size": 120,
+          "color": "yellow"
+        },
+        {
+          "text": "Germany",
+          "size": 60,
+          "weight": 700
+        },
+        {
+          "text": "Europe’s bridge to the Middle East",
+          "size": 52,
+          "weight": 700,
+          "say": "the bridge"
+        }
+      ],
+      "arcs": [
+        {
+          "from": "Ramstein",
+          "to": "Al Udeid",
+          "say": "the bridge"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Ramstein",
+          "marker": "Ramstein",
+          "dx": 34,
+          "dy": -10,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "say": "And then there are the quiet ones",
+      "cam": {
+        "lat": 6,
+        "lon": 60,
+        "alt": 4.0
+      },
+      "focus": [
+        "Diego Garcia",
+        "Camp Lemonnier",
+        "Al Udeid"
+      ],
+      "dimOthers": true,
+      "headline": [
+        {
+          "text": "And then,",
+          "size": 72,
+          "weight": 700
+        },
+        {
+          "text": "the quiet ones",
+          "size": 100,
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "say": "Diego Garcia",
+      "cam": {
+        "lat": -7.3,
+        "lon": 72.4,
+        "alt": 1.75,
+        "tilt": 7
+      },
+      "focus": [
+        "Diego Garcia"
+      ],
+      "dimOthers": true,
+      "headline": [
+        {
+          "text": "Diego Garcia",
+          "size": 110,
+          "color": "yellow"
+        },
+        {
+          "text": "A speck in the middle of the Indian Ocean",
+          "size": 60,
+          "weight": 700,
+          "say": "a speck"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Diego Garcia",
+          "marker": "Diego Garcia",
+          "size": 46
+        },
+        {
+          "text": "Indian Ocean",
+          "lat": -11,
+          "lon": 67,
+          "color": "sky",
+          "say": "Indian Ocean"
+        }
+      ]
+    },
+    {
+      "say": "Djibouti",
+      "cam": {
+        "lat": 11.5,
+        "lon": 43.6,
+        "alt": 1.5,
+        "tilt": 8
+      },
+      "focus": [
+        "Camp Lemonnier"
+      ],
+      "dimOthers": true,
+      "headline": [
+        {
+          "text": "Djibouti",
+          "size": 120,
+          "color": "yellow"
+        },
+        {
+          "text": "Guarding the mouth of the Red Sea",
+          "size": 60,
+          "weight": 700,
+          "say": "guarding"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Camp Lemonnier",
+          "marker": "Camp Lemonnier",
+          "dx": -36,
+          "dy": 24,
+          "align": "right",
+          "size": 36
+        },
+        {
+          "text": "Red Sea",
+          "lat": 17.5,
+          "lon": 39.6,
+          "color": "sky",
+          "say": "Red Sea"
+        },
+        {
+          "text": "Gulf of Aden",
+          "lat": 12.4,
+          "lon": 48.5,
+          "color": "sky",
+          "size": 38
+        }
+      ]
+    },
+    {
+      "say": "Al Udeid in Qatar",
+      "cam": {
+        "lat": 24.5,
+        "lon": 51.4,
+        "alt": 1.5,
+        "tilt": 8
+      },
+      "focus": [
+        "Al Udeid"
+      ],
+      "dimOthers": true,
+      "headline": [
+        {
+          "text": "Al Udeid",
+          "size": 120,
+          "color": "yellow"
+        },
+        {
+          "text": "Qatar",
+          "size": 60,
+          "weight": 700
+        },
+        {
+          "text": "Largest U.S. base in the Middle East",
+          "size": 56,
+          "weight": 700,
+          "say": "the biggest"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Al Udeid",
+          "marker": "Al Udeid",
+          "dx": 40,
+          "dy": 10,
+          "align": "left",
+          "size": 44
+        },
+        {
+          "text": "Iran",
+          "lat": 30.5,
+          "lon": 54.5,
+          "color": "sky"
+        },
+        {
+          "text": "Saudi Arabia",
+          "lat": 23.5,
+          "lon": 45.5,
+          "color": "sky"
+        }
+      ]
+    },
+    {
+      "say": "Now connect the dots",
+      "cam": {
+        "lat": 22,
+        "lon": 45,
+        "alt": 4.8,
+        "drift": 14
+      },
+      "net": true,
+      "coverage": {
+        "say": "and there's barely"
+      },
+      "headline": [
+        {
+          "text": "Now connect the dots…",
+          "size": 84
+        },
+        {
+          "text": "Barely a corner left out of reach",
+          "size": 84,
+          "color": "yellow",
+          "say": "and there's barely"
+        }
+      ]
+    },
+    {
+      "say": "That's not an army",
+      "cam": {
+        "lat": 26,
+        "lon": 105,
+        "alt": 5.1,
+        "drift": 4
+      },
+      "headline": [
+        {
+          "text": "That’s not an army.",
+          "size": 92
+        },
+        {
+          "text": "That’s a net.",
+          "size": 150,
+          "color": "red",
+          "say": "That's a net"
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "beat": 1,
+    "lines": [
+      {
+        "text": "750 BASES",
+        "color": "yellow",
+        "size": 170
+      },
+      {
+        "text": "0 IN THE U.S.",
+        "color": "white",
+        "size": 120
+      }
     ]
-   }
   },
-  {
-   "say": "It started in 1945",
-   "cam": {
-    "lat": 36,
-    "lon": 72,
-    "alt": 4.6,
-    "drift": 1.5
-   },
-   "headline": [
-    {
-     "text": "It started in",
-     "size": 72,
-     "weight": 700
-    },
-    {
-     "text": "1945",
-     "size": 220,
-     "color": "yellow",
-     "say": "1945"
-    },
-    {
-     "text": "America won the war\u2026",
-     "size": 58,
-     "weight": 700,
-     "say": "America won the war"
-    },
-    {
-     "text": "\u2026and stayed.",
-     "size": 58,
-     "weight": 700,
-     "say": "and then it just stayed"
-    }
-   ],
-   "labels": [
-    {
-     "text": "Germany",
-     "lat": 51.2,
-     "lon": 10.4,
-     "size": 52,
-     "color": "yellow",
-     "say": "Germany"
-    },
-    {
-     "text": "Japan",
-     "lat": 37.5,
-     "lon": 138.5,
-     "size": 52,
-     "color": "yellow",
-     "say": "Japan.",
-     "align": "right",
-     "dx": -16
-    },
-    {
-     "text": "Korea",
-     "lat": 36.5,
-     "lon": 127.8,
-     "size": 52,
-     "color": "yellow",
-     "say": "Korea",
-     "align": "right",
-     "dx": -40,
-     "dy": -50
-    }
-   ]
+  "youtube": {
+    "title": "Why America Has 750 Bases Abroad",
+    "description": "test",
+    "tags": [
+      "geopolitics"
+    ]
   },
-  {
-   "say": "Today, Japan hosts",
-   "cam": {
-    "lat": 33,
-    "lon": 133,
-    "alt": 2.0,
-    "tilt": 9
-   },
-   "focus": [
-    "Kadena",
-    "Yokota",
-    "Yokosuka",
-    "Misawa",
-    "Iwakuni",
-    "Sasebo"
-   ],
-   "headline": [
-    {
-     "text": "Japan",
-     "size": 120,
-     "color": "yellow"
-    },
-    {
-     "text": "Most U.S. troops of any country",
-     "size": 60,
-     "weight": 700
-    }
-   ],
-   "counter": {
-    "value": 50000,
-    "suffix": "+",
-    "say": "Over fifty thousand",
-    "label": "U.S. troops",
-    "size": 150
-   },
-   "labels": [
-    {
-     "text": "Kadena",
-     "marker": "Kadena",
-     "dx": 40,
-     "dy": 0,
-     "align": "left",
-     "size": 34
-    },
-    {
-     "text": "Yokosuka",
-     "marker": "Yokosuka",
-     "dx": 30,
-     "dy": 26,
-     "align": "left",
-     "size": 34
-    },
-    {
-     "text": "Misawa",
-     "marker": "Misawa",
-     "dx": 36,
-     "dy": 0,
-     "align": "left",
-     "size": 34
-    },
-    {
-     "text": "Sasebo",
-     "marker": "Sasebo",
-     "dx": -30,
-     "dy": 0,
-     "align": "right",
-     "size": 34
-    }
-   ]
+  "instagram": {
+    "caption": "test"
   },
-  {
-   "say": "South Korea has Camp Humphreys",
-   "cam": {
-    "lat": 37,
-    "lon": 127.3,
-    "alt": 1.5,
-    "tilt": 6.5
-   },
-   "focus": [
-    "Camp Humphreys",
-    "Osan",
-    "Kunsan"
-   ],
-   "headline": [
-    {
-     "text": "Camp Humphreys",
-     "size": 104,
-     "color": "yellow"
-    },
-    {
-     "text": "South Korea",
-     "size": 60,
-     "weight": 700
-    },
-    {
-     "text": "Largest U.S. base abroad",
-     "size": 56,
-     "weight": 700,
-     "say": "America's biggest base"
-    }
-   ],
-   "labels": [
-    {
-     "text": "Camp Humphreys",
-     "marker": "Camp Humphreys",
-     "dx": 40,
-     "dy": 22,
-     "align": "left",
-     "size": 44
-    }
-   ]
-  },
-  {
-   "say": "Germany has Ramstein",
-   "cam": {
-    "lat": 40,
-    "lon": 29,
-    "alt": 3.0,
-    "tilt": 6
-   },
-   "focus": [
-    "Ramstein",
-    "Al Udeid"
-   ],
-   "headline": [
-    {
-     "text": "Ramstein",
-     "size": 120,
-     "color": "yellow"
-    },
-    {
-     "text": "Germany",
-     "size": 60,
-     "weight": 700
-    },
-    {
-     "text": "Europe\u2019s bridge to the Middle East",
-     "size": 52,
-     "weight": 700,
-     "say": "the bridge"
-    }
-   ],
-   "arcs": [
-    {
-     "from": "Ramstein",
-     "to": "Al Udeid",
-     "say": "the bridge"
-    }
-   ],
-   "labels": [
-    {
-     "text": "Ramstein",
-     "marker": "Ramstein",
-     "dx": 34,
-     "dy": -10,
-     "align": "left"
-    }
-   ]
-  },
-  {
-   "say": "And then there are the quiet ones",
-   "cam": {
-    "lat": 6,
-    "lon": 60,
-    "alt": 4.0
-   },
-   "focus": [
-    "Diego Garcia",
-    "Camp Lemonnier",
-    "Al Udeid"
-   ],
-   "dimOthers": true,
-   "headline": [
-    {
-     "text": "And then,",
-     "size": 72,
-     "weight": 700
-    },
-    {
-     "text": "the quiet ones",
-     "size": 100,
-     "color": "yellow"
-    }
-   ]
-  },
-  {
-   "say": "Diego Garcia",
-   "cam": {
-    "lat": -7.3,
-    "lon": 72.4,
-    "alt": 1.75,
-    "tilt": 7
-   },
-   "focus": [
-    "Diego Garcia"
-   ],
-   "dimOthers": true,
-   "headline": [
-    {
-     "text": "Diego Garcia",
-     "size": 110,
-     "color": "yellow"
-    },
-    {
-     "text": "A speck in the middle of the Indian Ocean",
-     "size": 60,
-     "weight": 700,
-     "say": "a speck"
-    }
-   ],
-   "labels": [
-    {
-     "text": "Diego Garcia",
-     "marker": "Diego Garcia",
-     "size": 46
-    },
-    {
-     "text": "Indian Ocean",
-     "lat": -11,
-     "lon": 67,
-     "color": "sky",
-     "say": "Indian Ocean"
-    }
-   ]
-  },
-  {
-   "say": "Djibouti",
-   "cam": {
-    "lat": 11.5,
-    "lon": 43.6,
-    "alt": 1.5,
-    "tilt": 8
-   },
-   "focus": [
-    "Camp Lemonnier"
-   ],
-   "dimOthers": true,
-   "headline": [
-    {
-     "text": "Djibouti",
-     "size": 120,
-     "color": "yellow"
-    },
-    {
-     "text": "Guarding the mouth of the Red Sea",
-     "size": 60,
-     "weight": 700,
-     "say": "guarding"
-    }
-   ],
-   "labels": [
-    {
-     "text": "Camp Lemonnier",
-     "marker": "Camp Lemonnier",
-     "dx": -36,
-     "dy": 24,
-     "align": "right",
-     "size": 36
-    },
-    {
-     "text": "Red Sea",
-     "lat": 17.5,
-     "lon": 39.6,
-     "color": "sky",
-     "say": "Red Sea"
-    },
-    {
-     "text": "Gulf of Aden",
-     "lat": 12.4,
-     "lon": 48.5,
-     "color": "sky",
-     "size": 38
-    }
-   ]
-  },
-  {
-   "say": "Al Udeid in Qatar",
-   "cam": {
-    "lat": 24.5,
-    "lon": 51.4,
-    "alt": 1.5,
-    "tilt": 8
-   },
-   "focus": [
-    "Al Udeid"
-   ],
-   "dimOthers": true,
-   "headline": [
-    {
-     "text": "Al Udeid",
-     "size": 120,
-     "color": "yellow"
-    },
-    {
-     "text": "Qatar",
-     "size": 60,
-     "weight": 700
-    },
-    {
-     "text": "Largest U.S. base in the Middle East",
-     "size": 56,
-     "weight": 700,
-     "say": "the biggest"
-    }
-   ],
-   "labels": [
-    {
-     "text": "Al Udeid",
-     "marker": "Al Udeid",
-     "dx": 40,
-     "dy": 10,
-     "align": "left",
-     "size": 44
-    },
-    {
-     "text": "Iran",
-     "lat": 30.5,
-     "lon": 54.5,
-     "color": "sky"
-    },
-    {
-     "text": "Saudi Arabia",
-     "lat": 23.5,
-     "lon": 45.5,
-     "color": "sky"
-    }
-   ]
-  },
-  {
-   "say": "Now connect the dots",
-   "cam": {
-    "lat": 22,
-    "lon": 45,
-    "alt": 4.8,
-    "drift": 14
-   },
-   "net": true,
-   "coverage": {
-    "say": "and there's barely"
-   },
-   "headline": [
-    {
-     "text": "Now connect the dots\u2026",
-     "size": 84
-    },
-    {
-     "text": "Barely a corner left out of reach",
-     "size": 84,
-     "color": "yellow",
-     "say": "and there's barely"
-    }
-   ]
-  },
-  {
-   "say": "That's not an army",
-   "cam": {
-    "lat": 26,
-    "lon": 105,
-    "alt": 5.1,
-    "drift": 4
-   },
-   "headline": [
-    {
-     "text": "That\u2019s not an army.",
-     "size": 92
-    },
-    {
-     "text": "That\u2019s a net.",
-     "size": 150,
-     "color": "red",
-     "say": "That's a net"
-    }
-   ]
-  }
- ],
- "thumbnail": {
-  "beat": 1,
-  "lines": [
-   {
-    "text": "750 BASES",
-    "color": "yellow",
-    "size": 170
-   },
-   {
-    "text": "0 IN THE U.S.",
-    "color": "white",
-    "size": 120
-   }
-  ]
- },
- "youtube": {
-  "title": "Why America Has 750 Bases Abroad",
-  "description": "test",
-  "tags": [
-   "geopolitics"
-  ]
- },
- "instagram": {
-  "caption": "test"
- }
+  "_run": 1
 }
