@@ -15,6 +15,8 @@ def call(model, text):
 model = os.environ.get("ELEVEN_MODEL", "eleven_v3")
 text = spec["script"]
 r = call(model, text)
+if r.status_code == 402: sys.exit("ElevenLabs: this API key belongs to a FREE account, which can't use Voice Library voices. Create the key in the account/workspace that has the paid plan and update ELEVENLABS_API_KEY.")
+if r.status_code == 401: sys.exit("ElevenLabs: the API key is wrong, expired, out of credits or lacks Text to Speech access. " + r.text[:200])
 if r.status_code >= 400:
     print(f"{model} failed ({r.status_code}): {r.text[:300]} -> retrying with eleven_multilingual_v2, tags removed")
     text = re.sub(r"\[[^\]]+\]\s*", "", spec["script"])

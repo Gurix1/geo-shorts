@@ -10,9 +10,9 @@ python3 -c "import numpy, scipy, cv2, requests, PIL"; for c in ffmpeg ffprobe no
 KIND=$(python3 -c "import json;print(json.load(open('$EP/spec.json')).get('kind','short'))")
 Q="${QUALITY:-free}"
 if [ "$KIND" = long ]; then ASPECT=16:9
-  if [ "$Q" = max ]; then SS=1.3334; FPS=30; SIZE=2560x1440; else SS=1; GS=1; FPS=24; SIZE=1920x1080; fi
+  if [ "$Q" = max ]; then SS=1.3334; GS=1; FPS=30; SIZE=2560x1440; else SS=1; GS=1; FPS=24; SIZE=1920x1080; fi
 else ASPECT=9:16
-  if [ "$Q" = max ]; then SS=2; FPS=30; SIZE=1440x2560; else SS=1.3334; GS=1; FPS=24; SIZE=1440x2560; fi
+  if [ "$Q" = max ]; then SS=2; GS=1.3334; FPS=30; SIZE=1440x2560; else SS=1.3334; GS=1; FPS=24; SIZE=1440x2560; fi
 fi
 echo "episode $ID: $KIND, $ASPECT, quality=$Q -> ${SIZE} @${FPS}fps (render scale $SS)"
 [ "${2:-}" = "--skip-voice" ] || python3 "$ROOT/pipeline/voice.py" "$EP"

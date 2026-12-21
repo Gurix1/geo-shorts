@@ -41,7 +41,7 @@ jobs:
           ELEVEN_VOICE_ID: ${{ secrets.ELEVEN_VOICE_ID }}
           ELEVEN_MODEL: ${{ vars.ELEVEN_MODEL || 'eleven_v3' }}
           VOICE_BOOST_DB: ${{ vars.VOICE_BOOST_DB || '6' }}
-          QUALITY: ${{ vars.QUALITY || 'free' }}
+          QUALITY: ${{ vars.QUALITY || (github.event.repository.private && 'free' || 'max') }}  # public repos have no minute limit
           SKIP_VOICE: ${{ vars.SKIP_VOICE_FOR_TESTS }}
           CHROME_PATH: /usr/bin/google-chrome
           ID: ${{ matrix.id }}
