@@ -10,9 +10,9 @@ python3 -c "import numpy, scipy, cv2, requests, PIL"; for c in ffmpeg ffprobe no
 KIND=$(python3 -c "import json;print(json.load(open('$EP/spec.json')).get('kind','short'))")
 Q="${QUALITY:-free}"
 if [ "$KIND" = long ]; then ASPECT=16:9
-  if [ "$Q" = max ]; then SS=1.3334; FPS=30; SIZE=2560x1440; else SS=1; FPS=25; SIZE=1920x1080; fi
+  if [ "$Q" = max ]; then SS=1.3334; FPS=30; SIZE=2560x1440; else SS=1; GS=1; FPS=24; SIZE=1920x1080; fi
 else ASPECT=9:16
-  if [ "$Q" = max ]; then SS=2; FPS=30; SIZE=1440x2560; else SS=1.3334; FPS=30; SIZE=1440x2560; fi
+  if [ "$Q" = max ]; then SS=2; FPS=30; SIZE=1440x2560; else SS=1.3334; GS=1; FPS=24; SIZE=1440x2560; fi
 fi
 echo "episode $ID: $KIND, $ASPECT, quality=$Q -> ${SIZE} @${FPS}fps (render scale $SS)"
 [ "${2:-}" = "--skip-voice" ] || python3 "$ROOT/pipeline/voice.py" "$EP"
@@ -23,7 +23,7 @@ B="$ROOT/vendor/projects/$ID"; rm -rf "$B"; mkdir -p "$B"; cp "$ROOT/kit/index.h
 python3 "$ROOT/pipeline/hires.py" "$EP" "$B" || echo "close-up imagery skipped"
 cp "$B/timeline.json" "$EP/timeline.json"
 cd "$ROOT/vendor"
-node "$ROOT/pipeline/render.mjs" "$ID" "$OUT/raw.mp4" --aspect "$ASPECT" --fps "$FPS" --ss "$SS" --out-size "$SIZE"
+node "$ROOT/pipeline/render.mjs" "$ID" "$OUT/raw.mp4" --aspect "$ASPECT" --fps "$FPS" --ss "$SS" --gs "${GS:-$SS}" --out-size "$SIZE"
 node core/render/readcheck.mjs "projects/$ID" --aspect "$ASPECT" > "$OUT/readcheck.json" 2>&1 || true
 ffmpeg -v error -y -i "$EP/voice.mp3" -ar 48000 -ac 2 -af "volume=${VOICE_BOOST_DB:-6}dB,alimiter=limit=0.95:level=false" "$OUT/voice.wav"
 python3 core/audio/mix_master.py --duration "$DUR" --bgm "$(python3 -c "import json;print(json.load(open('$EP/timeline.json'))['bgm'])")" --events-json "$EP/events.json" --voice "$OUT/voice.wav" --out "$OUT/mix.wav"

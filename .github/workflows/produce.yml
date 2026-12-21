@@ -24,7 +24,7 @@ jobs:
     needs: find
     if: needs.find.outputs.ids != '[]'
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 350
     strategy: { fail-fast: false, matrix: { id: "${{ fromJson(needs.find.outputs.ids) }}" } }
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2

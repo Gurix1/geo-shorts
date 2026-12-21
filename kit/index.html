@@ -25,7 +25,7 @@ const P=(t,a,b,e=Easing.easeInOutCubic)=>e(clamp((t-a)/(b-a),0,1));
 const R=Math.PI/180;
 const vec=(la,lo,r=1)=>new THREE.Vector3(Math.cos(la*R)*Math.cos(lo*R)*r,Math.sin(la*R)*r,-Math.cos(la*R)*Math.sin(lo*R)*r);
 // ---------- globe
-const rd=new THREE.WebGLRenderer({antialias:MSAA,preserveDrawingBuffer:true});rd.setPixelRatio(SS);rd.setSize(W,H);
+const rd=new THREE.WebGLRenderer({antialias:MSAA,preserveDrawingBuffer:true});const GS=Math.min(SS,Number(Q.get("gs")||SS));rd.setPixelRatio(GS);rd.setSize(W,H); // the globe can be drawn a little smaller than the text to save render time
 st.canvas.width=W*SS;st.canvas.height=H*SS;rd.outputColorSpace=THREE.SRGBColorSpace;
 rd.domElement.style.cssText="width:100%;height:100%;display:block";st.glContainer.appendChild(rd.domElement);
 const sc=new THREE.Scene();sc.background=new THREE.Color("#050b17");const cam=new THREE.PerspectiveCamera(40,W/H,.01,200);

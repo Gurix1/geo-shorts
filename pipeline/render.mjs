@@ -12,7 +12,7 @@ const outSize = opt("--out-size", `${Math.round(vw * ss / 2) * 2}x${Math.round(v
 const srv = await startStaticServer({ rootDir: REPO_ROOT }); const b = await launchHeadlessBrowser();
 const p = await b.newPage({ viewport: { width: vw, height: vh }, deviceScaleFactor: ss });
 p.on("pageerror", e => console.log("page error:", e.message));
-await p.goto(`${srv.baseUrl}/projects/${id}/index.html?aspect=${aspect}&capture=1&ss=${ss}`);
+await p.goto(`${srv.baseUrl}/projects/${id}/index.html?aspect=${aspect}&capture=1&ss=${ss}&gs=${opt("--gs", String(ss))}`);
 await p.waitForFunction(() => window.READY === true, null, { timeout: 180000 });
 const dur = await p.evaluate(() => window.EXPLAINER_META.duration);
 const from = Number(opt("--from", "0")), to = Math.min(dur, Number(opt("--to", String(dur))));
