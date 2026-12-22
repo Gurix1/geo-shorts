@@ -1202,14 +1202,19 @@
     "alt": 1.8,
     "tilt": 6
    },
-   "counter": {
-    "value": 1.8,
-    "prefix": "~",
-    "suffix": "m",
-    "label": "barrels a day (rated 1.5m)",
-    "say": "one point eight",
-    "size": 140
-   }
+   "headline": [
+    {
+     "text": "~1.8m barrels a day",
+     "size": 100,
+     "color": "yellow",
+     "say": "one point eight"
+    },
+    {
+     "text": "rated at 1.5m",
+     "size": 58,
+     "weight": 700
+    }
+   ]
   },
   {
    "say": "According to Reuters",
@@ -2108,7 +2113,19 @@
       "say": "three and a half"
      }
     ]
-   }
+   },
+   "shots": [
+    {
+     "say": "Against around twenty million",
+     "cam": {
+      "lat": 25.5,
+      "lon": 56,
+      "alt": 3.5,
+      "tilt": 0,
+      "drift": 1
+     }
+    }
+   ]
   },
   {
    "say": "The pipes are a safety valve",
@@ -2431,5 +2448,6 @@
   "https://www.ogj.com/general-interest/news/55386033/uae-exits-opec-highlights-strategic-value-of-fujairah-exports-amid-strait-of-hormuz-disruption",
   "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-03/iraqi-oil-sector-crisis-and-search-solutions",
   "https://www.thenationalnews.com/business/energy/2026/05/15/uaes-west-east-pipeline-expansion-to-become-operational-in-2027-doubling-oil-export-capacity/"
- ]
+ ],
+ "_run": 2
 }

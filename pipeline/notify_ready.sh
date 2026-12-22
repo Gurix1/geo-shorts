@@ -17,7 +17,7 @@ WARN=$(grep -h WARNING "$EP/out/timeline.log" || true)
 TITLE=$(python3 -c "import json;print(json.load(open('$EP/spec.json'))['youtube']['title'])")
 YTMETA=$(python3 -c "
 import json;d=json.load(open('$EP/spec.json'))['youtube'];print('**Description:**\n\n'+'\n'.join('> '+l for l in d['description'].split('\n'))+'\n\n**Tags:** '+', '.join(d.get('tags',[])))")
-CAP=$(python3 -c "import json;print(json.load(open('$EP/spec.json'))['instagram']['caption'][:400])")
+CAP=$(python3 -c "import json;d=json.load(open('$EP/spec.json'));print(d.get('instagram',{}).get('caption','(long video: YouTube only)')[:400])")
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$EP/out/final.mp4" | cut -d. -f1)
 if [ "${AUTO:-}" = 1 ]; then HOW="This video is posted automatically if all quality checks pass."
 else HOW="Reply **post** to publish to YouTube + Instagram · **redo: your notes** to remake · **skip** to drop it."; fi
