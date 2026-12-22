@@ -1,0 +1,1705 @@
+{
+ "id": "2026-12-22-a",
+ "title": "The canal that runs on rain",
+ "kind": "short",
+ "chapters": [],
+ "duration": 47.95,
+ "bgm": "docu_drone",
+ "markers": [
+  {
+   "name": "Gatun Locks",
+   "lat": 9.272,
+   "lon": -79.922,
+   "color": "yellow"
+  },
+  {
+   "name": "Miraflores Locks",
+   "lat": 9.016,
+   "lon": -79.594,
+   "color": "yellow"
+  },
+  {
+   "name": "Gatun Lake",
+   "lat": 9.17,
+   "lon": -79.83,
+   "color": "sky"
+  },
+  {
+   "name": "Alhajuela Lake",
+   "lat": 9.22,
+   "lon": -79.6,
+   "color": "sky"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.0,
+   "t1": 5.82,
+   "cam": {
+    "lat": 6,
+    "lon": -80,
+    "alt": 4.6,
+    "drift": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       14,
+       -74
+      ],
+      [
+       11.5,
+       -78
+      ],
+      [
+       9.45,
+       -79.92
+      ],
+      [
+       9.27,
+       -79.92
+      ],
+      [
+       9.17,
+       -79.83
+      ],
+      [
+       9.1,
+       -79.68
+      ],
+      [
+       9.02,
+       -79.6
+      ],
+      [
+       8.85,
+       -79.52
+      ],
+      [
+       7,
+       -79.6
+      ],
+      [
+       5,
+       -82
+      ]
+     ],
+     "color": "orange",
+     "icon": "ship",
+     "dur": 2.2,
+     "say": "joining two oceans",
+     "hold": 1,
+     "at": 3.39,
+     "t1": 9.01
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Myth:",
+     "size": 88,
+     "at": 0.05
+    },
+    {
+     "text": "a seawater ditch",
+     "size": 104,
+     "color": "yellow",
+     "say": "a ditch of seawater",
+     "at": 2.28
+    }
+   ],
+   "labels": [
+    {
+     "text": "Panama Canal",
+     "lat": 9.1,
+     "lon": -79.7,
+     "size": 44,
+     "color": "white",
+     "say": "Panama Canal",
+     "at": 1.149
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 5.82,
+   "t1": 9.01,
+   "cam": {
+    "lat": 11,
+    "lon": -79.7,
+    "alt": 1.75,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "591",
+     "color": "sky",
+     "alpha": 0.22,
+     "at": 5.87
+    }
+   ],
+   "flags": [
+    {
+     "code": "pa",
+     "lat": 8.4,
+     "lon": -81.2,
+     "size": 100,
+     "at": 6.17
+    }
+   ],
+   "routes": [],
+   "areas": [
+    {
+     "lat": 9.17,
+     "lon": -79.8,
+     "radius": 0.25,
+     "to": 0.6,
+     "color": "sky",
+     "alpha": 0.35,
+     "say": "runs on rain",
+     "hold": 0,
+     "at": 7.32,
+     "t1": 9.01
+    }
+   ],
+   "headline": [
+    {
+     "text": "Reality:",
+     "size": 88,
+     "at": 5.87
+    },
+    {
+     "text": "It runs on rain.",
+     "size": 112,
+     "color": "sky",
+     "say": "runs on rain",
+     "at": 7.32
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 9.01,
+   "t1": 13.301,
+   "cam": {
+    "lat": 10,
+    "lon": -80,
+    "alt": 2.6,
+    "tilt": 5,
+    "drift": 1
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Why does a shortcut",
+     "size": 88,
+     "at": 9.06
+    },
+    {
+     "text": "depend on weather?",
+     "size": 100,
+     "color": "yellow",
+     "say": "depend on the weather",
+     "at": 11.377
+    }
+   ],
+   "labels": [
+    {
+     "text": "Caribbean Sea",
+     "lat": 13.5,
+     "lon": -77,
+     "color": "sky",
+     "size": 42,
+     "at": 9.36
+    },
+    {
+     "text": "Pacific Ocean",
+     "lat": 5.5,
+     "lon": -84,
+     "color": "sky",
+     "size": 42,
+     "at": 9.66
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 13.301,
+   "t1": 19.743,
+   "cam": {
+    "lat": 9.8,
+    "lon": -79.85,
+    "alt": 1.25,
+    "tilt": 8
+   },
+   "dots": [
+    "Gatun Locks",
+    "Miraflores Locks",
+    "Gatun Lake"
+   ],
+   "focus": [
+    "Gatun Locks"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Step one: the climb",
+     "size": 104,
+     "at": 13.351
+    }
+   ],
+   "labels": [
+    {
+     "text": "Gatun Locks",
+     "marker": "Gatun Locks",
+     "dx": -30,
+     "dy": -10,
+     "align": "right",
+     "size": 40,
+     "at": 13.651
+    },
+    {
+     "text": "Gatun Lake",
+     "marker": "Gatun Lake",
+     "dx": 30,
+     "dy": 30,
+     "align": "left",
+     "size": 40,
+     "color": "sky",
+     "say": "up to Gatun Lake",
+     "at": 17.855
+    }
+   ],
+   "arcs": [],
+   "counter": {
+    "value": 26,
+    "prefix": "+",
+    "suffix": " m",
+    "label": "lift to Gatun Lake",
+    "say": "twenty-six metres",
+    "size": 150,
+    "color": "yellow",
+    "y": 470,
+    "at": 16.648
+   },
+   "props": [
+    {
+     "icon": "ship",
+     "lat": 9.45,
+     "lon": -79.92,
+     "to": {
+      "lat": 9.2,
+      "lon": -79.86
+     },
+     "dur": 2.5,
+     "color": "yellow",
+     "size": 36,
+     "say": "Locks lift every ship",
+     "at": 14.474
+    }
+   ]
+  },
+  {
+   "t0": 19.743,
+   "t1": 28.852,
+   "cam": {
+    "lat": 9.75,
+    "lon": -79.72,
+    "alt": 1.32,
+    "tilt": 7
+   },
+   "dots": [
+    "Alhajuela Lake"
+   ],
+   "focus": [
+    "Gatun Lake",
+    "Alhajuela Lake"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       9.45,
+       -79.92
+      ],
+      [
+       9.27,
+       -79.92
+      ],
+      [
+       9.17,
+       -79.83
+      ],
+      [
+       9.1,
+       -79.68
+      ],
+      [
+       9.02,
+       -79.6
+      ],
+      [
+       8.85,
+       -79.52
+      ]
+     ],
+     "color": "sky",
+     "icon": "ship",
+     "dur": 2.0,
+     "say": "An average crossing",
+     "at": 21.509,
+     "t1": 28.852
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Step two: the cost",
+     "size": 104,
+     "at": 19.793
+    }
+   ],
+   "labels": [
+    {
+     "text": "Gatun Lake",
+     "marker": "Gatun Lake",
+     "dx": -30,
+     "dy": 30,
+     "align": "right",
+     "size": 38,
+     "color": "sky",
+     "say": "lakes filled by rain",
+     "at": 26.442
+    },
+    {
+     "text": "Alhajuela Lake",
+     "marker": "Alhajuela Lake",
+     "dx": 30,
+     "dy": -20,
+     "align": "left",
+     "size": 38,
+     "color": "sky",
+     "say": "lakes filled by rain",
+     "at": 26.442
+    }
+   ],
+   "arcs": [],
+   "counter": {
+    "value": 200,
+    "prefix": "~",
+    "suffix": "m litres",
+    "label": "fresh water per crossing (average)",
+    "say": "two hundred million",
+    "size": 130,
+    "color": "sky",
+    "y": 470,
+    "at": 23.602
+   },
+   "props": []
+  },
+  {
+   "t0": 28.852,
+   "t1": 33.772,
+   "cam": {
+    "lat": 10.4,
+    "lon": -79.8,
+    "alt": 1.7,
+    "tilt": 6
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [
+    {
+     "lat": 9.17,
+     "lon": -79.8,
+     "radius": 0.6,
+     "to": 0.25,
+     "dur": 3,
+     "color": "sky",
+     "alpha": 0.4,
+     "say": "the driest month",
+     "at": 31.442,
+     "t1": 33.772
+    }
+   ],
+   "headline": [
+    {
+     "text": "The problem:",
+     "size": 88,
+     "at": 28.902
+    },
+    {
+     "text": "November 2026",
+     "size": 104,
+     "color": "yellow",
+     "say": "This November",
+     "at": 29.962
+    },
+    {
+     "text": "Driest month on record",
+     "size": 60,
+     "weight": 700,
+     "say": "the driest month",
+     "at": 31.442
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "warning",
+     "lat": 9.45,
+     "lon": -79.75,
+     "size": 34,
+     "color": "red",
+     "say": "the driest month",
+     "at": 31.442
+    }
+   ]
+  },
+  {
+   "t0": 33.772,
+   "t1": 36.599,
+   "cam": {
+    "lat": -8,
+    "lon": -108,
+    "alt": 4.4,
+    "drift": -2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [
+    {
+     "lat": 0,
+     "lon": -115,
+     "radius": 8,
+     "to": 16,
+     "dur": 3,
+     "color": "orange",
+     "alpha": 0.28,
+     "hold": 0,
+     "at": 33.822,
+     "t1": 36.599
+    }
+   ],
+   "headline": [
+    {
+     "text": "El Ni\u00f1o",
+     "size": 112,
+     "color": "orange",
+     "at": 33.822
+    },
+    {
+     "text": "is strengthening",
+     "size": 64,
+     "weight": 700,
+     "at": 34.122
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 36.599,
+   "t1": 42.902,
+   "cam": {
+    "lat": 9.8,
+    "lon": -79.8,
+    "alt": 1.3,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [
+    "Gatun Locks",
+    "Miraflores Locks"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "compare": {
+    "title": "Max ship depth from 27 Dec",
+    "rows": [
+     {
+      "label": "Before",
+      "value": 50,
+      "display": "50 ft",
+      "color": "sky",
+      "at": 36.649
+     },
+     {
+      "label": "Now",
+      "value": 49,
+      "display": "49 ft",
+      "color": "orange",
+      "say": "by one foot",
+      "at": 41.002
+     }
+    ]
+   },
+   "props": []
+  },
+  {
+   "t0": 42.902,
+   "t1": 44.512,
+   "cam": {
+    "lat": 6,
+    "lon": -80,
+    "alt": 3.4,
+    "drift": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       14,
+       -74
+      ],
+      [
+       11.5,
+       -78
+      ],
+      [
+       9.45,
+       -79.92
+      ],
+      [
+       9.27,
+       -79.92
+      ],
+      [
+       9.17,
+       -79.83
+      ],
+      [
+       9.1,
+       -79.68
+      ],
+      [
+       9.02,
+       -79.6
+      ],
+      [
+       8.85,
+       -79.52
+      ],
+      [
+       7,
+       -79.6
+      ],
+      [
+       5,
+       -82
+      ]
+     ],
+     "color": "orange",
+     "icon": "ship",
+     "dur": 1.8,
+     "hold": 0,
+     "at": 42.952,
+     "t1": 44.512
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Two oceans meet here.",
+     "size": 92,
+     "at": 42.952
+    }
+   ],
+   "labels": [
+    {
+     "text": "Atlantic side",
+     "lat": 14,
+     "lon": -76,
+     "color": "sky",
+     "size": 44,
+     "at": 43.252
+    },
+    {
+     "text": "Pacific side",
+     "lat": 4,
+     "lon": -86,
+     "color": "sky",
+     "size": 44,
+     "at": 43.552
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 44.512,
+   "t1": 47.95,
+   "cam": {
+    "lat": 9.75,
+    "lon": -79.8,
+    "alt": 1.24,
+    "tilt": 8
+   },
+   "dots": null,
+   "focus": [
+    "Gatun Lake"
+   ],
+   "dimOthers": true,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [
+    {
+     "lat": 9.17,
+     "lon": -79.8,
+     "radius": 0.25,
+     "color": "sky",
+     "alpha": 0.4,
+     "at": 44.562,
+     "t1": 48.95
+    }
+   ],
+   "headline": [
+    {
+     "text": "But a lake",
+     "size": 92,
+     "at": 44.562
+    },
+    {
+     "text": "decides who passes.",
+     "size": 104,
+     "color": "red",
+     "say": "decides who passes",
+     "at": 45.352
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  }
+ ],
+ "cams": [
+  {
+   "t0": 0.0,
+   "cam": {
+    "lat": 6,
+    "lon": -80,
+    "alt": 4.6,
+    "drift": 2
+   }
+  },
+  {
+   "t0": 3.39,
+   "cam": {
+    "lat": 8,
+    "lon": -80,
+    "alt": 3.3,
+    "drift": 1
+   }
+  },
+  {
+   "t0": 5.82,
+   "cam": {
+    "lat": 11,
+    "lon": -79.7,
+    "alt": 1.75,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 9.01,
+   "cam": {
+    "lat": 10,
+    "lon": -80,
+    "alt": 2.6,
+    "tilt": 5,
+    "drift": 1
+   }
+  },
+  {
+   "t0": 11.377,
+   "cam": {
+    "lat": 10.5,
+    "lon": -79.5,
+    "alt": 2.1,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 13.301,
+   "cam": {
+    "lat": 9.8,
+    "lon": -79.85,
+    "alt": 1.25,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 17.855,
+   "cam": {
+    "lat": 9.7,
+    "lon": -79.8,
+    "alt": 1.22,
+    "tilt": 9
+   }
+  },
+  {
+   "t0": 19.743,
+   "cam": {
+    "lat": 9.75,
+    "lon": -79.72,
+    "alt": 1.32,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 25.229,
+   "cam": {
+    "lat": 9.7,
+    "lon": -79.7,
+    "alt": 1.22,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 28.852,
+   "cam": {
+    "lat": 10.4,
+    "lon": -79.8,
+    "alt": 1.7,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 31.442,
+   "cam": {
+    "lat": 10,
+    "lon": -79.8,
+    "alt": 1.4,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 33.772,
+   "cam": {
+    "lat": -8,
+    "lon": -108,
+    "alt": 4.4,
+    "drift": -2
+   }
+  },
+  {
+   "t0": 36.599,
+   "cam": {
+    "lat": 9.8,
+    "lon": -79.8,
+    "alt": 1.3,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 38.242,
+   "cam": {
+    "lat": 9.6,
+    "lon": -79.75,
+    "alt": 1.24,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 42.902,
+   "cam": {
+    "lat": 6,
+    "lon": -80,
+    "alt": 3.4,
+    "drift": 2
+   }
+  },
+  {
+   "t0": 44.512,
+   "cam": {
+    "lat": 9.75,
+    "lon": -79.8,
+    "alt": 1.24,
+    "tilt": 8
+   }
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.599,
+   "t1": 0.83,
+   "words": [
+    {
+     "w": "Myth",
+     "t": 0.599
+    }
+   ]
+  },
+  {
+   "t0": 0.83,
+   "t1": 1.677,
+   "words": [
+    {
+     "w": "the",
+     "t": 0.83
+    },
+    {
+     "w": "Panama",
+     "t": 1.199
+    }
+   ]
+  },
+  {
+   "t0": 1.677,
+   "t1": 2.48,
+   "words": [
+    {
+     "w": "Canal",
+     "t": 1.677
+    },
+    {
+     "w": "is",
+     "t": 2.09
+    },
+    {
+     "w": "a",
+     "t": 2.33
+    }
+   ]
+  },
+  {
+   "t0": 2.45,
+   "t1": 3.44,
+   "words": [
+    {
+     "w": "ditch",
+     "t": 2.45
+    },
+    {
+     "w": "of",
+     "t": 2.677
+    },
+    {
+     "w": "seawater",
+     "t": 2.81
+    }
+   ]
+  },
+  {
+   "t0": 3.44,
+   "t1": 5.23,
+   "words": [
+    {
+     "w": "joining",
+     "t": 3.44
+    },
+    {
+     "w": "two",
+     "t": 3.97
+    },
+    {
+     "w": "oceans",
+     "t": 4.17
+    }
+   ]
+  },
+  {
+   "t0": 5.94,
+   "t1": 7.05,
+   "words": [
+    {
+     "w": "Reality",
+     "t": 5.94
+    }
+   ]
+  },
+  {
+   "t0": 7.05,
+   "t1": 9.13,
+   "words": [
+    {
+     "w": "it",
+     "t": 7.05
+    },
+    {
+     "w": "runs",
+     "t": 7.37
+    },
+    {
+     "w": "on",
+     "t": 7.77
+    },
+    {
+     "w": "rain",
+     "t": 8.042
+    }
+   ]
+  },
+  {
+   "t0": 9.13,
+   "t1": 9.89,
+   "words": [
+    {
+     "w": "So",
+     "t": 9.13
+    },
+    {
+     "w": "why",
+     "t": 9.49
+    },
+    {
+     "w": "does",
+     "t": 9.658
+    }
+   ]
+  },
+  {
+   "t0": 9.89,
+   "t1": 10.89,
+   "words": [
+    {
+     "w": "a",
+     "t": 9.89
+    },
+    {
+     "w": "shortcut",
+     "t": 9.983
+    },
+    {
+     "w": "between",
+     "t": 10.46
+    }
+   ]
+  },
+  {
+   "t0": 10.89,
+   "t1": 11.823,
+   "words": [
+    {
+     "w": "oceans",
+     "t": 10.89
+    },
+    {
+     "w": "depend",
+     "t": 11.427
+    }
+   ]
+  },
+  {
+   "t0": 11.823,
+   "t1": 12.99,
+   "words": [
+    {
+     "w": "on",
+     "t": 11.823
+    },
+    {
+     "w": "the",
+     "t": 11.95
+    },
+    {
+     "w": "weather?",
+     "t": 12.06
+    }
+   ]
+  },
+  {
+   "t0": 13.421,
+   "t1": 13.712,
+   "words": [
+    {
+     "w": "First",
+     "t": 13.421
+    }
+   ]
+  },
+  {
+   "t0": 13.712,
+   "t1": 14.524,
+   "words": [
+    {
+     "w": "the",
+     "t": 13.712
+    },
+    {
+     "w": "climb",
+     "t": 13.852
+    }
+   ]
+  },
+  {
+   "t0": 14.524,
+   "t1": 15.812,
+   "words": [
+    {
+     "w": "Locks",
+     "t": 14.524
+    },
+    {
+     "w": "lift",
+     "t": 15.516
+    }
+   ]
+  },
+  {
+   "t0": 15.812,
+   "t1": 16.698,
+   "words": [
+    {
+     "w": "every",
+     "t": 15.812
+    },
+    {
+     "w": "ship",
+     "t": 16.092
+    },
+    {
+     "w": "about",
+     "t": 16.452
+    }
+   ]
+  },
+  {
+   "t0": 16.698,
+   "t1": 17.905,
+   "words": [
+    {
+     "w": "twenty-six",
+     "t": 16.698
+    },
+    {
+     "w": "metres",
+     "t": 17.361
+    }
+   ]
+  },
+  {
+   "t0": 17.905,
+   "t1": 19.863,
+   "words": [
+    {
+     "w": "up",
+     "t": 17.905
+    },
+    {
+     "w": "to",
+     "t": 18.065
+    },
+    {
+     "w": "Gatun",
+     "t": 18.252
+    },
+    {
+     "w": "Lake",
+     "t": 18.812
+    }
+   ]
+  },
+  {
+   "t0": 19.863,
+   "t1": 20.592,
+   "words": [
+    {
+     "w": "Second",
+     "t": 19.863
+    }
+   ]
+  },
+  {
+   "t0": 20.592,
+   "t1": 21.559,
+   "words": [
+    {
+     "w": "the",
+     "t": 20.592
+    },
+    {
+     "w": "cost",
+     "t": 20.78
+    }
+   ]
+  },
+  {
+   "t0": 21.559,
+   "t1": 22.394,
+   "words": [
+    {
+     "w": "An",
+     "t": 21.559
+    },
+    {
+     "w": "average",
+     "t": 21.982
+    }
+   ]
+  },
+  {
+   "t0": 22.394,
+   "t1": 23.269,
+   "words": [
+    {
+     "w": "crossing",
+     "t": 22.394
+    },
+    {
+     "w": "uses",
+     "t": 22.956
+    }
+   ]
+  },
+  {
+   "t0": 23.269,
+   "t1": 24.232,
+   "words": [
+    {
+     "w": "around",
+     "t": 23.269
+    },
+    {
+     "w": "two",
+     "t": 23.652
+    },
+    {
+     "w": "hundred",
+     "t": 23.822
+    }
+   ]
+  },
+  {
+   "t0": 24.232,
+   "t1": 25.159,
+   "words": [
+    {
+     "w": "million",
+     "t": 24.232
+    },
+    {
+     "w": "litres",
+     "t": 24.721
+    }
+   ]
+  },
+  {
+   "t0": 25.159,
+   "t1": 26.284,
+   "words": [
+    {
+     "w": "of",
+     "t": 25.159
+    },
+    {
+     "w": "fresh",
+     "t": 25.279
+    },
+    {
+     "w": "water",
+     "t": 25.679
+    }
+   ]
+  },
+  {
+   "t0": 26.284,
+   "t1": 26.949,
+   "words": [
+    {
+     "w": "from",
+     "t": 26.284
+    },
+    {
+     "w": "lakes",
+     "t": 26.492
+    }
+   ]
+  },
+  {
+   "t0": 26.949,
+   "t1": 28.512,
+   "words": [
+    {
+     "w": "filled",
+     "t": 26.949
+    },
+    {
+     "w": "by",
+     "t": 27.345
+    },
+    {
+     "w": "rain",
+     "t": 27.548
+    }
+   ]
+  },
+  {
+   "t0": 28.972,
+   "t1": 30.012,
+   "words": [
+    {
+     "w": "Now",
+     "t": 28.972
+    },
+    {
+     "w": "the",
+     "t": 29.092
+    },
+    {
+     "w": "problem",
+     "t": 29.282
+    }
+   ]
+  },
+  {
+   "t0": 30.012,
+   "t1": 31.492,
+   "words": [
+    {
+     "w": "This",
+     "t": 30.012
+    },
+    {
+     "w": "November",
+     "t": 30.714
+    },
+    {
+     "w": "was",
+     "t": 31.272
+    }
+   ]
+  },
+  {
+   "t0": 31.492,
+   "t1": 32.615,
+   "words": [
+    {
+     "w": "the",
+     "t": 31.492
+    },
+    {
+     "w": "driest",
+     "t": 31.692
+    },
+    {
+     "w": "month",
+     "t": 32.145
+    },
+    {
+     "w": "in",
+     "t": 32.465
+    }
+   ]
+  },
+  {
+   "t0": 32.592,
+   "t1": 33.892,
+   "words": [
+    {
+     "w": "the",
+     "t": 32.592
+    },
+    {
+     "w": "canal's",
+     "t": 32.719
+    },
+    {
+     "w": "records",
+     "t": 33.202
+    }
+   ]
+  },
+  {
+   "t0": 33.892,
+   "t1": 34.839,
+   "words": [
+    {
+     "w": "And",
+     "t": 33.892
+    },
+    {
+     "w": "El",
+     "t": 34.092
+    },
+    {
+     "w": "Nino",
+     "t": 34.332
+    }
+   ]
+  },
+  {
+   "t0": 34.839,
+   "t1": 36.672,
+   "words": [
+    {
+     "w": "is",
+     "t": 34.839
+    },
+    {
+     "w": "strengthening",
+     "t": 35.098
+    }
+   ]
+  },
+  {
+   "t0": 36.719,
+   "t1": 37.338,
+   "words": [
+    {
+     "w": "So",
+     "t": 36.719
+    },
+    {
+     "w": "from",
+     "t": 36.764
+    },
+    {
+     "w": "December",
+     "t": 36.936
+    }
+   ]
+  },
+  {
+   "t0": 37.338,
+   "t1": 38.292,
+   "words": [
+    {
+     "w": "twenty-seventh",
+     "t": 37.338
+    }
+   ]
+  },
+  {
+   "t0": 38.292,
+   "t1": 39.372,
+   "words": [
+    {
+     "w": "the",
+     "t": 38.292
+    },
+    {
+     "w": "biggest",
+     "t": 38.462
+    },
+    {
+     "w": "locks",
+     "t": 38.892
+    }
+   ]
+  },
+  {
+   "t0": 39.372,
+   "t1": 40.145,
+   "words": [
+    {
+     "w": "cut",
+     "t": 39.372
+    },
+    {
+     "w": "the",
+     "t": 39.652
+    },
+    {
+     "w": "depth",
+     "t": 39.825
+    }
+   ]
+  },
+  {
+   "t0": 40.145,
+   "t1": 41.052,
+   "words": [
+    {
+     "w": "limit",
+     "t": 40.145
+    },
+    {
+     "w": "for",
+     "t": 40.432
+    },
+    {
+     "w": "ships",
+     "t": 40.572
+    }
+   ]
+  },
+  {
+   "t0": 41.052,
+   "t1": 42.952,
+   "words": [
+    {
+     "w": "by",
+     "t": 41.052
+    },
+    {
+     "w": "one",
+     "t": 41.292
+    },
+    {
+     "w": "foot",
+     "t": 41.628
+    }
+   ]
+  },
+  {
+   "t0": 43.022,
+   "t1": 43.676,
+   "words": [
+    {
+     "w": "Two",
+     "t": 43.022
+    },
+    {
+     "w": "oceans",
+     "t": 43.132
+    }
+   ]
+  },
+  {
+   "t0": 43.676,
+   "t1": 44.632,
+   "words": [
+    {
+     "w": "meet",
+     "t": 43.676
+    },
+    {
+     "w": "here",
+     "t": 44.012
+    }
+   ]
+  },
+  {
+   "t0": 44.632,
+   "t1": 45.402,
+   "words": [
+    {
+     "w": "But",
+     "t": 44.632
+    },
+    {
+     "w": "a",
+     "t": 44.852
+    },
+    {
+     "w": "lake",
+     "t": 44.972
+    }
+   ]
+  },
+  {
+   "t0": 45.402,
+   "t1": 47.552,
+   "words": [
+    {
+     "w": "decides",
+     "t": 45.402
+    },
+    {
+     "w": "who",
+     "t": 46.212
+    },
+    {
+     "w": "passes",
+     "t": 46.423
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 2.28,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 3.39,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 5.72,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 7.32,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 8.91,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 11.38,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 13.2,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 13.65,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 17.86,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 18.05,
+   "sfx": "impact",
+   "gain": 0.3
+  },
+  {
+   "t": 19.64,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 25.0,
+   "sfx": "impact",
+   "gain": 0.3
+  },
+  {
+   "t": 26.44,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 28.75,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 29.96,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 31.44,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 33.67,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 34.12,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 36.5,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 42.8,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 43.25,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 44.41,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 44.61,
+   "sfx": "impact",
+   "gain": 0.4
+  },
+  {
+   "t": 45.35,
+   "sfx": "data_tick",
+   "gain": 0.22
+  }
+ ],
+ "thumbnail": {
+  "y": 400,
+  "lines": [
+   {
+    "text": "THE CANAL",
+    "color": "white",
+    "size": 150
+   },
+   {
+    "text": "RUNS ON RAIN",
+    "color": "yellow",
+    "size": 150
+   }
+  ],
+  "at": 44.502
+ },
+ "patches": [
+  {
+   "file": "hires_0.jpg",
+   "lat0": -5.5,
+   "lat1": 26.5,
+   "lon0": -95.77248425298025,
+   "lon1": -63.22751574701975
+  }
+ ]
+}
