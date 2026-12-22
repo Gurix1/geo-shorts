@@ -8,31 +8,31 @@
    "title": "Cold open"
   },
   {
-   "t": 36.5,
+   "t": 37.9,
    "title": "The gate"
   },
   {
-   "t": 101.4,
+   "t": 109.5,
    "title": "Saudi Arabia's back door"
   },
   {
-   "t": 165.0,
+   "t": 178.1,
    "title": "The Emirates' shortcut"
   },
   {
-   "t": 209.5,
+   "t": 225.4,
    "title": "The ones left inside"
   },
   {
-   "t": 289.1,
+   "t": 308.6,
    "title": "The catch"
   },
   {
-   "t": 340.1,
+   "t": 361.4,
    "title": "The answer"
   }
  ],
- "duration": 386.43,
+ "duration": 409.47,
  "bgm": "docu_drone",
  "markers": [
   {
@@ -123,7 +123,7 @@
  "beats": [
   {
    "t0": 0.0,
-   "t1": 9.445,
+   "t1": 8.82,
    "cam": {
     "lat": 24,
     "lon": 52,
@@ -153,8 +153,8 @@
    "chapter": "Cold open"
   },
   {
-   "t0": 9.445,
-   "t1": 13.277,
+   "t0": 8.82,
+   "t1": 12.717,
    "cam": {
     "lat": 28,
     "lon": 54,
@@ -177,7 +177,7 @@
     {
      "text": "One detail",
      "size": 104,
-     "at": 9.495
+     "at": 8.87
     },
     {
      "text": "explains a lot",
@@ -185,7 +185,7 @@
      "weight": 700,
      "color": "yellow",
      "say": "now explains a lot",
-     "at": 11.1
+     "at": 10.42
     }
    ],
    "labels": [
@@ -196,15 +196,15 @@
      "dy": -30,
      "align": "left",
      "size": 42,
-     "at": 9.795
+     "at": 9.17
     }
    ],
    "arcs": [],
    "props": []
   },
   {
-   "t0": 13.277,
-   "t1": 25.37,
+   "t0": 12.717,
+   "t1": 25.05,
    "cam": {
     "lat": 25.5,
     "lon": 47.5,
@@ -226,14 +226,14 @@
      "color": "yellow",
      "alpha": 0.22,
      "say": "Saudi Arabia",
-     "at": 22.027
+     "at": 21.467
     },
     {
      "id": "784",
      "color": "yellow",
      "alpha": 0.3,
      "say": "United Arab Emirates",
-     "at": 23.549
+     "at": 23.149
     }
    ],
    "flags": [
@@ -243,7 +243,7 @@
      "lon": 45,
      "size": 90,
      "say": "Saudi Arabia",
-     "at": 22.027
+     "at": 21.467
     },
     {
      "code": "ae",
@@ -251,7 +251,7 @@
      "lon": 54.3,
      "size": 80,
      "say": "United Arab Emirates",
-     "at": 23.549
+     "at": 23.149
     }
    ],
    "routes": [
@@ -290,8 +290,8 @@
      "dur": 2,
      "hold": 1,
      "say": "Saudi Arabia",
-     "at": 22.027,
-     "t1": 30.189
+     "at": 21.467,
+     "t1": 30.178
     },
     {
      "points": [
@@ -320,8 +320,8 @@
      "dur": 1.5,
      "hold": 1,
      "say": "United Arab Emirates",
-     "at": 23.549,
-     "t1": 30.189
+     "at": 23.149,
+     "t1": 30.178
     }
    ],
    "areas": [],
@@ -329,7 +329,7 @@
     {
      "text": "Ways around Hormuz?",
      "size": 92,
-     "at": 13.327
+     "at": 12.767
     }
    ],
    "labels": [],
@@ -337,8 +337,8 @@
    "props": []
   },
   {
-   "t0": 25.37,
-   "t1": 30.189,
+   "t0": 25.05,
+   "t1": 30.178,
    "cam": {
     "lat": 26.5,
     "lon": 55,
@@ -360,7 +360,7 @@
      "text": "A third, in Iran",
      "size": 96,
      "flag": "ir",
-     "at": 25.42
+     "at": 25.1
     },
     {
      "text": "barely used",
@@ -368,7 +368,7 @@
      "weight": 700,
      "color": "yellow",
      "say": "barely been used",
-     "at": 27.697
+     "at": 27.549
     }
    ],
    "labels": [
@@ -379,15 +379,15 @@
      "dy": 10,
      "align": "left",
      "size": 40,
-     "at": 25.72
+     "at": 25.4
     }
    ],
    "arcs": [],
    "props": []
   },
   {
-   "t0": 30.189,
-   "t1": 36.477,
+   "t0": 30.178,
+   "t1": 37.917,
    "cam": {
     "lat": 27,
     "lon": 51,
@@ -412,14 +412,14 @@
     {
      "text": "What about",
      "size": 80,
-     "at": 30.239
+     "at": 30.228
     },
     {
      "text": "everyone else?",
      "size": 110,
      "color": "yellow",
      "say": "everyone else",
-     "at": 31.124
+     "at": 31.302
     }
    ],
    "labels": [],
@@ -427,8 +427,8 @@
    "props": []
   },
   {
-   "t0": 36.477,
-   "t1": 39.357,
+   "t0": 37.917,
+   "t1": 40.877,
    "cam": {
     "lat": 26,
     "lon": 56,
@@ -451,13 +451,13 @@
     "kicker": "Part 1",
     "text": "The gate",
     "sub": "the Strait of Hormuz",
-    "at": 36.527
+    "at": 37.967
    },
    "chapter": "The gate"
   },
   {
-   "t0": 39.357,
-   "t1": 44.31,
+   "t0": 40.877,
+   "t1": 46.01,
    "cam": {
     "lat": 27.0,
     "lon": 56.4,
@@ -480,13 +480,13 @@
      "size": 116,
      "color": "yellow",
      "say": "thirty-nine kilometres",
-     "at": 42.269
+     "at": 43.686
     },
     {
      "text": "at its narrowest",
      "size": 58,
      "weight": 700,
-     "at": 39.707
+     "at": 41.227
     }
    ],
    "labels": [
@@ -496,7 +496,7 @@
      "lon": 56.9,
      "size": 38,
      "color": "white",
-     "at": 39.707
+     "at": 41.227
     },
     {
      "text": "Oman",
@@ -504,15 +504,15 @@
      "lon": 56.15,
      "size": 38,
      "color": "white",
-     "at": 40.007
+     "at": 41.527
     }
    ],
    "arcs": [],
    "props": []
   },
   {
-   "t0": 44.31,
-   "t1": 53.037,
+   "t0": 46.01,
+   "t1": 55.863,
    "cam": {
     "lat": 27.0,
     "lon": 56.6,
@@ -549,8 +549,8 @@
      "icon": "tanker",
      "dur": 2,
      "say": "ships going in",
-     "at": 49.387,
-     "t1": 53.037
+     "at": 51.307,
+     "t1": 55.863
     },
     {
      "points": [
@@ -575,8 +575,8 @@
      "icon": "tanker",
      "dur": 2,
      "say": "ships coming out",
-     "at": 51.64,
-     "t1": 53.037
+     "at": 54.107,
+     "t1": 55.863
     }
    ],
    "areas": [],
@@ -584,7 +584,7 @@
     {
      "text": "Two lanes",
      "size": 104,
-     "at": 44.36
+     "at": 46.06
     },
     {
      "text": "2 miles in, 2 miles out",
@@ -592,7 +592,7 @@
      "weight": 700,
      "color": "yellow",
      "say": "two miles for ships going in",
-     "at": 48.56
+     "at": 50.48
     }
    ],
    "labels": [],
@@ -600,8 +600,8 @@
    "props": []
   },
   {
-   "t0": 53.037,
-   "t1": 59.106,
+   "t0": 55.863,
+   "t1": 62.37,
    "cam": {
     "lat": 24,
     "lon": 58,
@@ -653,8 +653,8 @@
      "color": "yellow",
      "icon": "tanker",
      "dur": 2.4,
-     "at": 53.087,
-     "t1": 59.106
+     "at": 55.913,
+     "t1": 62.37
     }
    ],
    "areas": [],
@@ -667,13 +667,13 @@
     "label": "barrels of oil a day (2024)",
     "say": "twenty million barrels",
     "size": 150,
-    "at": 55.446
+    "at": 58.177
    },
    "props": []
   },
   {
-   "t0": 59.106,
-   "t1": 63.023,
+   "t0": 62.37,
+   "t1": 66.997,
    "cam": {
     "lat": 24,
     "lon": 60,
@@ -713,12 +713,12 @@
     "highlight": 0,
     "source": "https://www.eia.gov/todayinenergy/detail.php?id=65504",
     "dur": 2.2,
-    "at": 59.156
+    "at": 62.42
    }
   },
   {
-   "t0": 63.023,
-   "t1": 70.914,
+   "t0": 66.997,
+   "t1": 76.034,
    "cam": {
     "lat": 26.5,
     "lon": 53.5,
@@ -741,7 +741,7 @@
      "size": 80,
      "dy": -20,
      "say": "mostly from Qatar",
-     "at": 68.52
+     "at": 73.48
     }
    ],
    "routes": [
@@ -780,8 +780,8 @@
      "icon": "gas",
      "dur": 2.2,
      "say": "liquefied natural gas",
-     "at": 65.307,
-     "t1": 70.914
+     "at": 70.093,
+     "t1": 76.034
     }
    ],
    "areas": [],
@@ -789,7 +789,7 @@
     {
      "text": "LNG too",
      "size": 100,
-     "at": 63.073
+     "at": 67.047
     },
     {
      "text": "mostly from Qatar",
@@ -797,7 +797,7 @@
      "weight": 700,
      "color": "sky",
      "say": "mostly from Qatar",
-     "at": 68.52
+     "at": 73.48
     }
    ],
    "labels": [],
@@ -805,8 +805,8 @@
    "props": []
   },
   {
-   "t0": 70.914,
-   "t1": 84.903,
+   "t0": 76.034,
+   "t1": 90.823,
    "cam": {
     "lat": 27,
     "lon": 54,
@@ -832,27 +832,27 @@
       "year": "28 Feb",
       "text": "U.S. and Israel launch air war on Iran",
       "say": "launched an air war",
-      "at": 75.702
+      "at": 81.453
      },
      {
       "year": "Mar",
       "text": "Strait largely blocked",
       "say": "largely blocked the strait",
-      "at": 80.27
+      "at": 86.26
      },
      {
       "year": "Dec",
       "text": "Ships still being struck",
       "say": "never fully come back",
-      "at": 83.147
+      "at": 89.133
      }
     ],
-    "at": 70.964
+    "at": 76.084
    }
   },
   {
-   "t0": 84.903,
-   "t1": 93.33,
+   "t0": 90.823,
+   "t1": 100.29,
    "cam": {
     "lat": 27.1,
     "lon": 56.3,
@@ -871,7 +871,7 @@
     {
      "text": "December 2026",
      "size": 96,
-     "at": 84.953
+     "at": 90.873
     },
     {
      "text": "ships struck again",
@@ -879,7 +879,7 @@
      "weight": 700,
      "color": "yellow",
      "say": "more ships were struck",
-     "at": 86.824
+     "at": 93.064
     }
    ],
    "labels": [],
@@ -891,7 +891,7 @@
      "lon": 56.5,
      "say": "including a tanker",
      "label": "tanker hit",
-     "at": 89.528
+     "at": 95.856
     },
     {
      "icon": "warning",
@@ -899,13 +899,13 @@
      "lon": 56.15,
      "say": "a bulk carrier",
      "label": "bulk carrier hit",
-     "at": 90.92
+     "at": 97.52
     }
    ]
   },
   {
-   "t0": 93.33,
-   "t1": 101.407,
+   "t0": 100.29,
+   "t1": 109.487,
    "cam": {
     "lat": 25.5,
     "lon": 52,
@@ -925,14 +925,14 @@
     {
      "text": "One question:",
      "size": 80,
-     "at": 93.38
+     "at": 100.34
     },
     {
      "text": "Is there a way around?",
      "size": 100,
      "color": "yellow",
      "say": "Do you have a way around",
-     "at": 99.757
+     "at": 107.543
     }
    ],
    "labels": [],
@@ -940,8 +940,8 @@
    "props": []
   },
   {
-   "t0": 101.407,
-   "t1": 105.548,
+   "t0": 109.487,
+   "t1": 114.012,
    "cam": {
     "lat": 24,
     "lon": 44,
@@ -964,13 +964,13 @@
     "kicker": "Part 2",
     "text": "Saudi Arabia's back door",
     "sub": "the East-West pipeline",
-    "at": 101.457
+    "at": 109.537
    },
    "chapter": "Saudi Arabia's back door"
   },
   {
-   "t0": 105.548,
-   "t1": 114.967,
+   "t0": 114.012,
+   "t1": 123.553,
    "cam": {
     "lat": 26.5,
     "lon": 44,
@@ -989,7 +989,7 @@
      "id": "682",
      "color": "yellow",
      "alpha": 0.15,
-     "at": 105.598
+     "at": 114.062
     }
    ],
    "flags": [],
@@ -1030,8 +1030,8 @@
      "dur": 2.5,
      "hold": 1,
      "say": "runs about twelve hundred",
-     "at": 109.73,
-     "t1": 119.287
+     "at": 118.13,
+     "t1": 128.7
     }
    ],
    "areas": [],
@@ -1041,13 +1041,13 @@
      "size": 110,
      "color": "yellow",
      "say": "twelve hundred kilometres",
-     "at": 110.427
+     "at": 118.827
     },
     {
      "text": "Gulf to Red Sea",
      "size": 58,
      "weight": 700,
-     "at": 105.898
+     "at": 114.362
     }
    ],
    "labels": [
@@ -1059,7 +1059,7 @@
      "align": "left",
      "size": 40,
      "say": "Abqaiq",
-     "at": 107.517
+     "at": 115.757
     },
     {
      "text": "Yanbu",
@@ -1069,7 +1069,7 @@
      "align": "right",
      "size": 40,
      "say": "Yanbu",
-     "at": 113.03
+     "at": 121.43
     },
     {
      "text": "Red Sea",
@@ -1078,15 +1078,15 @@
      "color": "sky",
      "size": 38,
      "say": "Red Sea",
-     "at": 114.03
+     "at": 122.51
     }
    ],
    "arcs": [],
    "props": []
   },
   {
-   "t0": 114.967,
-   "t1": 119.287,
+   "t0": 123.553,
+   "t1": 128.7,
    "cam": {
     "lat": 25.8,
     "lon": 44,
@@ -1105,7 +1105,7 @@
     {
      "text": "East-West pipeline",
      "size": 96,
-     "at": 115.017
+     "at": 123.603
     },
     {
      "text": "and it isn't new",
@@ -1113,7 +1113,7 @@
      "weight": 700,
      "color": "yellow",
      "say": "it isn't new",
-     "at": 118.263
+     "at": 127.303
     }
    ],
    "labels": [],
@@ -1121,8 +1121,8 @@
    "props": []
   },
   {
-   "t0": 119.287,
-   "t1": 128.3,
+   "t0": 128.7,
+   "t1": 138.74,
    "cam": {
     "lat": 26,
     "lon": 46,
@@ -1148,21 +1148,21 @@
       "year": "1980s",
       "text": "Built during the Iran-Iraq war",
       "say": "built in the nineteen eighties",
-      "at": 119.957
+      "at": 129.783
      },
      {
       "year": "2026",
       "text": "Saudi Arabia's lifeline",
       "say": "became Saudi Arabia's lifeline",
-      "at": 125.867
+      "at": 136.279
      }
     ],
-    "at": 119.337
+    "at": 128.75
    }
   },
   {
-   "t0": 128.3,
-   "t1": 142.46,
+   "t0": 138.74,
+   "t1": 154.22,
    "cam": {
     "lat": 25,
     "lon": 44,
@@ -1202,12 +1202,12 @@
     "highlight": 1,
     "source": "https://en.wikipedia.org/wiki/East%E2%80%93West_Crude_Oil_Pipeline",
     "dur": 2.4,
-    "at": 128.35
+    "at": 138.79
    }
   },
   {
-   "t0": 142.46,
-   "t1": 151.068,
+   "t0": 154.22,
+   "t1": 163.02,
    "cam": {
     "lat": 25.5,
     "lon": 39.0,
@@ -1228,7 +1228,7 @@
     {
      "text": "Yanbu",
      "size": 104,
-     "at": 142.51
+     "at": 154.27
     },
     {
      "text": "~5m barrels a day out",
@@ -1236,7 +1236,7 @@
      "weight": 700,
      "color": "yellow",
      "say": "about five million barrels",
-     "at": 148.01
+     "at": 159.463
     }
    ],
    "labels": [],
@@ -1254,13 +1254,13 @@
      "label": "~5m barrels/day",
      "say": "crude exports from Yanbu",
      "color": "yellow",
-     "at": 145.557
+     "at": 156.837
     }
    ]
   },
   {
-   "t0": 151.068,
-   "t1": 159.393,
+   "t0": 163.02,
+   "t1": 172.433,
    "cam": {
     "lat": 25,
     "lon": 48,
@@ -1287,7 +1287,7 @@
       "display": "~15m",
       "color": "red",
       "say": "nearly fifteen million",
-      "at": 154.039
+      "at": 166.679
      },
      {
       "label": "Yanbu, March 2026",
@@ -1295,15 +1295,15 @@
       "display": "~5m",
       "color": "yellow",
       "flag": "sa",
-      "at": 151.418
+      "at": 163.37
      }
     ]
    },
    "props": []
   },
   {
-   "t0": 159.393,
-   "t1": 165.0,
+   "t0": 172.433,
+   "t1": 178.09,
    "cam": {
     "lat": 25.5,
     "lon": 46,
@@ -1350,8 +1350,8 @@
      ],
      "color": "yellow",
      "dur": 1.5,
-     "at": 159.443,
-     "t1": 165.0
+     "at": 172.483,
+     "t1": 178.09
     }
    ],
    "areas": [],
@@ -1360,14 +1360,14 @@
      "text": "A back door",
      "size": 100,
      "color": "yellow",
-     "at": 159.443
+     "at": 172.483
     },
     {
      "text": "only partly replaces the front",
      "size": 56,
      "weight": 700,
      "say": "only partly replaces",
-     "at": 161.986
+     "at": 175.234
     }
    ],
    "labels": [],
@@ -1375,8 +1375,8 @@
    "props": []
   },
   {
-   "t0": 165.0,
-   "t1": 167.964,
+   "t0": 178.09,
+   "t1": 180.924,
    "cam": {
     "lat": 24.6,
     "lon": 55,
@@ -1399,13 +1399,13 @@
     "kicker": "Part 3",
     "text": "The Emirates' shortcut",
     "sub": "a pipeline to the other coast",
-    "at": 165.05
+    "at": 178.14
    },
    "chapter": "The Emirates' shortcut"
   },
   {
-   "t0": 167.964,
-   "t1": 172.74,
+   "t0": 180.924,
+   "t1": 186.89,
    "cam": {
     "lat": 25.3,
     "lon": 55.0,
@@ -1423,7 +1423,7 @@
      "id": "784",
      "color": "yellow",
      "alpha": 0.25,
-     "at": 168.014
+     "at": 180.974
     }
    ],
    "flags": [],
@@ -1438,15 +1438,15 @@
      "dy": 26,
      "align": "right",
      "size": 40,
-     "at": 168.314
+     "at": 181.274
     }
    ],
    "arcs": [],
    "props": []
   },
   {
-   "t0": 172.74,
-   "t1": 177.393,
+   "t0": 186.89,
+   "t1": 191.553,
    "cam": {
     "lat": 25.8,
     "lon": 56.4,
@@ -1470,7 +1470,7 @@
      "size": 96,
      "color": "yellow",
      "say": "outside the strait",
-     "at": 176.04
+     "at": 190.02
     }
    ],
    "labels": [
@@ -1481,7 +1481,7 @@
      "dy": 20,
      "align": "left",
      "size": 42,
-     "at": 173.09
+     "at": 187.24
     },
     {
      "text": "Gulf of Oman",
@@ -1490,15 +1490,15 @@
      "color": "sky",
      "size": 38,
      "say": "Gulf of Oman",
-     "at": 174.77
+     "at": 188.45
     }
    ],
    "arcs": [],
    "props": []
   },
   {
-   "t0": 177.393,
-   "t1": 185.74,
+   "t0": 191.553,
+   "t1": 200.06,
    "cam": {
     "lat": 25.0,
     "lon": 55.2,
@@ -1540,8 +1540,8 @@
      "dur": 2,
      "hold": 1,
      "say": "from Habshan to Fujairah",
-     "at": 183.602,
-     "t1": 192.348
+     "at": 197.778,
+     "t1": 207.396
     }
    ],
    "areas": [],
@@ -1549,7 +1549,7 @@
     {
      "text": "Opened 2012",
      "size": 96,
-     "at": 177.443
+     "at": 191.603
     },
     {
      "text": "~380 km pipeline",
@@ -1557,7 +1557,7 @@
      "weight": 700,
      "color": "yellow",
      "say": "three hundred and eighty",
-     "at": 181.477
+     "at": 195.61
     }
    ],
    "labels": [],
@@ -1565,8 +1565,8 @@
    "props": []
   },
   {
-   "t0": 185.74,
-   "t1": 192.348,
+   "t0": 200.06,
+   "t1": 207.396,
    "cam": {
     "lat": 25.2,
     "lon": 55.6,
@@ -1581,23 +1581,28 @@
    "flags": [],
    "routes": [],
    "areas": [],
-   "headline": [],
+   "headline": [
+    {
+     "text": "~1.8m barrels a day",
+     "size": 100,
+     "color": "yellow",
+     "say": "one point eight",
+     "at": 206.29
+    },
+    {
+     "text": "rated at 1.5m",
+     "size": 58,
+     "weight": 700,
+     "at": 200.41
+    }
+   ],
    "labels": [],
    "arcs": [],
-   "counter": {
-    "value": 1.8,
-    "prefix": "~",
-    "suffix": "m",
-    "label": "barrels a day (rated 1.5m)",
-    "say": "one point eight",
-    "size": 140,
-    "at": 191.25
-   },
    "props": []
   },
   {
-   "t0": 192.348,
-   "t1": 198.513,
+   "t0": 207.396,
+   "t1": 213.473,
    "cam": {
     "lat": 24.8,
     "lon": 55,
@@ -1615,7 +1620,7 @@
      "lat": 23.8,
      "lon": 54.2,
      "size": 90,
-     "at": 192.698
+     "at": 207.746
     }
    ],
    "routes": [],
@@ -1626,13 +1631,13 @@
      "size": 104,
      "color": "yellow",
      "say": "roughly half",
-     "at": 194.82
+     "at": 209.86
     },
     {
      "text": "of pre-war output (Reuters)",
      "size": 56,
      "weight": 700,
-     "at": 192.698
+     "at": 207.746
     }
    ],
    "labels": [],
@@ -1640,8 +1645,8 @@
    "props": []
   },
   {
-   "t0": 198.513,
-   "t1": 209.5,
+   "t0": 213.473,
+   "t1": 225.44,
    "cam": {
     "lat": 25.1,
     "lon": 55.4,
@@ -1682,8 +1687,8 @@
      "dashed": true,
      "dur": 2,
      "say": "a second pipeline",
-     "at": 201.05,
-     "t1": 209.5
+     "at": 216.21,
+     "t1": 225.44
     }
    ],
    "areas": [],
@@ -1691,7 +1696,7 @@
     {
      "text": "Pipeline #2",
      "size": 100,
-     "at": 198.563
+     "at": 213.523
     },
     {
      "text": "double capacity by 2027",
@@ -1699,7 +1704,7 @@
      "weight": 700,
      "color": "yellow",
      "say": "double export capacity",
-     "at": 204.907
+     "at": 220.656
     }
    ],
    "labels": [],
@@ -1707,8 +1712,8 @@
    "props": []
   },
   {
-   "t0": 209.5,
-   "t1": 214.087,
+   "t0": 225.44,
+   "t1": 230.887,
    "cam": {
     "lat": 27.5,
     "lon": 50,
@@ -1731,13 +1736,13 @@
     "kicker": "Part 4",
     "text": "The ones left inside",
     "sub": "Qatar, Iraq, Kuwait, Bahrain",
-    "at": 209.55
+    "at": 225.49
    },
    "chapter": "The ones left inside"
   },
   {
-   "t0": 214.087,
-   "t1": 224.86,
+   "t0": 230.887,
+   "t1": 241.96,
    "cam": {
     "lat": 26.9,
     "lon": 51.6,
@@ -1755,7 +1760,7 @@
      "id": "634",
      "color": "sky",
      "alpha": 0.3,
-     "at": 214.137
+     "at": 230.937
     }
    ],
    "flags": [
@@ -1764,7 +1769,7 @@
      "lat": 25.0,
      "lon": 51.2,
      "size": 80,
-     "at": 214.437
+     "at": 231.237
     }
    ],
    "routes": [],
@@ -1775,7 +1780,7 @@
      "size": 70,
      "color": "sky",
      "say": "around a fifth",
-     "at": 215.467
+     "at": 231.787
     }
    ],
    "labels": [
@@ -1787,15 +1792,15 @@
      "align": "left",
      "size": 40,
      "say": "Ras Laffan",
-     "at": 222.07
+     "at": 238.63
     }
    ],
    "arcs": [],
    "props": []
   },
   {
-   "t0": 224.86,
-   "t1": 234.167,
+   "t0": 241.96,
+   "t1": 251.18,
    "cam": {
     "lat": 26.8,
     "lon": 54,
@@ -1844,8 +1849,8 @@
      "icon": "gas",
      "dur": 2.4,
      "say": "The cargoes have to sail",
-     "at": 230.21,
-     "t1": 234.167
+     "at": 247.63,
+     "t1": 251.18
     }
    ],
    "areas": [],
@@ -1853,14 +1858,14 @@
     {
      "text": "No pipeline.",
      "size": 100,
-     "at": 224.91
+     "at": 242.01
     },
     {
      "text": "No other route.",
      "size": 100,
      "color": "yellow",
      "say": "no other route out",
-     "at": 228.503
+     "at": 245.65
     }
    ],
    "labels": [],
@@ -1868,8 +1873,8 @@
    "props": []
   },
   {
-   "t0": 234.167,
-   "t1": 244.38,
+   "t0": 251.18,
+   "t1": 262.108,
    "cam": {
     "lat": 26,
     "lon": 52,
@@ -1896,7 +1901,7 @@
       "display": "509",
       "color": "sky",
       "say": "more than five hundred",
-      "at": 242.274
+      "at": 260.354
      },
      {
       "label": "War, 2026",
@@ -1904,15 +1909,15 @@
       "display": "18",
       "color": "red",
       "say": "shipped eighteen cargoes",
-      "at": 236.98
+      "at": 254.5
      }
     ]
    },
    "props": []
   },
   {
-   "t0": 244.38,
-   "t1": 255.9,
+   "t0": 262.108,
+   "t1": 274.273,
    "cam": {
     "lat": 30.8,
     "lon": 48.2,
@@ -1930,7 +1935,7 @@
      "id": "368",
      "color": "sky",
      "alpha": 0.2,
-     "at": 244.43
+     "at": 262.158
     }
    ],
    "flags": [
@@ -1939,7 +1944,7 @@
      "lat": 32,
      "lon": 45.5,
      "size": 80,
-     "at": 244.73
+     "at": 262.458
     }
    ],
    "routes": [
@@ -1982,8 +1987,8 @@
      "icon": "tanker",
      "dur": 2.5,
      "say": "left through the strait",
-     "at": 254.066,
-     "t1": 255.9
+     "at": 272.306,
+     "t1": 274.273
     }
    ],
    "areas": [],
@@ -1993,13 +1998,13 @@
      "size": 104,
      "color": "yellow",
      "say": "ninety-seven percent",
-     "at": 248.839
+     "at": 267.479
     },
     {
      "text": "of exports went via Hormuz",
      "size": 56,
      "weight": 700,
-     "at": 244.73
+     "at": 262.458
     }
    ],
    "labels": [
@@ -2010,15 +2015,15 @@
      "dy": 20,
      "align": "right",
      "size": 40,
-     "at": 244.73
+     "at": 262.458
     }
    ],
    "arcs": [],
    "props": []
   },
   {
-   "t0": 255.9,
-   "t1": 265.084,
+   "t0": 274.273,
+   "t1": 284.3,
    "cam": {
     "lat": 30,
     "lon": 47,
@@ -2057,12 +2062,12 @@
     "highlight": 1,
     "source": "https://thenationalnews.com/business/energy/2026/11/17/iraq-resumes-pumping-crude-oil-for-export-through-pipeline-to-turkey",
     "dur": 2.4,
-    "at": 255.95
+    "at": 274.323
    }
   },
   {
-   "t0": 265.084,
-   "t1": 271.41,
+   "t0": 284.3,
+   "t1": 291.29,
    "cam": {
     "lat": 36,
     "lon": 41,
@@ -2084,7 +2089,7 @@
      "lon": 35.5,
      "size": 80,
      "say": "Turkey",
-     "at": 268.37
+     "at": 287.707
     }
    ],
    "routes": [
@@ -2120,8 +2125,8 @@
      "dur": 2.2,
      "hold": 1,
      "say": "a route north",
-     "at": 266.33,
-     "t1": 278.7
+     "at": 285.61,
+     "t1": 298.65
     }
    ],
    "areas": [],
@@ -2135,7 +2140,7 @@
      "align": "right",
      "size": 40,
      "say": "Ceyhan in Turkey",
-     "at": 267.53
+     "at": 286.97
     },
     {
      "text": "Kirkuk",
@@ -2144,15 +2149,15 @@
      "dy": 20,
      "align": "left",
      "size": 40,
-     "at": 265.734
+     "at": 284.95
     }
    ],
    "arcs": [],
    "props": []
   },
   {
-   "t0": 271.41,
-   "t1": 278.7,
+   "t0": 291.29,
+   "t1": 298.65,
    "cam": {
     "lat": 35.5,
     "lon": 42,
@@ -2171,7 +2176,7 @@
     {
      "text": "Northern route",
      "size": 96,
-     "at": 271.46
+     "at": 291.34
     },
     {
      "text": "only ~3-5% of exports",
@@ -2179,7 +2184,7 @@
      "weight": 700,
      "color": "yellow",
      "say": "three to five percent",
-     "at": 275.463
+     "at": 295.623
     }
    ],
    "labels": [],
@@ -2187,8 +2192,8 @@
    "props": []
   },
   {
-   "t0": 278.7,
-   "t1": 289.06,
+   "t0": 298.65,
+   "t1": 308.6,
    "cam": {
     "lat": 28.3,
     "lon": 49.2,
@@ -2208,14 +2213,14 @@
      "color": "sky",
      "alpha": 0.3,
      "say": "Kuwait",
-     "at": 279.33
+     "at": 299.273
     },
     {
      "id": "048",
      "color": "sky",
      "alpha": 0.4,
      "say": "Bahrain",
-     "at": 279.98
+     "at": 300.15
     }
    ],
    "flags": [
@@ -2225,7 +2230,7 @@
      "size": 70,
      "dy": -20,
      "say": "Kuwait",
-     "at": 279.33
+     "at": 299.273
     },
     {
      "code": "bh",
@@ -2233,7 +2238,7 @@
      "size": 70,
      "dy": -20,
      "say": "Bahrain",
-     "at": 279.98
+     "at": 300.15
     }
    ],
    "routes": [],
@@ -2242,7 +2247,7 @@
     {
      "text": "Kuwait & Bahrain",
      "size": 96,
-     "at": 278.75
+     "at": 298.7
     },
     {
      "text": "no comparable pipeline",
@@ -2250,7 +2255,7 @@
      "weight": 700,
      "color": "yellow",
      "say": "no comparable pipeline",
-     "at": 281.143
+     "at": 301.223
     }
    ],
    "labels": [],
@@ -2258,8 +2263,8 @@
    "props": []
   },
   {
-   "t0": 289.06,
-   "t1": 295.4,
+   "t0": 308.6,
+   "t1": 315.64,
    "cam": {
     "lat": 20,
     "lon": 45,
@@ -2282,13 +2287,13 @@
     "kicker": "Part 5",
     "text": "The back doors have locks",
     "sub": "new chokepoints on the other side",
-    "at": 289.11
+    "at": 308.65
    },
    "chapter": "The catch"
   },
   {
-   "t0": 295.4,
-   "t1": 306.993,
+   "t0": 315.64,
+   "t1": 328.22,
    "cam": {
     "lat": 19.5,
     "lon": 41,
@@ -2346,8 +2351,8 @@
      "dur": 2.5,
      "hold": 1,
      "say": "has to sail south",
-     "at": 299.23,
-     "t1": 315.125
+     "at": 319.49,
+     "t1": 335.53
     }
    ],
    "areas": [],
@@ -2357,7 +2362,7 @@
      "size": 100,
      "color": "yellow",
      "say": "another narrow strait",
-     "at": 300.92
+     "at": 321.72
     }
    ],
    "labels": [
@@ -2369,15 +2374,15 @@
      "align": "left",
      "size": 40,
      "say": "Bab el-Mandeb",
-     "at": 302.71
+     "at": 323.67
     }
    ],
    "arcs": [],
    "props": []
   },
   {
-   "t0": 306.993,
-   "t1": 315.125,
+   "t0": 328.22,
+   "t1": 335.53,
    "cam": {
     "lat": 15.5,
     "lon": 43,
@@ -2396,7 +2401,7 @@
     {
      "text": "July 2026",
      "size": 96,
-     "at": 307.043
+     "at": 328.27
     },
     {
      "text": "Houthi blockade on Saudi shipping",
@@ -2404,7 +2409,7 @@
      "weight": 700,
      "color": "yellow",
      "say": "declared a blockade",
-     "at": 309.552
+     "at": 330.743
     }
    ],
    "labels": [],
@@ -2416,13 +2421,13 @@
      "lon": 43.2,
      "label": "Saudi-linked ships",
      "say": "blockade on Saudi shipping",
-     "at": 310.219
+     "at": 331.321
     }
    ]
   },
   {
-   "t0": 315.125,
-   "t1": 321.1,
+   "t0": 335.53,
+   "t1": 342.04,
    "cam": {
     "lat": 16,
     "lon": 40,
@@ -2445,12 +2450,12 @@
     "kicker": "UKMTO, 18 December 2026",
     "text": "Threat appears aimed at Saudi-linked vessels",
     "source": "UK Maritime Trade Operations, via Safety4Sea",
-    "at": 315.175
+    "at": 335.58
    }
   },
   {
-   "t0": 321.1,
-   "t1": 330.3,
+   "t0": 342.04,
+   "t1": 351.58,
    "cam": {
     "lat": 22.5,
     "lon": 39.5,
@@ -2471,7 +2476,7 @@
     {
      "text": "Warning to shipping",
      "size": 92,
-     "at": 321.15
+     "at": 342.09
     },
     {
      "text": "leave Saudi Red Sea ports",
@@ -2479,7 +2484,7 @@
      "weight": 700,
      "color": "yellow",
      "say": "Saudi ports on the Red Sea",
-     "at": 327.317
+     "at": 348.517
     }
    ],
    "labels": [],
@@ -2490,20 +2495,20 @@
      "lat": 21.5,
      "lon": 39.15,
      "label": "Jeddah",
-     "at": 321.45
+     "at": 342.39
     },
     {
      "icon": "warning",
      "marker": "Yanbu",
      "label": "Yanbu",
      "say": "pull their ships out",
-     "at": 325.874
+     "at": 347.218
     }
    ]
   },
   {
-   "t0": 330.3,
-   "t1": 340.113,
+   "t0": 351.58,
+   "t1": 361.393,
    "cam": {
     "lat": 25.4,
     "lon": 56.7,
@@ -2525,7 +2530,7 @@
     {
      "text": "Outside the strait",
      "size": 90,
-     "at": 330.35
+     "at": 351.63
     },
     {
      "text": "but not out of reach",
@@ -2533,7 +2538,7 @@
      "weight": 700,
      "color": "yellow",
      "say": "isn't completely out of reach",
-     "at": 331.01
+     "at": 352.27
     }
    ],
    "labels": [
@@ -2545,7 +2550,7 @@
      "align": "left",
      "size": 40,
      "say": "off Sohar",
-     "at": 336.03
+     "at": 357.63
     }
    ],
    "arcs": [],
@@ -2556,13 +2561,13 @@
      "lon": 57.0,
      "label": "tanker hit",
      "say": "a tanker was also hit",
-     "at": 334.53
+     "at": 356.21
     }
    ]
   },
   {
-   "t0": 340.113,
-   "t1": 347.227,
+   "t0": 361.393,
+   "t1": 369.32,
    "cam": {
     "lat": 24,
     "lon": 47,
@@ -2587,20 +2592,20 @@
      {
       "text": "Geography: a second coast",
       "say": "Partly geography",
-      "at": 345.282
+      "at": 367.202
      },
      {
       "text": "Foresight: pipes built early",
       "say": "partly foresight",
-      "at": 354.37
+      "at": 376.953
      }
     ]
    },
    "chapter": "The answer"
   },
   {
-   "t0": 347.227,
-   "t1": 353.56,
+   "t0": 369.32,
+   "t1": 376.0,
    "cam": {
     "lat": 25.2,
     "lon": 47.5,
@@ -2616,14 +2621,14 @@
      "id": "682",
      "color": "yellow",
      "alpha": 0.18,
-     "at": 347.277
+     "at": 369.37
     },
     {
      "id": "784",
      "color": "yellow",
      "alpha": 0.25,
      "say": "the Emirates",
-     "at": 350.23
+     "at": 372.71
     }
    ],
    "flags": [],
@@ -2662,8 +2667,8 @@
      "color": "yellow",
      "dur": 1.5,
      "hold": 1,
-     "at": 347.277,
-     "t1": 360.588
+     "at": 369.37,
+     "t1": 382.716
     },
     {
      "points": [
@@ -2691,8 +2696,8 @@
      "color": "yellow",
      "dur": 1.2,
      "hold": 1,
-     "at": 347.577,
-     "t1": 360.588
+     "at": 369.67,
+     "t1": 382.716
     }
    ],
    "areas": [],
@@ -2702,8 +2707,8 @@
    "props": []
   },
   {
-   "t0": 353.56,
-   "t1": 360.588,
+   "t0": 376.0,
+   "t1": 382.716,
    "cam": {
     "lat": 25.5,
     "lon": 50,
@@ -2723,7 +2728,7 @@
     {
      "text": "Built",
      "size": 96,
-     "at": 353.61
+     "at": 376.05
     },
     {
      "text": "long before this war",
@@ -2731,7 +2736,7 @@
      "weight": 700,
      "color": "yellow",
      "say": "long before this war",
-     "at": 358.29
+     "at": 381.026
     }
    ],
    "labels": [],
@@ -2739,8 +2744,8 @@
    "props": []
   },
   {
-   "t0": 360.588,
-   "t1": 376.076,
+   "t0": 382.716,
+   "t1": 398.045,
    "cam": {
     "lat": 25,
     "lon": 54,
@@ -2767,7 +2772,7 @@
       "display": "~20m",
       "color": "red",
       "say": "around twenty million",
-      "at": 371.616
+      "at": 393.776
      },
      {
       "label": "Pipeline bypass (IEA est.)",
@@ -2775,15 +2780,15 @@
       "display": "3.5-5.5m",
       "color": "yellow",
       "say": "three and a half",
-      "at": 366.957
+      "at": 389.13
      }
     ]
    },
    "props": []
   },
   {
-   "t0": 376.076,
-   "t1": 386.43,
+   "t0": 398.045,
+   "t1": 409.47,
    "cam": {
     "lat": 26,
     "lon": 53,
@@ -2831,8 +2836,8 @@
      ],
      "color": "yellow",
      "dur": 1.4,
-     "at": 376.126,
-     "t1": 387.43
+     "at": 398.095,
+     "t1": 410.47
     },
     {
      "points": [
@@ -2859,8 +2864,8 @@
      ],
      "color": "yellow",
      "dur": 1.2,
-     "at": 376.426,
-     "t1": 387.43
+     "at": 398.395,
+     "t1": 410.47
     },
     {
      "points": [
@@ -2891,8 +2896,8 @@
      ],
      "color": "white",
      "dur": 1.4,
-     "at": 376.726,
-     "t1": 387.43
+     "at": 398.695,
+     "t1": 410.47
     }
    ],
    "areas": [],
@@ -2900,14 +2905,14 @@
     {
      "text": "A safety valve,",
      "size": 96,
-     "at": 376.126
+     "at": 398.095
     },
     {
      "text": "not a replacement",
      "size": 96,
      "color": "red",
      "say": "not a replacement",
-     "at": 377.89
+     "at": 400.27
     }
    ],
    "labels": [],
@@ -2927,7 +2932,7 @@
    }
   },
   {
-   "t0": 9.445,
+   "t0": 8.82,
    "cam": {
     "lat": 28,
     "lon": 54,
@@ -2936,7 +2941,7 @@
    }
   },
   {
-   "t0": 13.277,
+   "t0": 12.717,
    "cam": {
     "lat": 25.5,
     "lon": 47.5,
@@ -2945,7 +2950,7 @@
    }
   },
   {
-   "t0": 25.37,
+   "t0": 25.05,
    "cam": {
     "lat": 26.5,
     "lon": 55,
@@ -2954,7 +2959,7 @@
    }
   },
   {
-   "t0": 30.189,
+   "t0": 30.178,
    "cam": {
     "lat": 27,
     "lon": 51,
@@ -2964,7 +2969,7 @@
    }
   },
   {
-   "t0": 34.246,
+   "t0": 35.617,
    "cam": {
     "lat": 26,
     "lon": 50,
@@ -2973,7 +2978,7 @@
    }
   },
   {
-   "t0": 36.477,
+   "t0": 37.917,
    "cam": {
     "lat": 26,
     "lon": 56,
@@ -2982,7 +2987,7 @@
    }
   },
   {
-   "t0": 39.357,
+   "t0": 40.877,
    "cam": {
     "lat": 27.0,
     "lon": 56.4,
@@ -2991,7 +2996,7 @@
    }
   },
   {
-   "t0": 44.31,
+   "t0": 46.01,
    "cam": {
     "lat": 27.0,
     "lon": 56.6,
@@ -3000,7 +3005,7 @@
    }
   },
   {
-   "t0": 53.037,
+   "t0": 55.863,
    "cam": {
     "lat": 24,
     "lon": 58,
@@ -3009,7 +3014,7 @@
    }
   },
   {
-   "t0": 59.106,
+   "t0": 62.37,
    "cam": {
     "lat": 24,
     "lon": 60,
@@ -3018,7 +3023,7 @@
    }
   },
   {
-   "t0": 63.023,
+   "t0": 66.997,
    "cam": {
     "lat": 26.5,
     "lon": 53.5,
@@ -3027,7 +3032,7 @@
    }
   },
   {
-   "t0": 70.914,
+   "t0": 76.034,
    "cam": {
     "lat": 27,
     "lon": 54,
@@ -3036,7 +3041,7 @@
    }
   },
   {
-   "t0": 84.903,
+   "t0": 90.823,
    "cam": {
     "lat": 27.1,
     "lon": 56.3,
@@ -3045,7 +3050,7 @@
    }
   },
   {
-   "t0": 93.33,
+   "t0": 100.29,
    "cam": {
     "lat": 25.5,
     "lon": 52,
@@ -3055,7 +3060,7 @@
    }
   },
   {
-   "t0": 101.407,
+   "t0": 109.487,
    "cam": {
     "lat": 24,
     "lon": 44,
@@ -3064,7 +3069,7 @@
    }
   },
   {
-   "t0": 105.548,
+   "t0": 114.012,
    "cam": {
     "lat": 26.5,
     "lon": 44,
@@ -3073,7 +3078,7 @@
    }
   },
   {
-   "t0": 114.967,
+   "t0": 123.553,
    "cam": {
     "lat": 25.8,
     "lon": 44,
@@ -3082,7 +3087,7 @@
    }
   },
   {
-   "t0": 119.287,
+   "t0": 128.7,
    "cam": {
     "lat": 26,
     "lon": 46,
@@ -3091,7 +3096,7 @@
    }
   },
   {
-   "t0": 128.3,
+   "t0": 138.74,
    "cam": {
     "lat": 25,
     "lon": 44,
@@ -3100,7 +3105,7 @@
    }
   },
   {
-   "t0": 139.707,
+   "t0": 151.159,
    "cam": {
     "lat": 24.6,
     "lon": 43,
@@ -3109,7 +3114,7 @@
    }
   },
   {
-   "t0": 142.46,
+   "t0": 154.22,
    "cam": {
     "lat": 25.5,
     "lon": 39.0,
@@ -3118,7 +3123,7 @@
    }
   },
   {
-   "t0": 151.068,
+   "t0": 163.02,
    "cam": {
     "lat": 25,
     "lon": 48,
@@ -3127,7 +3132,7 @@
    }
   },
   {
-   "t0": 159.393,
+   "t0": 172.433,
    "cam": {
     "lat": 25.5,
     "lon": 46,
@@ -3136,7 +3141,7 @@
    }
   },
   {
-   "t0": 165.0,
+   "t0": 178.09,
    "cam": {
     "lat": 24.6,
     "lon": 55,
@@ -3145,7 +3150,7 @@
    }
   },
   {
-   "t0": 167.964,
+   "t0": 180.924,
    "cam": {
     "lat": 25.3,
     "lon": 55.0,
@@ -3154,7 +3159,7 @@
    }
   },
   {
-   "t0": 170.41,
+   "t0": 184.05,
    "cam": {
     "lat": 25.6,
     "lon": 56.1,
@@ -3163,7 +3168,7 @@
    }
   },
   {
-   "t0": 172.74,
+   "t0": 186.89,
    "cam": {
     "lat": 25.8,
     "lon": 56.4,
@@ -3172,7 +3177,7 @@
    }
   },
   {
-   "t0": 177.393,
+   "t0": 191.553,
    "cam": {
     "lat": 25.0,
     "lon": 55.2,
@@ -3181,7 +3186,7 @@
    }
   },
   {
-   "t0": 185.74,
+   "t0": 200.06,
    "cam": {
     "lat": 25.2,
     "lon": 55.6,
@@ -3190,7 +3195,7 @@
    }
   },
   {
-   "t0": 192.348,
+   "t0": 207.396,
    "cam": {
     "lat": 24.8,
     "lon": 55,
@@ -3199,7 +3204,7 @@
    }
   },
   {
-   "t0": 198.513,
+   "t0": 213.473,
    "cam": {
     "lat": 25.1,
     "lon": 55.4,
@@ -3208,7 +3213,7 @@
    }
   },
   {
-   "t0": 209.5,
+   "t0": 225.44,
    "cam": {
     "lat": 27.5,
     "lon": 50,
@@ -3217,7 +3222,7 @@
    }
   },
   {
-   "t0": 214.087,
+   "t0": 230.887,
    "cam": {
     "lat": 26.9,
     "lon": 51.6,
@@ -3226,7 +3231,7 @@
    }
   },
   {
-   "t0": 224.86,
+   "t0": 241.96,
    "cam": {
     "lat": 26.8,
     "lon": 54,
@@ -3235,7 +3240,7 @@
    }
   },
   {
-   "t0": 234.167,
+   "t0": 251.18,
    "cam": {
     "lat": 26,
     "lon": 52,
@@ -3244,7 +3249,7 @@
    }
   },
   {
-   "t0": 244.38,
+   "t0": 262.108,
    "cam": {
     "lat": 30.8,
     "lon": 48.2,
@@ -3253,7 +3258,7 @@
    }
   },
   {
-   "t0": 255.9,
+   "t0": 274.273,
    "cam": {
     "lat": 30,
     "lon": 47,
@@ -3262,7 +3267,7 @@
    }
   },
   {
-   "t0": 265.084,
+   "t0": 284.3,
    "cam": {
     "lat": 36,
     "lon": 41,
@@ -3271,7 +3276,7 @@
    }
   },
   {
-   "t0": 271.41,
+   "t0": 291.29,
    "cam": {
     "lat": 35.5,
     "lon": 42,
@@ -3280,7 +3285,7 @@
    }
   },
   {
-   "t0": 278.7,
+   "t0": 298.65,
    "cam": {
     "lat": 28.3,
     "lon": 49.2,
@@ -3289,7 +3294,7 @@
    }
   },
   {
-   "t0": 289.06,
+   "t0": 308.6,
    "cam": {
     "lat": 20,
     "lon": 45,
@@ -3298,7 +3303,7 @@
    }
   },
   {
-   "t0": 295.4,
+   "t0": 315.64,
    "cam": {
     "lat": 19.5,
     "lon": 41,
@@ -3307,7 +3312,7 @@
    }
   },
   {
-   "t0": 306.993,
+   "t0": 328.22,
    "cam": {
     "lat": 15.5,
     "lon": 43,
@@ -3316,7 +3321,7 @@
    }
   },
   {
-   "t0": 312.37,
+   "t0": 333.09,
    "cam": {
     "lat": 14.5,
     "lon": 43.5,
@@ -3325,7 +3330,7 @@
    }
   },
   {
-   "t0": 315.125,
+   "t0": 335.53,
    "cam": {
     "lat": 16,
     "lon": 40,
@@ -3334,7 +3339,7 @@
    }
   },
   {
-   "t0": 321.1,
+   "t0": 342.04,
    "cam": {
     "lat": 22.5,
     "lon": 39.5,
@@ -3343,7 +3348,7 @@
    }
   },
   {
-   "t0": 330.3,
+   "t0": 351.58,
    "cam": {
     "lat": 25.4,
     "lon": 56.7,
@@ -3352,7 +3357,7 @@
    }
   },
   {
-   "t0": 340.113,
+   "t0": 361.393,
    "cam": {
     "lat": 24,
     "lon": 47,
@@ -3361,7 +3366,7 @@
    }
   },
   {
-   "t0": 347.227,
+   "t0": 369.32,
    "cam": {
     "lat": 25.2,
     "lon": 47.5,
@@ -3370,7 +3375,7 @@
    }
   },
   {
-   "t0": 353.56,
+   "t0": 376.0,
    "cam": {
     "lat": 25.5,
     "lon": 50,
@@ -3380,7 +3385,7 @@
    }
   },
   {
-   "t0": 360.588,
+   "t0": 382.716,
    "cam": {
     "lat": 25,
     "lon": 54,
@@ -3389,7 +3394,17 @@
    }
   },
   {
-   "t0": 376.076,
+   "t0": 393.1,
+   "cam": {
+    "lat": 25.5,
+    "lon": 56,
+    "alt": 3.5,
+    "tilt": 0,
+    "drift": 1
+   }
+  },
+  {
+   "t0": 398.045,
    "cam": {
     "lat": 26,
     "lon": 53,
@@ -3399,7 +3414,7 @@
    }
   },
   {
-   "t0": 381.33,
+   "t0": 404.119,
    "cam": {
     "lat": 25.5,
     "lon": 51,
@@ -3412,492 +3427,492 @@
  "captions": [],
  "events": [
   {
-   "t": 9.35,
+   "t": 8.72,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 11.1,
+   "t": 10.42,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 13.18,
+   "t": 12.62,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 22.03,
+   "t": 21.47,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 23.55,
+   "t": 23.15,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 25.27,
+   "t": 24.95,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 27.7,
+   "t": 27.55,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 30.09,
+   "t": 30.08,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 31.12,
+   "t": 31.3,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 36.38,
+   "t": 37.82,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 39.26,
+   "t": 40.78,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 39.71,
+   "t": 41.23,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 44.21,
+   "t": 45.91,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 48.56,
+   "t": 50.48,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 49.39,
+   "t": 51.31,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 51.64,
+   "t": 54.11,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 52.94,
+   "t": 55.76,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 53.09,
+   "t": 55.91,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 56.85,
+   "t": 59.58,
    "sfx": "impact",
    "gain": 0.3
   },
   {
-   "t": 59.01,
+   "t": 62.27,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 62.92,
+   "t": 66.9,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 68.52,
+   "t": 73.48,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 70.81,
+   "t": 75.93,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 84.8,
+   "t": 90.72,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 86.82,
+   "t": 93.06,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 89.53,
+   "t": 95.86,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 90.92,
+   "t": 97.52,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 93.23,
+   "t": 100.19,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 99.76,
+   "t": 107.54,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 101.31,
+   "t": 109.39,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 105.45,
+   "t": 113.91,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 105.9,
+   "t": 114.36,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 107.52,
+   "t": 115.76,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 113.03,
+   "t": 121.43,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 114.03,
+   "t": 122.51,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 114.87,
+   "t": 123.45,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 118.26,
+   "t": 127.3,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 119.19,
+   "t": 128.6,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 128.2,
+   "t": 138.64,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 142.36,
+   "t": 154.12,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 148.01,
+   "t": 159.46,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 150.97,
+   "t": 162.92,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 159.29,
+   "t": 172.33,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 161.99,
+   "t": 175.23,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 164.9,
+   "t": 177.99,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 167.86,
+   "t": 180.82,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 168.31,
+   "t": 181.27,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 172.64,
+   "t": 186.79,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 173.09,
+   "t": 187.24,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 174.77,
+   "t": 188.45,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 177.29,
+   "t": 191.45,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 181.48,
+   "t": 195.61,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 183.6,
+   "t": 197.78,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 185.64,
+   "t": 199.96,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 192.25,
-   "sfx": "whoosh",
-   "gain": 0.28
-  },
-  {
-   "t": 192.65,
-   "sfx": "impact",
-   "gain": 0.3
-  },
-  {
-   "t": 192.7,
+   "t": 200.41,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 198.41,
+   "t": 207.3,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 204.91,
+   "t": 207.75,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 209.4,
+   "t": 213.37,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 213.99,
-   "sfx": "whoosh",
-   "gain": 0.28
-  },
-  {
-   "t": 222.07,
+   "t": 220.66,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 224.76,
+   "t": 225.34,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 228.5,
+   "t": 230.79,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 238.63,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 230.21,
+   "t": 241.86,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 245.65,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 234.07,
-   "sfx": "whoosh",
-   "gain": 0.28
-  },
-  {
-   "t": 244.28,
-   "sfx": "whoosh",
-   "gain": 0.28
-  },
-  {
-   "t": 244.73,
+   "t": 247.63,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 254.07,
+   "t": 251.08,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 262.01,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 262.46,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 255.8,
-   "sfx": "whoosh",
-   "gain": 0.28
-  },
-  {
-   "t": 264.98,
-   "sfx": "whoosh",
-   "gain": 0.28
-  },
-  {
-   "t": 267.53,
+   "t": 272.31,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 268.37,
+   "t": 274.17,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 284.2,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 286.97,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 271.31,
-   "sfx": "whoosh",
-   "gain": 0.28
-  },
-  {
-   "t": 275.46,
+   "t": 287.71,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 278.6,
+   "t": 291.19,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 281.14,
+   "t": 295.62,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 288.96,
+   "t": 298.55,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 295.3,
-   "sfx": "whoosh",
-   "gain": 0.28
-  },
-  {
-   "t": 302.71,
+   "t": 301.22,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 306.89,
+   "t": 308.5,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 309.55,
+   "t": 315.54,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 323.67,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 310.22,
+   "t": 328.12,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 330.74,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 315.02,
-   "sfx": "whoosh",
-   "gain": 0.28
-  },
-  {
-   "t": 321.0,
-   "sfx": "whoosh",
-   "gain": 0.28
-  },
-  {
-   "t": 327.32,
+   "t": 331.32,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 330.2,
+   "t": 335.43,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 331.01,
+   "t": 341.94,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 348.52,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 336.03,
+   "t": 351.48,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 352.27,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 340.01,
-   "sfx": "whoosh",
-   "gain": 0.28
-  },
-  {
-   "t": 347.13,
-   "sfx": "whoosh",
-   "gain": 0.28
-  },
-  {
-   "t": 347.28,
+   "t": 357.63,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 353.46,
+   "t": 361.29,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 358.29,
+   "t": 369.22,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 369.37,
    "sfx": "data_tick",
    "gain": 0.22
   },
   {
-   "t": 360.49,
+   "t": 375.9,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 375.98,
+   "t": 381.03,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 382.62,
    "sfx": "whoosh",
    "gain": 0.28
   },
   {
-   "t": 376.18,
+   "t": 397.94,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 398.15,
    "sfx": "impact",
    "gain": 0.4
   },
   {
-   "t": 377.89,
+   "t": 400.27,
    "sfx": "data_tick",
    "gain": 0.22
   }
@@ -3915,7 +3930,7 @@
     "size": 110
    }
   ],
-  "at": 348.827
+  "at": 370.92
  },
  "patches": [
   {
