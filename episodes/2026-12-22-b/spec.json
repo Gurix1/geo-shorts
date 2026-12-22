@@ -1,0 +1,978 @@
+{
+ "id": "2026-12-22-b",
+ "title": "The other oil gate",
+ "kind": "short",
+ "script": "[intrigued] Look at this map. This line is the Strait of Malacca. [short pause] It runs about nine hundred kilometres, between Malaysia and Indonesia. Near Singapore, its narrowest channel is just two point seven kilometres wide. [confident] More than one hundred thousand ships passed through last year. They carry almost a quarter of the world's seaborne trade. [serious] In early twenty twenty-five, about twenty-three million barrels a day. More than Hormuz. [short pause] Parts are only about twenty-five metres deep, too shallow for the largest ships. Their detours, through Sunda or Lombok, add thousands of nautical miles. [building energy] In August, Singapore, Malaysia and Indonesia pledged to keep it open. Hormuz gets the headlines. [confident] But the busiest oil gate is here.",
+ "markers": [
+  {
+   "name": "Singapore",
+   "lat": 1.29,
+   "lon": 103.85,
+   "color": "yellow"
+  },
+  {
+   "name": "Sunda Strait",
+   "lat": -6.0,
+   "lon": 105.85,
+   "color": "sky"
+  },
+  {
+   "name": "Lombok Strait",
+   "lat": -8.6,
+   "lon": 115.75,
+   "color": "sky"
+  },
+  {
+   "name": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "color": "red"
+  }
+ ],
+ "beats": [
+  {
+   "cam": {
+    "lat": 4,
+    "lon": 99,
+    "alt": 4.4,
+    "drift": 2
+   },
+   "headline": [
+    {
+     "text": "Look at this map.",
+     "size": 104
+    }
+   ],
+   "areas": [
+    {
+     "lat": 3.0,
+     "lon": 100.5,
+     "radius": 4,
+     "to": 2,
+     "dur": 2,
+     "color": "yellow",
+     "alpha": 0.25
+    }
+   ]
+  },
+  {
+   "say": "This line is the",
+   "cam": {
+    "lat": -1.5,
+    "lon": 100.5,
+    "alt": 2.3,
+    "tilt": 5
+   },
+   "headline": [
+    {
+     "text": "Strait of Malacca",
+     "size": 104,
+     "color": "yellow",
+     "say": "Strait of Malacca"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       6.2,
+       94.5
+      ],
+      [
+       5.6,
+       96.5
+      ],
+      [
+       4.6,
+       98.6
+      ],
+      [
+       3.6,
+       100.0
+      ],
+      [
+       2.5,
+       101.2
+      ],
+      [
+       1.8,
+       102.5
+      ],
+      [
+       1.22,
+       103.42
+      ],
+      [
+       1.15,
+       103.75
+      ],
+      [
+       1.2,
+       104.0
+      ],
+      [
+       1.28,
+       104.3
+      ],
+      [
+       1.7,
+       104.8
+      ],
+      [
+       2.8,
+       105.8
+      ]
+     ],
+     "color": "yellow",
+     "icon": "ship",
+     "dur": 1.8,
+     "hold": 1,
+     "say": "Strait of Malacca"
+    }
+   ]
+  },
+  {
+   "say": "It runs about nine",
+   "cam": {
+    "lat": -1.0,
+    "lon": 100.8,
+    "alt": 2.5,
+    "tilt": 5
+   },
+   "headline": [
+    {
+     "text": "~900 km",
+     "size": 116,
+     "color": "yellow",
+     "say": "nine hundred kilometres"
+    },
+    {
+     "text": "long",
+     "size": 60,
+     "weight": 700
+    }
+   ],
+   "fill": [
+    {
+     "id": "458",
+     "color": "sky",
+     "alpha": 0.28,
+     "say": "Malaysia"
+    },
+    {
+     "id": "360",
+     "color": "orange",
+     "alpha": 0.22,
+     "say": "Indonesia"
+    }
+   ],
+   "flags": [
+    {
+     "code": "my",
+     "lat": 4.6,
+     "lon": 101.9,
+     "size": 90,
+     "say": "Malaysia"
+    },
+    {
+     "code": "id",
+     "lat": -0.6,
+     "lon": 101.4,
+     "size": 90,
+     "say": "Indonesia"
+    }
+   ]
+  },
+  {
+   "say": "Near Singapore, its narrowest",
+   "cam": {
+    "lat": 1.75,
+    "lon": 103.8,
+    "alt": 1.24,
+    "tilt": 8
+   },
+   "dots": [
+    "Singapore"
+   ],
+   "focus": [
+    "Singapore"
+   ],
+   "headline": [
+    {
+     "text": "2.7 km",
+     "size": 120,
+     "color": "yellow",
+     "say": "two point seven"
+    },
+    {
+     "text": "narrowest channel",
+     "size": 60,
+     "weight": 700
+    }
+   ],
+   "flags": [
+    {
+     "code": "sg",
+     "marker": "Singapore",
+     "size": 80,
+     "dx": 0,
+     "dy": -20,
+     "say": "Near Singapore"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Phillips Channel",
+     "lat": 1.12,
+     "lon": 103.72,
+     "size": 36,
+     "color": "sky",
+     "say": "narrowest channel"
+    }
+   ],
+   "shots": [
+    {
+     "say": "two point seven",
+     "cam": {
+      "lat": 1.6,
+      "lon": 103.75,
+      "alt": 1.22,
+      "tilt": 9
+     }
+    }
+   ]
+  },
+  {
+   "say": "More than one hundred thousand",
+   "cam": {
+    "lat": -1.2,
+    "lon": 101,
+    "alt": 2.4,
+    "tilt": 5
+   },
+   "counter": {
+    "value": 100000,
+    "prefix": "",
+    "suffix": "+",
+    "label": "ships in 2025",
+    "say": "one hundred thousand",
+    "size": 140
+   },
+   "props": [
+    {
+     "icon": "ship",
+     "lat": 5.6,
+     "lon": 96.5,
+     "to": {
+      "lat": 2.5,
+      "lon": 101.2
+     },
+     "dur": 3,
+     "color": "white",
+     "size": 36
+    },
+    {
+     "icon": "tanker",
+     "lat": 1.28,
+     "lon": 104.3,
+     "to": {
+      "lat": 2.5,
+      "lon": 101.2
+     },
+     "dur": 3,
+     "color": "yellow",
+     "size": 36,
+     "say": "passed through last year"
+    }
+   ]
+  },
+  {
+   "say": "They carry almost",
+   "cam": {
+    "lat": 2,
+    "lon": 96,
+    "alt": 3.6,
+    "tilt": 3
+   },
+   "headline": [
+    {
+     "text": "~1/4",
+     "size": 120,
+     "color": "yellow",
+     "say": "almost a quarter"
+    },
+    {
+     "text": "of world seaborne trade",
+     "size": 58,
+     "weight": 700
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       5.6,
+       80.5
+      ],
+      [
+       5.9,
+       90
+      ],
+      [
+       6.2,
+       94.5
+      ],
+      [
+       5.6,
+       96.5
+      ],
+      [
+       4.6,
+       98.6
+      ],
+      [
+       3.6,
+       100.0
+      ],
+      [
+       2.5,
+       101.2
+      ],
+      [
+       1.8,
+       102.5
+      ],
+      [
+       1.22,
+       103.42
+      ],
+      [
+       1.15,
+       103.75
+      ],
+      [
+       1.2,
+       104.0
+      ],
+      [
+       1.28,
+       104.3
+      ],
+      [
+       1.7,
+       104.8
+      ],
+      [
+       2.8,
+       105.8
+      ],
+      [
+       6,
+       108
+      ],
+      [
+       12,
+       111.5
+      ],
+      [
+       20,
+       114.5
+      ]
+     ],
+     "color": "orange",
+     "icon": "ship",
+     "dur": 2.2,
+     "dashed": true,
+     "say": "seaborne trade"
+    }
+   ],
+   "shots": [
+    {
+     "say": "seaborne trade",
+     "cam": {
+      "lat": 4,
+      "lon": 102,
+      "alt": 3.3,
+      "tilt": 4
+     }
+    }
+   ]
+  },
+  {
+   "say": "In early twenty twenty-five",
+   "cam": {
+    "lat": 8,
+    "lon": 82,
+    "alt": 4.4,
+    "drift": 2
+   },
+   "compare": {
+    "title": "Oil, million barrels a day (early 2025)",
+    "rows": [
+     {
+      "label": "Malacca",
+      "value": 23.2,
+      "display": "23.2m",
+      "color": "yellow"
+     },
+     {
+      "label": "Hormuz",
+      "value": 20.9,
+      "display": "20.9m",
+      "color": "sky",
+      "say": "More than Hormuz"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "say": "million barrels a day",
+     "cam": {
+      "lat": 12,
+      "lon": 76,
+      "alt": 4.5,
+      "drift": 1
+     }
+    }
+   ]
+  },
+  {
+   "say": "Parts are only about",
+   "cam": {
+    "lat": 4.6,
+    "lon": 100.2,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "headline": [
+    {
+     "text": "~25 m deep",
+     "size": 112,
+     "color": "yellow",
+     "say": "twenty-five metres deep"
+    },
+    {
+     "text": "too shallow for the largest",
+     "size": 56,
+     "weight": 700,
+     "say": "too shallow"
+    }
+   ],
+   "props": [
+    {
+     "icon": "tanker",
+     "lat": 3.6,
+     "lon": 100.0,
+     "size": 44,
+     "color": "white",
+     "say": "twenty-five metres deep"
+    },
+    {
+     "icon": "warning",
+     "lat": 3.0,
+     "lon": 100.9,
+     "size": 36,
+     "color": "red",
+     "say": "too shallow"
+    }
+   ],
+   "shots": [
+    {
+     "say": "the largest ships",
+     "cam": {
+      "lat": 3.9,
+      "lon": 100.5,
+      "alt": 1.45,
+      "tilt": 8
+     }
+    }
+   ]
+  },
+  {
+   "say": "Their detours, through Sunda",
+   "cam": {
+    "lat": -9,
+    "lon": 109,
+    "alt": 3.0,
+    "tilt": 4
+   },
+   "dots": [
+    "Sunda Strait",
+    "Lombok Strait"
+   ],
+   "headline": [
+    {
+     "text": "Detours:",
+     "size": 96
+    },
+    {
+     "text": "thousands of miles",
+     "size": 64,
+     "weight": 700,
+     "color": "yellow",
+     "say": "thousands of nautical miles"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Sunda",
+     "marker": "Sunda Strait",
+     "dx": -30,
+     "dy": 30,
+     "align": "right",
+     "size": 40,
+     "say": "Sunda"
+    },
+    {
+     "text": "Lombok",
+     "marker": "Lombok Strait",
+     "dx": 30,
+     "dy": 30,
+     "align": "left",
+     "size": 40,
+     "say": "Lombok"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -3,
+       92
+      ],
+      [
+       -7.2,
+       104.6
+      ],
+      [
+       -6.0,
+       105.85
+      ],
+      [
+       -5.3,
+       106.4
+      ],
+      [
+       -4.5,
+       108.5
+      ],
+      [
+       -2.5,
+       108.6
+      ],
+      [
+       -0.5,
+       108.8
+      ],
+      [
+       3,
+       108
+      ]
+     ],
+     "color": "sky",
+     "icon": "tanker",
+     "dur": 1.8,
+     "dashed": true,
+     "say": "Sunda"
+    },
+    {
+     "points": [
+      [
+       -5,
+       95
+      ],
+      [
+       -11,
+       105
+      ],
+      [
+       -10,
+       113
+      ],
+      [
+       -8.75,
+       115.75
+      ],
+      [
+       -7.2,
+       116.6
+      ],
+      [
+       -5,
+       117.6
+      ],
+      [
+       -3,
+       117.8
+      ],
+      [
+       -1,
+       118.3
+      ],
+      [
+       1,
+       119.4
+      ],
+      [
+       4,
+       119.6
+      ]
+     ],
+     "color": "orange",
+     "icon": "tanker",
+     "dur": 2,
+     "dashed": true,
+     "say": "Lombok"
+    }
+   ],
+   "shots": [
+    {
+     "say": "add thousands of",
+     "cam": {
+      "lat": -7,
+      "lon": 111,
+      "alt": 3.3,
+      "tilt": 3
+     }
+    }
+   ]
+  },
+  {
+   "say": "In August, Singapore, Malaysia",
+   "cam": {
+    "lat": -1.5,
+    "lon": 102.5,
+    "alt": 2.3,
+    "tilt": 5
+   },
+   "headline": [
+    {
+     "text": "August 2026",
+     "size": 104,
+     "color": "yellow"
+    },
+    {
+     "text": "pledge: keep it open",
+     "size": 60,
+     "weight": 700,
+     "say": "pledged to keep"
+    }
+   ],
+   "flags": [
+    {
+     "code": "sg",
+     "marker": "Singapore",
+     "size": 80,
+     "dx": 0,
+     "dy": -20,
+     "say": "Singapore"
+    },
+    {
+     "code": "my",
+     "lat": 4.0,
+     "lon": 102.0,
+     "size": 80,
+     "say": "Malaysia"
+    },
+    {
+     "code": "id",
+     "lat": -0.8,
+     "lon": 101.6,
+     "size": 80,
+     "say": "Indonesia"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       6.2,
+       94.5
+      ],
+      [
+       5.6,
+       96.5
+      ],
+      [
+       4.6,
+       98.6
+      ],
+      [
+       3.6,
+       100.0
+      ],
+      [
+       2.5,
+       101.2
+      ],
+      [
+       1.8,
+       102.5
+      ],
+      [
+       1.22,
+       103.42
+      ],
+      [
+       1.15,
+       103.75
+      ],
+      [
+       1.2,
+       104.0
+      ],
+      [
+       1.28,
+       104.3
+      ],
+      [
+       1.7,
+       104.8
+      ],
+      [
+       2.8,
+       105.8
+      ]
+     ],
+     "color": "green",
+     "icon": "ship",
+     "dur": 2,
+     "say": "keep it open"
+    }
+   ]
+  },
+  {
+   "say": "Hormuz gets the headlines",
+   "cam": {
+    "lat": 7,
+    "lon": 78,
+    "alt": 4.6,
+    "drift": 1
+   },
+   "dots": [
+    "Strait of Hormuz"
+   ],
+   "focus": [
+    "Strait of Hormuz"
+   ],
+   "headline": [
+    {
+     "text": "Hormuz",
+     "size": 104
+    },
+    {
+     "text": "gets the headlines",
+     "size": 60,
+     "weight": 700
+    }
+   ],
+   "labels": [
+    {
+     "text": "Hormuz",
+     "marker": "Strait of Hormuz",
+     "dx": 30,
+     "dy": 20,
+     "align": "left",
+     "size": 40
+    }
+   ],
+   "arcs": [
+    {
+     "from": "Strait of Hormuz",
+     "to": "Singapore",
+     "color": "yellow",
+     "say": "the headlines"
+    }
+   ]
+  },
+  {
+   "say": "But the busiest oil",
+   "cam": {
+    "lat": -1.5,
+    "lon": 100.8,
+    "alt": 2.2,
+    "tilt": 5
+   },
+   "focus": [
+    "Singapore"
+   ],
+   "headline": [
+    {
+     "text": "The busiest oil gate",
+     "size": 104,
+     "color": "red"
+    },
+    {
+     "text": "is here.",
+     "size": 64,
+     "weight": 700
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       6.2,
+       94.5
+      ],
+      [
+       5.6,
+       96.5
+      ],
+      [
+       4.6,
+       98.6
+      ],
+      [
+       3.6,
+       100.0
+      ],
+      [
+       2.5,
+       101.2
+      ],
+      [
+       1.8,
+       102.5
+      ],
+      [
+       1.22,
+       103.42
+      ],
+      [
+       1.15,
+       103.75
+      ],
+      [
+       1.2,
+       104.0
+      ],
+      [
+       1.28,
+       104.3
+      ],
+      [
+       1.7,
+       104.8
+      ],
+      [
+       2.8,
+       105.8
+      ]
+     ],
+     "color": "yellow",
+     "icon": "tanker",
+     "dur": 1.6
+    }
+   ],
+   "fill": [
+    {
+     "id": "458",
+     "color": "sky",
+     "alpha": 0.22
+    },
+    {
+     "id": "360",
+     "color": "orange",
+     "alpha": 0.18
+    }
+   ]
+  }
+ ],
+ "thumbnail": {
+  "beat": 11,
+  "y": 400,
+  "lines": [
+   {
+    "text": "BUSIER THAN",
+    "color": "white",
+    "size": 150
+   },
+   {
+    "text": "HORMUZ",
+    "color": "yellow",
+    "size": 170
+   }
+  ]
+ },
+ "youtube": {
+  "title": "Strait of Malacca: The World's Busiest Oil Chokepoint",
+  "description": "The Strait of Malacca, between Malaysia and Indonesia, is the world's largest oil transit chokepoint: about 23.2 million barrels a day in the first half of 2025, more than the Strait of Hormuz. More than 102,000 ships used it in 2025, and near Singapore its narrowest channel is about 2.7 km wide. In August 2026 Singapore, Malaysia and Indonesia pledged to keep the straits free, open and safe for shipping.\n\nNotes: oil figures are U.S. EIA estimates for 1H 2025; the ship count is from Malaysia's Marine Department as reported by Reuters; 'almost a quarter of seaborne trade' is as stated by Singapore's transport minister. Routes on the map are simplified.\n\nSources:\n- U.S. EIA, World Oil Transit Chokepoints: https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints\n- Reuters via Khaleej Times, 23 Apr 2026: https://www.khaleejtimes.com/world/mena/explainer-hormuz-crisis-throws-spotlight-on-worlds-largest-chokepoint-the-malacca-strait\n- The Jakarta Post, May 2026: https://www.thejakartapost.com/opinion/2026/05/05/the-malacca-strait-runs-the-world\n- Hellenic Shipping News / Platts, Aug 2026: https://www.hellenicshippingnews.com/indonesia-malaysia-singapore-reaffirm-open-malacca-singapore-straits-amid-risks/\n- Lloyd's List via Kuehne+Nagel, Aug 2026: https://mykn.kuehne-nagel.com/news/article/littoral-states-to-keep-malacca-and-singapore\n- Wikipedia, Strait of Malacca: https://en.wikipedia.org/wiki/Strait_of_Malacca\n\nMap imagery: NASA Blue Marble / GIBS. Voice: AI-generated (ElevenLabs).\n\n#geopolitics #straitofmalacca #shipping",
+  "tags": [
+   "Strait of Malacca",
+   "Malacca Strait",
+   "Singapore Strait",
+   "oil chokepoints",
+   "Strait of Hormuz",
+   "Sunda Strait",
+   "Lombok Strait",
+   "shipping routes",
+   "global trade",
+   "Malaysia Indonesia Singapore",
+   "maritime chokepoints",
+   "geopolitics"
+  ]
+ },
+ "instagram": {
+  "caption": "A strait 2.7 km wide at its narrowest carries more oil than Hormuz. Meet the Strait of Malacca.\n\n#straitofmalacca #geopolitics #shipping #maps #geography #oil",
+  "cover_ms": 2200
+ },
+ "facts": [
+  {
+   "claim": "The Malacca Strait is about 900 km (550 miles) long",
+   "value": "900",
+   "source": "https://www.khaleejtimes.com/world/mena/explainer-hormuz-crisis-throws-spotlight-on-worlds-largest-chokepoint-the-malacca-strait",
+   "source2": "https://www.thejakartapost.com/opinion/2026/05/05/the-malacca-strait-runs-the-world"
+  },
+  {
+   "claim": "At its narrowest point, the Phillips Channel of the Singapore Strait, it is about 2.7 km (1.7 miles) wide",
+   "value": "2.7",
+   "source": "https://www.khaleejtimes.com/world/mena/explainer-hormuz-crisis-throws-spotlight-on-worlds-largest-chokepoint-the-malacca-strait",
+   "source2": "https://www.thejakartapost.com/opinion/2026/05/05/the-malacca-strait-runs-the-world"
+  },
+  {
+   "claim": "More than 102,500 ships transited in 2025 (Malaysia Marine Department); more than 100,000 vessels a year per Singapore's transport minister",
+   "value": "100000, 2025",
+   "source": "https://www.khaleejtimes.com/world/mena/explainer-hormuz-crisis-throws-spotlight-on-worlds-largest-chokepoint-the-malacca-strait",
+   "source2": "https://www.hellenicshippingnews.com/indonesia-malaysia-singapore-reaffirm-open-malacca-singapore-straits-amid-risks/"
+  },
+  {
+   "claim": "The straits carry almost a quarter of global seaborne trade (Singapore Transport Minister Jeffrey Siow, Aug 2026)",
+   "value": "1/4",
+   "source": "https://www.hellenicshippingnews.com/indonesia-malaysia-singapore-reaffirm-open-malacca-singapore-straits-amid-risks/",
+   "source2": "https://mykn.kuehne-nagel.com/news/article/littoral-states-to-keep-malacca-and-singapore"
+  },
+  {
+   "claim": "Oil flow through Malacca was 23.2 million b/d in 1H 2025, the largest chokepoint in the world; Hormuz 20.9 million b/d",
+   "value": "23.2, 20.9, 2025",
+   "source": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints",
+   "source2": "https://www.khaleejtimes.com/world/mena/explainer-hormuz-crisis-throws-spotlight-on-worlds-largest-chokepoint-the-malacca-strait"
+  },
+  {
+   "claim": "Some parts are only 25-27 m deep, restricting the largest vessels",
+   "value": "25",
+   "source": "https://www.khaleejtimes.com/world/mena/explainer-hormuz-crisis-throws-spotlight-on-worlds-largest-chokepoint-the-malacca-strait",
+   "source2": "https://en.wikipedia.org/wiki/Strait_of_Malacca"
+  },
+  {
+   "claim": "Ships too big for Malacca divert via the Sunda or Lombok straits, adding thousands of nautical miles",
+   "value": "",
+   "source": "https://www.thejakartapost.com/opinion/2026/05/05/the-malacca-strait-runs-the-world",
+   "source2": "https://en.wikipedia.org/wiki/Strait_of_Malacca"
+  },
+  {
+   "claim": "In August 2026 (forum on 25 Aug) Singapore, Malaysia and Indonesia issued a joint statement pledging to keep the straits free, open and safe",
+   "value": "2026",
+   "source": "https://www.hellenicshippingnews.com/indonesia-malaysia-singapore-reaffirm-open-malacca-singapore-straits-amid-risks/",
+   "source2": "https://mykn.kuehne-nagel.com/news/article/littoral-states-to-keep-malacca-and-singapore"
+  }
+ ],
+ "sources": [
+  "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints",
+  "https://www.khaleejtimes.com/world/mena/explainer-hormuz-crisis-throws-spotlight-on-worlds-largest-chokepoint-the-malacca-strait",
+  "https://www.thejakartapost.com/opinion/2026/05/05/the-malacca-strait-runs-the-world",
+  "https://www.hellenicshippingnews.com/indonesia-malaysia-singapore-reaffirm-open-malacca-singapore-straits-amid-risks/",
+  "https://mykn.kuehne-nagel.com/news/article/littoral-states-to-keep-malacca-and-singapore",
+  "https://en.wikipedia.org/wiki/Strait_of_Malacca"
+ ]
+}
