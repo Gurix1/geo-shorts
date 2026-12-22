@@ -1,0 +1,2054 @@
+{
+ "id": "2026-12-22-b",
+ "title": "The other oil gate",
+ "kind": "short",
+ "chapters": [],
+ "duration": 51.87,
+ "bgm": "docu_drone",
+ "markers": [
+  {
+   "name": "Singapore",
+   "lat": 1.29,
+   "lon": 103.85,
+   "color": "yellow"
+  },
+  {
+   "name": "Sunda Strait",
+   "lat": -6.0,
+   "lon": 105.85,
+   "color": "sky"
+  },
+  {
+   "name": "Lombok Strait",
+   "lat": -8.6,
+   "lon": 115.75,
+   "color": "sky"
+  },
+  {
+   "name": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "color": "red"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.0,
+   "t1": 1.154,
+   "cam": {
+    "lat": 4,
+    "lon": 99,
+    "alt": 4.4,
+    "drift": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [
+    {
+     "lat": 3.0,
+     "lon": 100.5,
+     "radius": 4,
+     "to": 2,
+     "dur": 2,
+     "color": "yellow",
+     "alpha": 0.25,
+     "at": 0.05,
+     "t1": 1.154
+    }
+   ],
+   "headline": [
+    {
+     "text": "Look at this map.",
+     "size": 104,
+     "at": 0.05
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 1.154,
+   "t1": 4.167,
+   "cam": {
+    "lat": -1.5,
+    "lon": 100.5,
+    "alt": 2.3,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       6.2,
+       94.5
+      ],
+      [
+       5.6,
+       96.5
+      ],
+      [
+       4.6,
+       98.6
+      ],
+      [
+       3.6,
+       100.0
+      ],
+      [
+       2.5,
+       101.2
+      ],
+      [
+       1.8,
+       102.5
+      ],
+      [
+       1.22,
+       103.42
+      ],
+      [
+       1.15,
+       103.75
+      ],
+      [
+       1.2,
+       104.0
+      ],
+      [
+       1.28,
+       104.3
+      ],
+      [
+       1.7,
+       104.8
+      ],
+      [
+       2.8,
+       105.8
+      ]
+     ],
+     "color": "yellow",
+     "icon": "ship",
+     "dur": 1.8,
+     "hold": 1,
+     "say": "Strait of Malacca",
+     "at": 2.646,
+     "t1": 8.668
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Strait of Malacca",
+     "size": 104,
+     "color": "yellow",
+     "say": "Strait of Malacca",
+     "at": 2.646
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 4.167,
+   "t1": 8.668,
+   "cam": {
+    "lat": -1.0,
+    "lon": 100.8,
+    "alt": 2.5,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "458",
+     "color": "sky",
+     "alpha": 0.28,
+     "say": "Malaysia",
+     "at": 6.672
+    },
+    {
+     "id": "360",
+     "color": "orange",
+     "alpha": 0.22,
+     "say": "Indonesia",
+     "at": 7.562
+    }
+   ],
+   "flags": [
+    {
+     "code": "my",
+     "lat": 4.6,
+     "lon": 101.9,
+     "size": 90,
+     "say": "Malaysia",
+     "at": 6.672
+    },
+    {
+     "code": "id",
+     "lat": -0.6,
+     "lon": 101.4,
+     "size": 90,
+     "say": "Indonesia",
+     "at": 7.562
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "~900 km",
+     "size": 116,
+     "color": "yellow",
+     "say": "nine hundred kilometres",
+     "at": 4.914
+    },
+    {
+     "text": "long",
+     "size": 60,
+     "weight": 700,
+     "at": 4.517
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 8.668,
+   "t1": 14.348,
+   "cam": {
+    "lat": 1.75,
+    "lon": 103.8,
+    "alt": 1.24,
+    "tilt": 8
+   },
+   "dots": [
+    "Singapore"
+   ],
+   "focus": [
+    "Singapore"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [
+    {
+     "code": "sg",
+     "marker": "Singapore",
+     "size": 80,
+     "dx": 0,
+     "dy": -20,
+     "say": "Near Singapore",
+     "at": 8.738
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "2.7 km",
+     "size": 120,
+     "color": "yellow",
+     "say": "two point seven",
+     "at": 11.55
+    },
+    {
+     "text": "narrowest channel",
+     "size": 60,
+     "weight": 700,
+     "at": 9.018
+    }
+   ],
+   "labels": [
+    {
+     "text": "Phillips Channel",
+     "lat": 1.12,
+     "lon": 103.72,
+     "size": 36,
+     "color": "sky",
+     "say": "narrowest channel",
+     "at": 10.176
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 14.348,
+   "t1": 18.076,
+   "cam": {
+    "lat": -1.2,
+    "lon": 101,
+    "alt": 2.4,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "counter": {
+    "value": 100000,
+    "prefix": "",
+    "suffix": "+",
+    "label": "ships in 2025",
+    "say": "one hundred thousand",
+    "size": 140,
+    "at": 14.81
+   },
+   "props": [
+    {
+     "icon": "ship",
+     "lat": 5.6,
+     "lon": 96.5,
+     "to": {
+      "lat": 2.5,
+      "lon": 101.2
+     },
+     "dur": 3,
+     "color": "white",
+     "size": 36,
+     "at": 14.698
+    },
+    {
+     "icon": "tanker",
+     "lat": 1.28,
+     "lon": 104.3,
+     "to": {
+      "lat": 2.5,
+      "lon": 101.2
+     },
+     "dur": 3,
+     "color": "yellow",
+     "size": 36,
+     "say": "passed through last year",
+     "at": 16.496
+    }
+   ]
+  },
+  {
+   "t0": 18.076,
+   "t1": 22.522,
+   "cam": {
+    "lat": 2,
+    "lon": 96,
+    "alt": 3.6,
+    "tilt": 3
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       5.6,
+       80.5
+      ],
+      [
+       5.9,
+       90
+      ],
+      [
+       6.2,
+       94.5
+      ],
+      [
+       5.6,
+       96.5
+      ],
+      [
+       4.6,
+       98.6
+      ],
+      [
+       3.6,
+       100.0
+      ],
+      [
+       2.5,
+       101.2
+      ],
+      [
+       1.8,
+       102.5
+      ],
+      [
+       1.22,
+       103.42
+      ],
+      [
+       1.15,
+       103.75
+      ],
+      [
+       1.2,
+       104.0
+      ],
+      [
+       1.28,
+       104.3
+      ],
+      [
+       1.7,
+       104.8
+      ],
+      [
+       2.8,
+       105.8
+      ],
+      [
+       6,
+       108
+      ],
+      [
+       12,
+       111.5
+      ],
+      [
+       20,
+       114.5
+      ]
+     ],
+     "color": "orange",
+     "icon": "ship",
+     "dur": 2.2,
+     "dashed": true,
+     "say": "seaborne trade",
+     "at": 20.583,
+     "t1": 22.522
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "~1/4",
+     "size": 120,
+     "color": "yellow",
+     "say": "almost a quarter",
+     "at": 18.747
+    },
+    {
+     "text": "of world seaborne trade",
+     "size": 58,
+     "weight": 700,
+     "at": 18.426
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 22.522,
+   "t1": 29.815,
+   "cam": {
+    "lat": 8,
+    "lon": 82,
+    "alt": 4.4,
+    "drift": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "compare": {
+    "title": "Oil, million barrels a day (early 2025)",
+    "rows": [
+     {
+      "label": "Malacca",
+      "value": 23.2,
+      "display": "23.2m",
+      "color": "yellow",
+      "at": 22.572
+     },
+     {
+      "label": "Hormuz",
+      "value": 20.9,
+      "display": "20.9m",
+      "color": "sky",
+      "say": "More than Hormuz",
+      "at": 27.378
+     }
+    ]
+   },
+   "props": []
+  },
+  {
+   "t0": 29.815,
+   "t1": 34.477,
+   "cam": {
+    "lat": 4.6,
+    "lon": 100.2,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "~25 m deep",
+     "size": 112,
+     "color": "yellow",
+     "say": "twenty-five metres deep",
+     "at": 30.74
+    },
+    {
+     "text": "too shallow for the largest",
+     "size": 56,
+     "weight": 700,
+     "say": "too shallow",
+     "at": 32.574
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "tanker",
+     "lat": 3.6,
+     "lon": 100.0,
+     "size": 44,
+     "color": "white",
+     "say": "twenty-five metres deep",
+     "at": 30.74
+    },
+    {
+     "icon": "warning",
+     "lat": 3.0,
+     "lon": 100.9,
+     "size": 36,
+     "color": "red",
+     "say": "too shallow",
+     "at": 32.574
+    }
+   ]
+  },
+  {
+   "t0": 34.477,
+   "t1": 40.744,
+   "cam": {
+    "lat": -9,
+    "lon": 109,
+    "alt": 3.0,
+    "tilt": 4
+   },
+   "dots": [
+    "Sunda Strait",
+    "Lombok Strait"
+   ],
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       -3,
+       92
+      ],
+      [
+       -7.2,
+       104.6
+      ],
+      [
+       -6.0,
+       105.85
+      ],
+      [
+       -5.3,
+       106.4
+      ],
+      [
+       -4.5,
+       108.5
+      ],
+      [
+       -2.5,
+       108.6
+      ],
+      [
+       -0.5,
+       108.8
+      ],
+      [
+       3,
+       108
+      ]
+     ],
+     "color": "sky",
+     "icon": "tanker",
+     "dur": 1.8,
+     "dashed": true,
+     "say": "Sunda",
+     "at": 36.174,
+     "t1": 40.744
+    },
+    {
+     "points": [
+      [
+       -5,
+       95
+      ],
+      [
+       -11,
+       105
+      ],
+      [
+       -10,
+       113
+      ],
+      [
+       -8.75,
+       115.75
+      ],
+      [
+       -7.2,
+       116.6
+      ],
+      [
+       -5,
+       117.6
+      ],
+      [
+       -3,
+       117.8
+      ],
+      [
+       -1,
+       118.3
+      ],
+      [
+       1,
+       119.4
+      ],
+      [
+       4,
+       119.6
+      ]
+     ],
+     "color": "orange",
+     "icon": "tanker",
+     "dur": 2,
+     "dashed": true,
+     "say": "Lombok",
+     "at": 36.894,
+     "t1": 40.744
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Detours:",
+     "size": 96,
+     "at": 34.527
+    },
+    {
+     "text": "thousands of miles",
+     "size": 64,
+     "weight": 700,
+     "color": "yellow",
+     "say": "thousands of nautical miles",
+     "at": 38.038
+    }
+   ],
+   "labels": [
+    {
+     "text": "Sunda",
+     "marker": "Sunda Strait",
+     "dx": -30,
+     "dy": 30,
+     "align": "right",
+     "size": 40,
+     "say": "Sunda",
+     "at": 36.174
+    },
+    {
+     "text": "Lombok",
+     "marker": "Lombok Strait",
+     "dx": 30,
+     "dy": 30,
+     "align": "left",
+     "size": 40,
+     "say": "Lombok",
+     "at": 36.894
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 40.744,
+   "t1": 45.965,
+   "cam": {
+    "lat": -1.5,
+    "lon": 102.5,
+    "alt": 2.3,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [
+    {
+     "code": "sg",
+     "marker": "Singapore",
+     "size": 80,
+     "dx": 0,
+     "dy": -20,
+     "say": "Singapore",
+     "at": 41.643
+    },
+    {
+     "code": "my",
+     "lat": 4.0,
+     "lon": 102.0,
+     "size": 80,
+     "say": "Malaysia",
+     "at": 42.369
+    },
+    {
+     "code": "id",
+     "lat": -0.8,
+     "lon": 101.6,
+     "size": 80,
+     "say": "Indonesia",
+     "at": 43.107
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       6.2,
+       94.5
+      ],
+      [
+       5.6,
+       96.5
+      ],
+      [
+       4.6,
+       98.6
+      ],
+      [
+       3.6,
+       100.0
+      ],
+      [
+       2.5,
+       101.2
+      ],
+      [
+       1.8,
+       102.5
+      ],
+      [
+       1.22,
+       103.42
+      ],
+      [
+       1.15,
+       103.75
+      ],
+      [
+       1.2,
+       104.0
+      ],
+      [
+       1.28,
+       104.3
+      ],
+      [
+       1.7,
+       104.8
+      ],
+      [
+       2.8,
+       105.8
+      ]
+     ],
+     "color": "green",
+     "icon": "ship",
+     "dur": 2,
+     "say": "keep it open",
+     "at": 44.691,
+     "t1": 45.965
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "August 2026",
+     "size": 104,
+     "color": "yellow",
+     "at": 40.794
+    },
+    {
+     "text": "pledge: keep it open",
+     "size": 60,
+     "weight": 700,
+     "say": "pledged to keep",
+     "at": 43.907
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 45.965,
+   "t1": 48.185,
+   "cam": {
+    "lat": 7,
+    "lon": 78,
+    "alt": 4.6,
+    "drift": 1
+   },
+   "dots": [
+    "Strait of Hormuz"
+   ],
+   "focus": [
+    "Strait of Hormuz"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Hormuz",
+     "size": 104,
+     "at": 46.015
+    },
+    {
+     "text": "gets the headlines",
+     "size": 60,
+     "weight": 700,
+     "at": 46.315
+    }
+   ],
+   "labels": [
+    {
+     "text": "Hormuz",
+     "marker": "Strait of Hormuz",
+     "dx": 30,
+     "dy": 20,
+     "align": "left",
+     "size": 40,
+     "at": 46.315
+    }
+   ],
+   "arcs": [
+    {
+     "from": "Strait of Hormuz",
+     "to": "Singapore",
+     "color": "yellow",
+     "say": "the headlines",
+     "at": 47.047
+    }
+   ],
+   "props": []
+  },
+  {
+   "t0": 48.185,
+   "t1": 51.87,
+   "cam": {
+    "lat": -1.5,
+    "lon": 100.8,
+    "alt": 2.2,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [
+    "Singapore"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "458",
+     "color": "sky",
+     "alpha": 0.22,
+     "at": 48.235
+    },
+    {
+     "id": "360",
+     "color": "orange",
+     "alpha": 0.18,
+     "at": 48.535
+    }
+   ],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       6.2,
+       94.5
+      ],
+      [
+       5.6,
+       96.5
+      ],
+      [
+       4.6,
+       98.6
+      ],
+      [
+       3.6,
+       100.0
+      ],
+      [
+       2.5,
+       101.2
+      ],
+      [
+       1.8,
+       102.5
+      ],
+      [
+       1.22,
+       103.42
+      ],
+      [
+       1.15,
+       103.75
+      ],
+      [
+       1.2,
+       104.0
+      ],
+      [
+       1.28,
+       104.3
+      ],
+      [
+       1.7,
+       104.8
+      ],
+      [
+       2.8,
+       105.8
+      ]
+     ],
+     "color": "yellow",
+     "icon": "tanker",
+     "dur": 1.6,
+     "at": 48.235,
+     "t1": 52.87
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "The busiest oil gate",
+     "size": 104,
+     "color": "red",
+     "at": 48.235
+    },
+    {
+     "text": "is here.",
+     "size": 64,
+     "weight": 700,
+     "at": 48.535
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  }
+ ],
+ "cams": [
+  {
+   "t0": 0.0,
+   "cam": {
+    "lat": 4,
+    "lon": 99,
+    "alt": 4.4,
+    "drift": 2
+   }
+  },
+  {
+   "t0": 1.154,
+   "cam": {
+    "lat": -1.5,
+    "lon": 100.5,
+    "alt": 2.3,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 4.167,
+   "cam": {
+    "lat": -1.0,
+    "lon": 100.8,
+    "alt": 2.5,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 8.668,
+   "cam": {
+    "lat": 1.75,
+    "lon": 103.8,
+    "alt": 1.24,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 11.55,
+   "cam": {
+    "lat": 1.6,
+    "lon": 103.75,
+    "alt": 1.22,
+    "tilt": 9
+   }
+  },
+  {
+   "t0": 14.348,
+   "cam": {
+    "lat": -1.2,
+    "lon": 101,
+    "alt": 2.4,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 18.076,
+   "cam": {
+    "lat": 2,
+    "lon": 96,
+    "alt": 3.6,
+    "tilt": 3
+   }
+  },
+  {
+   "t0": 20.583,
+   "cam": {
+    "lat": 4,
+    "lon": 102,
+    "alt": 3.3,
+    "tilt": 4
+   }
+  },
+  {
+   "t0": 22.522,
+   "cam": {
+    "lat": 8,
+    "lon": 82,
+    "alt": 4.4,
+    "drift": 2
+   }
+  },
+  {
+   "t0": 25.25,
+   "cam": {
+    "lat": 12,
+    "lon": 76,
+    "alt": 4.5,
+    "drift": 1
+   }
+  },
+  {
+   "t0": 29.815,
+   "cam": {
+    "lat": 4.6,
+    "lon": 100.2,
+    "alt": 1.6,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 33.354,
+   "cam": {
+    "lat": 3.9,
+    "lon": 100.5,
+    "alt": 1.45,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 34.477,
+   "cam": {
+    "lat": -9,
+    "lon": 109,
+    "alt": 3.0,
+    "tilt": 4
+   }
+  },
+  {
+   "t0": 37.794,
+   "cam": {
+    "lat": -7,
+    "lon": 111,
+    "alt": 3.3,
+    "tilt": 3
+   }
+  },
+  {
+   "t0": 40.744,
+   "cam": {
+    "lat": -1.5,
+    "lon": 102.5,
+    "alt": 2.3,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 45.965,
+   "cam": {
+    "lat": 7,
+    "lon": 78,
+    "alt": 4.6,
+    "drift": 1
+   }
+  },
+  {
+   "t0": 48.185,
+   "cam": {
+    "lat": -1.5,
+    "lon": 100.8,
+    "alt": 2.2,
+    "tilt": 5
+   }
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.397,
+   "t1": 1.274,
+   "words": [
+    {
+     "w": "Look",
+     "t": 0.397
+    },
+    {
+     "w": "at",
+     "t": 0.437
+    },
+    {
+     "w": "this",
+     "t": 0.538
+    },
+    {
+     "w": "map",
+     "t": 0.81
+    }
+   ]
+  },
+  {
+   "t0": 1.274,
+   "t1": 2.74,
+   "words": [
+    {
+     "w": "This",
+     "t": 1.274
+    },
+    {
+     "w": "line",
+     "t": 1.946
+    },
+    {
+     "w": "is",
+     "t": 2.41
+    },
+    {
+     "w": "the",
+     "t": 2.59
+    }
+   ]
+  },
+  {
+   "t0": 2.696,
+   "t1": 4.19,
+   "words": [
+    {
+     "w": "Strait",
+     "t": 2.696
+    },
+    {
+     "w": "of",
+     "t": 2.997
+    },
+    {
+     "w": "Malacca",
+     "t": 3.11
+    }
+   ]
+  },
+  {
+   "t0": 4.287,
+   "t1": 5.26,
+   "words": [
+    {
+     "w": "It",
+     "t": 4.287
+    },
+    {
+     "w": "runs",
+     "t": 4.388
+    },
+    {
+     "w": "about",
+     "t": 4.633
+    },
+    {
+     "w": "nine",
+     "t": 4.964
+    }
+   ]
+  },
+  {
+   "t0": 5.26,
+   "t1": 6.38,
+   "words": [
+    {
+     "w": "hundred",
+     "t": 5.26
+    },
+    {
+     "w": "kilometres",
+     "t": 5.605
+    }
+   ]
+  },
+  {
+   "t0": 6.38,
+   "t1": 7.3,
+   "words": [
+    {
+     "w": "between",
+     "t": 6.38
+    },
+    {
+     "w": "Malaysia",
+     "t": 6.722
+    }
+   ]
+  },
+  {
+   "t0": 7.3,
+   "t1": 8.788,
+   "words": [
+    {
+     "w": "and",
+     "t": 7.3
+    },
+    {
+     "w": "Indonesia",
+     "t": 7.612
+    }
+   ]
+  },
+  {
+   "t0": 8.788,
+   "t1": 10.0,
+   "words": [
+    {
+     "w": "Near",
+     "t": 8.788
+    },
+    {
+     "w": "Singapore",
+     "t": 9.204
+    }
+   ]
+  },
+  {
+   "t0": 10.0,
+   "t1": 10.64,
+   "words": [
+    {
+     "w": "its",
+     "t": 10.0
+    },
+    {
+     "w": "narrowest",
+     "t": 10.226
+    }
+   ]
+  },
+  {
+   "t0": 10.64,
+   "t1": 11.6,
+   "words": [
+    {
+     "w": "channel",
+     "t": 10.64
+    },
+    {
+     "w": "is",
+     "t": 11.14
+    },
+    {
+     "w": "just",
+     "t": 11.348
+    }
+   ]
+  },
+  {
+   "t0": 11.6,
+   "t1": 12.485,
+   "words": [
+    {
+     "w": "two",
+     "t": 11.6
+    },
+    {
+     "w": "point",
+     "t": 11.86
+    },
+    {
+     "w": "seven",
+     "t": 12.287
+    }
+   ]
+  },
+  {
+   "t0": 12.485,
+   "t1": 14.28,
+   "words": [
+    {
+     "w": "kilometres",
+     "t": 12.485
+    },
+    {
+     "w": "wide",
+     "t": 13.236
+    }
+   ]
+  },
+  {
+   "t0": 14.468,
+   "t1": 14.86,
+   "words": [
+    {
+     "w": "More",
+     "t": 14.468
+    },
+    {
+     "w": "than",
+     "t": 14.564
+    }
+   ]
+  },
+  {
+   "t0": 14.86,
+   "t1": 15.967,
+   "words": [
+    {
+     "w": "one",
+     "t": 14.86
+    },
+    {
+     "w": "hundred",
+     "t": 15.02
+    },
+    {
+     "w": "thousand",
+     "t": 15.362
+    }
+   ]
+  },
+  {
+   "t0": 15.967,
+   "t1": 16.85,
+   "words": [
+    {
+     "w": "ships",
+     "t": 15.967
+    },
+    {
+     "w": "passed",
+     "t": 16.546
+    }
+   ]
+  },
+  {
+   "t0": 16.85,
+   "t1": 18.196,
+   "words": [
+    {
+     "w": "through",
+     "t": 16.85
+    },
+    {
+     "w": "last",
+     "t": 17.14
+    },
+    {
+     "w": "year",
+     "t": 17.54
+    }
+   ]
+  },
+  {
+   "t0": 18.196,
+   "t1": 18.797,
+   "words": [
+    {
+     "w": "They",
+     "t": 18.196
+    },
+    {
+     "w": "carry",
+     "t": 18.473
+    }
+   ]
+  },
+  {
+   "t0": 18.797,
+   "t1": 19.753,
+   "words": [
+    {
+     "w": "almost",
+     "t": 18.797
+    },
+    {
+     "w": "a",
+     "t": 19.22
+    },
+    {
+     "w": "quarter",
+     "t": 19.35
+    }
+   ]
+  },
+  {
+   "t0": 19.753,
+   "t1": 20.633,
+   "words": [
+    {
+     "w": "of",
+     "t": 19.753
+    },
+    {
+     "w": "the",
+     "t": 19.88
+    },
+    {
+     "w": "world's",
+     "t": 20.02
+    }
+   ]
+  },
+  {
+   "t0": 20.633,
+   "t1": 22.28,
+   "words": [
+    {
+     "w": "seaborne",
+     "t": 20.633
+    },
+    {
+     "w": "trade",
+     "t": 21.22
+    }
+   ]
+  },
+  {
+   "t0": 22.642,
+   "t1": 23.026,
+   "words": [
+    {
+     "w": "In",
+     "t": 22.642
+    },
+    {
+     "w": "early",
+     "t": 22.713
+    }
+   ]
+  },
+  {
+   "t0": 23.026,
+   "t1": 24.327,
+   "words": [
+    {
+     "w": "twenty",
+     "t": 23.026
+    },
+    {
+     "w": "twenty-five",
+     "t": 23.346
+    }
+   ]
+  },
+  {
+   "t0": 24.327,
+   "t1": 25.3,
+   "words": [
+    {
+     "w": "about",
+     "t": 24.327
+    },
+    {
+     "w": "twenty-three",
+     "t": 24.694
+    }
+   ]
+  },
+  {
+   "t0": 25.3,
+   "t1": 26.38,
+   "words": [
+    {
+     "w": "million",
+     "t": 25.3
+    },
+    {
+     "w": "barrels",
+     "t": 25.92
+    }
+   ]
+  },
+  {
+   "t0": 26.38,
+   "t1": 27.428,
+   "words": [
+    {
+     "w": "a",
+     "t": 26.38
+    },
+    {
+     "w": "day",
+     "t": 26.54
+    }
+   ]
+  },
+  {
+   "t0": 27.428,
+   "t1": 29.72,
+   "words": [
+    {
+     "w": "More",
+     "t": 27.428
+    },
+    {
+     "w": "than",
+     "t": 27.812
+    },
+    {
+     "w": "Hormuz",
+     "t": 28.02
+    }
+   ]
+  },
+  {
+   "t0": 29.935,
+   "t1": 30.411,
+   "words": [
+    {
+     "w": "Parts",
+     "t": 29.935
+    },
+    {
+     "w": "are",
+     "t": 30.044
+    },
+    {
+     "w": "only",
+     "t": 30.152
+    }
+   ]
+  },
+  {
+   "t0": 30.411,
+   "t1": 31.441,
+   "words": [
+    {
+     "w": "about",
+     "t": 30.411
+    },
+    {
+     "w": "twenty-five",
+     "t": 30.79
+    }
+   ]
+  },
+  {
+   "t0": 31.441,
+   "t1": 32.624,
+   "words": [
+    {
+     "w": "metres",
+     "t": 31.441
+    },
+    {
+     "w": "deep",
+     "t": 31.864
+    }
+   ]
+  },
+  {
+   "t0": 32.624,
+   "t1": 33.414,
+   "words": [
+    {
+     "w": "too",
+     "t": 32.624
+    },
+    {
+     "w": "shallow",
+     "t": 32.804
+    },
+    {
+     "w": "for",
+     "t": 33.264
+    }
+   ]
+  },
+  {
+   "t0": 33.404,
+   "t1": 34.597,
+   "words": [
+    {
+     "w": "the",
+     "t": 33.404
+    },
+    {
+     "w": "largest",
+     "t": 33.524
+    },
+    {
+     "w": "ships",
+     "t": 34.024
+    }
+   ]
+  },
+  {
+   "t0": 34.597,
+   "t1": 35.964,
+   "words": [
+    {
+     "w": "Their",
+     "t": 34.597
+    },
+    {
+     "w": "detours",
+     "t": 35.144
+    }
+   ]
+  },
+  {
+   "t0": 35.964,
+   "t1": 36.717,
+   "words": [
+    {
+     "w": "through",
+     "t": 35.964
+    },
+    {
+     "w": "Sunda",
+     "t": 36.224
+    }
+   ]
+  },
+  {
+   "t0": 36.717,
+   "t1": 37.844,
+   "words": [
+    {
+     "w": "or",
+     "t": 36.717
+    },
+    {
+     "w": "Lombok",
+     "t": 36.944
+    }
+   ]
+  },
+  {
+   "t0": 37.844,
+   "t1": 38.691,
+   "words": [
+    {
+     "w": "add",
+     "t": 37.844
+    },
+    {
+     "w": "thousands",
+     "t": 38.088
+    }
+   ]
+  },
+  {
+   "t0": 38.691,
+   "t1": 40.364,
+   "words": [
+    {
+     "w": "of",
+     "t": 38.691
+    },
+    {
+     "w": "nautical",
+     "t": 38.824
+    },
+    {
+     "w": "miles",
+     "t": 39.317
+    }
+   ]
+  },
+  {
+   "t0": 40.864,
+   "t1": 41.693,
+   "words": [
+    {
+     "w": "In",
+     "t": 40.864
+    },
+    {
+     "w": "August",
+     "t": 40.997
+    }
+   ]
+  },
+  {
+   "t0": 41.693,
+   "t1": 42.419,
+   "words": [
+    {
+     "w": "Singapore",
+     "t": 41.693
+    }
+   ]
+  },
+  {
+   "t0": 42.419,
+   "t1": 43.157,
+   "words": [
+    {
+     "w": "Malaysia",
+     "t": 42.419
+    },
+    {
+     "w": "and",
+     "t": 42.957
+    }
+   ]
+  },
+  {
+   "t0": 43.157,
+   "t1": 44.741,
+   "words": [
+    {
+     "w": "Indonesia",
+     "t": 43.157
+    },
+    {
+     "w": "pledged",
+     "t": 43.957
+    },
+    {
+     "w": "to",
+     "t": 44.57
+    }
+   ]
+  },
+  {
+   "t0": 44.741,
+   "t1": 46.085,
+   "words": [
+    {
+     "w": "keep",
+     "t": 44.741
+    },
+    {
+     "w": "it",
+     "t": 45.024
+    },
+    {
+     "w": "open",
+     "t": 45.173
+    }
+   ]
+  },
+  {
+   "t0": 46.085,
+   "t1": 47.097,
+   "words": [
+    {
+     "w": "Hormuz",
+     "t": 46.085
+    },
+    {
+     "w": "gets",
+     "t": 46.885
+    }
+   ]
+  },
+  {
+   "t0": 47.097,
+   "t1": 48.305,
+   "words": [
+    {
+     "w": "the",
+     "t": 47.097
+    },
+    {
+     "w": "headlines",
+     "t": 47.221
+    }
+   ]
+  },
+  {
+   "t0": 48.305,
+   "t1": 49.245,
+   "words": [
+    {
+     "w": "But",
+     "t": 48.305
+    },
+    {
+     "w": "the",
+     "t": 48.405
+    },
+    {
+     "w": "busiest",
+     "t": 48.605
+    }
+   ]
+  },
+  {
+   "t0": 49.245,
+   "t1": 51.505,
+   "words": [
+    {
+     "w": "oil",
+     "t": 49.245
+    },
+    {
+     "w": "gate",
+     "t": 49.565
+    },
+    {
+     "w": "is",
+     "t": 50.045
+    },
+    {
+     "w": "here",
+     "t": 50.477
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.05,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 2.65,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 4.07,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 4.52,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 6.67,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 7.56,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 8.57,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 9.02,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 10.18,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 14.25,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 14.7,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 16.21,
+   "sfx": "impact",
+   "gain": 0.3
+  },
+  {
+   "t": 16.5,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 17.98,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 18.43,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 20.58,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 22.42,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 29.71,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 32.57,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 34.38,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 38.04,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 40.64,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 43.91,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 44.69,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 45.87,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 46.31,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 48.09,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 48.29,
+   "sfx": "impact",
+   "gain": 0.4
+  },
+  {
+   "t": 48.53,
+   "sfx": "data_tick",
+   "gain": 0.22
+  }
+ ],
+ "thumbnail": {
+  "y": 400,
+  "lines": [
+   {
+    "text": "BUSIER THAN",
+    "color": "white",
+    "size": 150
+   },
+   {
+    "text": "HORMUZ",
+    "color": "yellow",
+    "size": 170
+   }
+  ],
+  "at": 49.785000000000004
+ },
+ "patches": [
+  {
+   "file": "hires_0.jpg",
+   "lat0": -17.5,
+   "lat1": 16.0,
+   "lon0": 84.49451532014612,
+   "lon1": 118.50548467985388
+  }
+ ]
+}
