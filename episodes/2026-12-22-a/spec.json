@@ -1,0 +1,729 @@
+{
+  "id": "2026-12-22-a",
+  "title": "The canal that runs on rain",
+  "kind": "short",
+  "script": "[intrigued] Myth: the Panama Canal is a ditch of seawater joining two oceans. [short pause] Reality: it runs on rain. So why does a shortcut between oceans depend on the weather? [confident] First, the climb. Locks lift every ship about twenty-six metres, up to Gatun Lake. Second, the cost. An average crossing uses around two hundred million litres of fresh water, from lakes filled by rain. [serious] Now the problem. This November was the driest month in the canal's records. And El Nino is strengthening. [short pause] So from December twenty-seventh, the biggest locks cut the depth limit for ships by one foot. [building energy] Two oceans meet here. But a lake decides who passes.",
+  "markers": [
+    {
+      "name": "Gatun Locks",
+      "lat": 9.272,
+      "lon": -79.922,
+      "color": "yellow"
+    },
+    {
+      "name": "Miraflores Locks",
+      "lat": 9.016,
+      "lon": -79.594,
+      "color": "yellow"
+    },
+    {
+      "name": "Gatun Lake",
+      "lat": 9.17,
+      "lon": -79.83,
+      "color": "sky"
+    },
+    {
+      "name": "Alhajuela Lake",
+      "lat": 9.22,
+      "lon": -79.6,
+      "color": "sky"
+    }
+  ],
+  "beats": [
+    {
+      "cam": {
+        "lat": 6,
+        "lon": -80,
+        "alt": 4.6,
+        "drift": 2
+      },
+      "headline": [
+        {
+          "text": "Myth:",
+          "size": 88
+        },
+        {
+          "text": "a seawater ditch",
+          "size": 104,
+          "color": "yellow",
+          "say": "a ditch of seawater"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Panama Canal",
+          "lat": 9.1,
+          "lon": -79.7,
+          "size": 44,
+          "color": "white",
+          "say": "Panama Canal"
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              14,
+              -74
+            ],
+            [
+              11.5,
+              -78
+            ],
+            [
+              9.45,
+              -79.92
+            ],
+            [
+              9.27,
+              -79.92
+            ],
+            [
+              9.17,
+              -79.83
+            ],
+            [
+              9.1,
+              -79.68
+            ],
+            [
+              9.02,
+              -79.6
+            ],
+            [
+              8.85,
+              -79.52
+            ],
+            [
+              7,
+              -79.6
+            ],
+            [
+              5,
+              -82
+            ]
+          ],
+          "color": "orange",
+          "icon": "ship",
+          "dur": 2.2,
+          "say": "joining two oceans",
+          "hold": 1
+        }
+      ],
+      "shots": [
+        {
+          "say": "joining two oceans",
+          "cam": {
+            "lat": 8,
+            "lon": -80,
+            "alt": 3.3,
+            "drift": 1
+          }
+        }
+      ]
+    },
+    {
+      "say": "Reality: it runs on rain",
+      "cam": {
+        "lat": 11,
+        "lon": -79.7,
+        "alt": 1.75,
+        "tilt": 7
+      },
+      "fill": [
+        {
+          "id": "591",
+          "color": "sky",
+          "alpha": 0.22
+        }
+      ],
+      "flags": [
+        {
+          "code": "pa",
+          "lat": 8.4,
+          "lon": -81.2,
+          "size": 100
+        }
+      ],
+      "headline": [
+        {
+          "text": "Reality:",
+          "size": 88
+        },
+        {
+          "text": "It runs on rain.",
+          "size": 112,
+          "color": "sky",
+          "say": "runs on rain"
+        }
+      ],
+      "areas": [
+        {
+          "lat": 9.17,
+          "lon": -79.8,
+          "radius": 0.25,
+          "to": 0.6,
+          "color": "sky",
+          "alpha": 0.35,
+          "say": "runs on rain",
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "say": "So why does a shortcut",
+      "cam": {
+        "lat": 10,
+        "lon": -80,
+        "alt": 2.6,
+        "tilt": 5,
+        "drift": 1
+      },
+      "headline": [
+        {
+          "text": "Why does a shortcut",
+          "size": 88
+        },
+        {
+          "text": "depend on weather?",
+          "size": 100,
+          "color": "yellow",
+          "say": "depend on the weather"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Caribbean Sea",
+          "lat": 13.5,
+          "lon": -77,
+          "color": "sky",
+          "size": 42
+        },
+        {
+          "text": "Pacific Ocean",
+          "lat": 5.5,
+          "lon": -84,
+          "color": "sky",
+          "size": 42
+        }
+      ],
+      "shots": [
+        {
+          "say": "depend on the weather",
+          "cam": {
+            "lat": 10.5,
+            "lon": -79.5,
+            "alt": 2.1,
+            "tilt": 6
+          }
+        }
+      ]
+    },
+    {
+      "say": "First, the climb",
+      "cam": {
+        "lat": 9.8,
+        "lon": -79.85,
+        "alt": 1.25,
+        "tilt": 8
+      },
+      "dots": [
+        "Gatun Locks",
+        "Miraflores Locks",
+        "Gatun Lake"
+      ],
+      "focus": [
+        "Gatun Locks"
+      ],
+      "headline": [
+        {
+          "text": "Step one: the climb",
+          "size": 104
+        }
+      ],
+      "labels": [
+        {
+          "text": "Gatun Locks",
+          "marker": "Gatun Locks",
+          "dx": -30,
+          "dy": -10,
+          "align": "right",
+          "size": 40
+        },
+        {
+          "text": "Gatun Lake",
+          "marker": "Gatun Lake",
+          "dx": 30,
+          "dy": 30,
+          "align": "left",
+          "size": 40,
+          "color": "sky",
+          "say": "up to Gatun Lake"
+        }
+      ],
+      "props": [
+        {
+          "icon": "ship",
+          "lat": 9.45,
+          "lon": -79.92,
+          "to": {
+            "lat": 9.2,
+            "lon": -79.86
+          },
+          "dur": 2.5,
+          "color": "yellow",
+          "size": 36,
+          "say": "Locks lift every ship"
+        }
+      ],
+      "counter": {
+        "value": 26,
+        "prefix": "+",
+        "suffix": " m",
+        "label": "lift to Gatun Lake",
+        "say": "twenty-six metres",
+        "size": 150,
+        "color": "yellow",
+        "y": 470
+      },
+      "shots": [
+        {
+          "say": "up to Gatun Lake",
+          "cam": {
+            "lat": 9.7,
+            "lon": -79.8,
+            "alt": 1.22,
+            "tilt": 9
+          }
+        }
+      ]
+    },
+    {
+      "say": "Second, the cost",
+      "cam": {
+        "lat": 9.75,
+        "lon": -79.72,
+        "alt": 1.32,
+        "tilt": 7
+      },
+      "dots": [
+        "Alhajuela Lake"
+      ],
+      "focus": [
+        "Gatun Lake",
+        "Alhajuela Lake"
+      ],
+      "headline": [
+        {
+          "text": "Step two: the cost",
+          "size": 104
+        }
+      ],
+      "counter": {
+        "value": 200,
+        "prefix": "~",
+        "suffix": "m litres",
+        "label": "fresh water per crossing (average)",
+        "say": "two hundred million",
+        "size": 130,
+        "color": "sky",
+        "y": 470
+      },
+      "routes": [
+        {
+          "points": [
+            [
+              9.45,
+              -79.92
+            ],
+            [
+              9.27,
+              -79.92
+            ],
+            [
+              9.17,
+              -79.83
+            ],
+            [
+              9.1,
+              -79.68
+            ],
+            [
+              9.02,
+              -79.6
+            ],
+            [
+              8.85,
+              -79.52
+            ]
+          ],
+          "color": "sky",
+          "icon": "ship",
+          "dur": 2.0,
+          "say": "An average crossing"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Gatun Lake",
+          "marker": "Gatun Lake",
+          "dx": -30,
+          "dy": 30,
+          "align": "right",
+          "size": 38,
+          "color": "sky",
+          "say": "lakes filled by rain"
+        },
+        {
+          "text": "Alhajuela Lake",
+          "marker": "Alhajuela Lake",
+          "dx": 30,
+          "dy": -20,
+          "align": "left",
+          "size": 38,
+          "color": "sky",
+          "say": "lakes filled by rain"
+        }
+      ],
+      "shots": [
+        {
+          "say": "fresh water",
+          "cam": {
+            "lat": 9.7,
+            "lon": -79.7,
+            "alt": 1.22,
+            "tilt": 8
+          }
+        }
+      ]
+    },
+    {
+      "say": "Now the problem",
+      "cam": {
+        "lat": 10.4,
+        "lon": -79.8,
+        "alt": 1.7,
+        "tilt": 6
+      },
+      "headline": [
+        {
+          "text": "The problem:",
+          "size": 88
+        },
+        {
+          "text": "November 2026",
+          "size": 104,
+          "color": "yellow",
+          "say": "This November"
+        },
+        {
+          "text": "Driest month on record",
+          "size": 60,
+          "weight": 700,
+          "say": "the driest month"
+        }
+      ],
+      "areas": [
+        {
+          "lat": 9.17,
+          "lon": -79.8,
+          "radius": 0.6,
+          "to": 0.25,
+          "dur": 3,
+          "color": "sky",
+          "alpha": 0.4,
+          "say": "the driest month"
+        }
+      ],
+      "props": [
+        {
+          "icon": "warning",
+          "lat": 9.45,
+          "lon": -79.75,
+          "size": 34,
+          "color": "red",
+          "say": "the driest month"
+        }
+      ],
+      "shots": [
+        {
+          "say": "the driest month",
+          "cam": {
+            "lat": 10,
+            "lon": -79.8,
+            "alt": 1.4,
+            "tilt": 7
+          }
+        }
+      ]
+    },
+    {
+      "say": "And El Nino is strengthening",
+      "cam": {
+        "lat": -8,
+        "lon": -108,
+        "alt": 4.4,
+        "drift": -2
+      },
+      "headline": [
+        {
+          "text": "El Niño",
+          "size": 112,
+          "color": "orange"
+        },
+        {
+          "text": "is strengthening",
+          "size": 64,
+          "weight": 700
+        }
+      ],
+      "areas": [
+        {
+          "lat": 0,
+          "lon": -115,
+          "radius": 8,
+          "to": 16,
+          "dur": 3,
+          "color": "orange",
+          "alpha": 0.28,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "say": "So from December twenty-seventh",
+      "cam": {
+        "lat": 9.8,
+        "lon": -79.8,
+        "alt": 1.3,
+        "tilt": 7
+      },
+      "focus": [
+        "Gatun Locks",
+        "Miraflores Locks"
+      ],
+      "compare": {
+        "title": "Max ship depth from 27 Dec",
+        "rows": [
+          {
+            "label": "Before",
+            "value": 50,
+            "display": "50 ft",
+            "color": "sky"
+          },
+          {
+            "label": "Now",
+            "value": 49,
+            "display": "49 ft",
+            "color": "orange",
+            "say": "by one foot"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "say": "the biggest locks",
+          "cam": {
+            "lat": 9.6,
+            "lon": -79.75,
+            "alt": 1.24,
+            "tilt": 8
+          }
+        }
+      ]
+    },
+    {
+      "say": "Two oceans meet here",
+      "cam": {
+        "lat": 6,
+        "lon": -80,
+        "alt": 3.4,
+        "drift": 2
+      },
+      "headline": [
+        {
+          "text": "Two oceans meet here.",
+          "size": 92
+        }
+      ],
+      "labels": [
+        {
+          "text": "Atlantic side",
+          "lat": 14,
+          "lon": -76,
+          "color": "sky",
+          "size": 44
+        },
+        {
+          "text": "Pacific side",
+          "lat": 4,
+          "lon": -86,
+          "color": "sky",
+          "size": 44
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              14,
+              -74
+            ],
+            [
+              11.5,
+              -78
+            ],
+            [
+              9.45,
+              -79.92
+            ],
+            [
+              9.27,
+              -79.92
+            ],
+            [
+              9.17,
+              -79.83
+            ],
+            [
+              9.1,
+              -79.68
+            ],
+            [
+              9.02,
+              -79.6
+            ],
+            [
+              8.85,
+              -79.52
+            ],
+            [
+              7,
+              -79.6
+            ],
+            [
+              5,
+              -82
+            ]
+          ],
+          "color": "orange",
+          "icon": "ship",
+          "dur": 1.8,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "say": "But a lake decides",
+      "cam": {
+        "lat": 9.75,
+        "lon": -79.8,
+        "alt": 1.24,
+        "tilt": 8
+      },
+      "focus": [
+        "Gatun Lake"
+      ],
+      "dimOthers": true,
+      "headline": [
+        {
+          "text": "But a lake",
+          "size": 92
+        },
+        {
+          "text": "decides who passes.",
+          "size": 104,
+          "color": "red",
+          "say": "decides who passes"
+        }
+      ],
+      "areas": [
+        {
+          "lat": 9.17,
+          "lon": -79.8,
+          "radius": 0.25,
+          "color": "sky",
+          "alpha": 0.4
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "beat": 8,
+    "y": 400,
+    "lines": [
+      {
+        "text": "THE CANAL",
+        "color": "white",
+        "size": 150
+      },
+      {
+        "text": "RUNS ON RAIN",
+        "color": "yellow",
+        "size": 150
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Why the Panama Canal Depends on Rain",
+    "description": "The Panama Canal is not a sea-level ditch: locks lift every ship about 26 metres up to Gatun Lake, a reservoir filled by rain, and an average crossing uses around 200 million litres of fresh water. After the driest month in the canal's records and a strengthening El Niño, the Panama Canal Authority is cutting the maximum ship depth in its biggest (Neopanamax) locks from 50 to 49 feet from 27 December 2026.\n\nNotes: the water figure is a long-run average (about 52 million US gallons); the newer locks reuse about 60% of their water. Lines on the map are simplified.\n\nSources:\n- ICIS, 3 Dec 2026: https://www.icis.com/explore/resources/news/2026/12/03/11244524/panama-canal-to-lower-draft-limits-on-27-december-after-dryest-november-on-record/\n- Shipping Herald, 4 Dec 2026: https://www.shippingherald.com/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/\n- Shipping Telegraph, 7 Dec 2026: https://shippingtelegraph.com/shipping-reports/driest-november-forces-panama-canal-to-adjust-draft-el-nino-peaks/\n- Seatrade Maritime: https://seatrade-maritime.com/maritime-transportation/panama-canal-to-further-cut-neo-panamax-locks-draught\n- ASME, Panama Canal expansion: https://asme.org/topics-resources/content/panama-canal-expands-to-meet-demand\n- University of Florida, Panama Canal facts: https://www.uflib.ufl.edu/spec/pcm/InterestingFacts.pdf\n\nMap imagery: NASA Blue Marble / GIBS. Voice: AI-generated (ElevenLabs).\n\n#geopolitics #panamacanal #shipping",
+    "tags": [
+      "Panama Canal",
+      "Panama Canal drought",
+      "Gatun Lake",
+      "Panama Canal locks",
+      "Panama Canal draft restriction",
+      "Neopanamax locks",
+      "El Nino 2026",
+      "shipping routes",
+      "global trade",
+      "how the Panama Canal works",
+      "geography explained",
+      "geopolitics"
+    ]
+  },
+  "instagram": {
+    "caption": "The Panama Canal isn't a seawater ditch. It runs on rain, and the rain is running short.\n\n#panamacanal #geography #shipping #maps #geopolitics #elnino",
+    "cover_ms": 2200
+  },
+  "facts": [
+    {
+      "claim": "Gatun Lake's normal surface level is 85 feet (about 26 m) above sea level; locks lift ships 85 feet",
+      "value": "26, 85",
+      "source": "https://www.uflib.ufl.edu/spec/pcm/InterestingFacts.pdf",
+      "source2": "https://asme.org/topics-resources/content/panama-canal-expands-to-meet-demand"
+    },
+    {
+      "claim": "Each transit uses an average of 52 million gallons (about 200 million litres) of fresh water; new locks reuse 60%",
+      "value": "200, 52, 60",
+      "source": "https://asme.org/topics-resources/content/panama-canal-expands-to-meet-demand",
+      "source2": "https://www.uflib.ufl.edu/spec/pcm/InterestingFacts.pdf"
+    },
+    {
+      "claim": "November 2026 was the driest month in the Panama Canal's hydrological record",
+      "value": "2026",
+      "source": "https://www.shippingherald.com/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/",
+      "source2": "https://shippingtelegraph.com/shipping-reports/driest-november-forces-panama-canal-to-adjust-draft-el-nino-peaks/"
+    },
+    {
+      "claim": "Neopanamax maximum draft cut from 50 ft to 49 ft (14.94 m) effective 27 December 2026",
+      "value": "50, 49, 27, 1",
+      "source": "https://www.icis.com/explore/resources/news/2026/12/03/11244524/panama-canal-to-lower-draft-limits-on-27-december-after-dryest-november-on-record/",
+      "source2": "https://seatrade-maritime.com/maritime-transportation/panama-canal-to-further-cut-neo-panamax-locks-draught"
+    },
+    {
+      "claim": "A strengthening El Niño is expected to peak in December or January",
+      "value": "",
+      "source": "https://shippingtelegraph.com/shipping-reports/driest-november-forces-panama-canal-to-adjust-draft-el-nino-peaks/",
+      "source2": "https://www.icis.com/explore/resources/news/2026/12/03/11244524/panama-canal-to-lower-draft-limits-on-27-december-after-dryest-november-on-record/"
+    }
+  ],
+  "sources": [
+    "https://www.icis.com/explore/resources/news/2026/12/03/11244524/panama-canal-to-lower-draft-limits-on-27-december-after-dryest-november-on-record/",
+    "https://www.shippingherald.com/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/",
+    "https://shippingtelegraph.com/shipping-reports/driest-november-forces-panama-canal-to-adjust-draft-el-nino-peaks/",
+    "https://seatrade-maritime.com/maritime-transportation/panama-canal-to-further-cut-neo-panamax-locks-draught",
+    "https://asme.org/topics-resources/content/panama-canal-expands-to-meet-demand",
+    "https://www.uflib.ufl.edu/spec/pcm/InterestingFacts.pdf"
+  ]
+}

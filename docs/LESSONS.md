@@ -7,3 +7,7 @@
 - Don't switch between places in under 2 s; show several flags on one wide globe instead.
 - Thumbnail words must be true by themselves (not "0 in the U.S."), over the most striking scene.
 - Give estimates and disputed figures in the description ("estimate", "as reported by …").
+- Small subjects (a canal, a narrow strait) need `alt` 1.22–1.3 (1.22 is the minimum) with `lat` about 0.5° north of the subject.
+- A `compare` panel clashes with a headline in the same beat: drop the headline and put the date or context in the compare title.
+- Keep accented letters (ñ, é) out of the script and `say` phrases; the phrase matcher drops them. Use them only in on-screen text.
+- Preview locally before pushing: fake alignment + `timeline.py` + `render.mjs --fps 1 --ss 0.5` (needs three and playwright-core in vendor/node_modules).
