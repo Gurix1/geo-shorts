@@ -1,0 +1,2435 @@
+{
+ "id": "2026-12-22-long",
+ "kind": "long",
+ "title": "The pipes around Hormuz",
+ "script": "[serious] In June twenty twenty-five, the U.S. Energy Information Administration published a short note about one narrow stretch of sea. [short pause] Buried in it was a detail that now explains a lot. It listed the pipelines that can carry oil around the Strait of Hormuz. Only two countries had ones that really worked: Saudi Arabia, and the United Arab Emirates. A third, in Iran, had barely been used. [intrigued] So what happens to everyone else when the strait closes? Let's follow the pipes and find out. First, the gate itself. At its narrowest point, the strait is about thirty-nine kilometres wide. And the shipping lanes inside it are narrower still. Just two miles for ships going in, and two miles for ships coming out. In twenty twenty-four, around twenty million barrels of oil passed through here every day. That's roughly a fifth of all the oil the world uses. About a fifth of the world's trade in liquefied natural gas came this way too, mostly from Qatar. [serious] Then, at the end of February twenty twenty-six, the United States and Israel launched an air war against Iran. Since then, Iran has largely blocked the strait, and traffic has never fully come back. In December alone, more ships were struck inside the strait, including a tanker and a bulk carrier that caught fire. So if you sell oil from the Gulf, everything comes down to one question. [short pause] Do you have a way around? Saudi Arabia does. Let's look closer. This line starts at Abqaiq, near the Gulf coast, and runs about twelve hundred kilometres across the desert to Yanbu, on the Red Sea. It's called the East-West pipeline. And it isn't new. It was built in the nineteen eighties, during the war between Iran and Iraq. Decades later, it became Saudi Arabia's lifeline. For years, it was rated at around five million barrels a day. Then, in March twenty twenty-six, Saudi Arabia converted extra lines to carry crude, and pushed its capacity to seven million. By late March, Bloomberg reported that crude exports from Yanbu had reached about five million barrels a day. [confident] That sounds huge. But before the war, nearly fifteen million barrels of crude passed through Hormuz every day. So even Saudi Arabia's back door only partly replaces the front one. The Emirates found a different trick. Look at where its oil fields are. Now look at Fujairah. Fujairah sits on the Gulf of Oman, outside the strait. In twenty twelve, the UAE opened a pipeline of about three hundred and eighty kilometres, from Habshan to Fujairah. It's rated at one and a half million barrels a day, and it has been pushed to about one point eight. According to Reuters, that's roughly half of what the country produced before the war. So in May, the government ordered a second pipeline to be fast-tracked. The goal is to double export capacity through Fujairah, by twenty twenty-seven. Now let's look at everyone else. Start with Qatar. Qatar has around a fifth of the world's capacity to make liquefied natural gas. Its export terminal, Ras Laffan, sits inside the Gulf. And for that gas, there is no pipeline and no other route out. The cargoes have to sail through Hormuz. In the first six months of the war, Qatar shipped eighteen cargoes. A year earlier, over the same months, it shipped more than five hundred. Iraq is in a similar position. Before the war, about ninety-seven percent of its oil exports came from fields around Basra and left through the strait. In February, Iraq exported more than three million barrels a day. By April, it was about a hundred and thirty thousand. Iraq does have a route north, to Ceyhan in Turkey, and it has been trying to revive it. But before the war, that northern route carried only about three to five percent of its exports. And Kuwait and Bahrain have no comparable pipeline at all. Analysts at CSIS describe them as far more constrained. But here's the part we didn't expect. The back doors have their own locks. Oil loaded at Yanbu and heading to Asia still has to sail south, through another narrow strait. Bab el-Mandeb, at the bottom of the Red Sea. In July, Yemen's Houthi movement declared a blockade on Saudi shipping. Other ships still pass. Britain's maritime trade agency says the threat appears aimed at Saudi-linked vessels. And in December, a Houthi spokesman urged shipping companies to pull their ships out of Saudi ports on the Red Sea. [serious] Fujairah isn't completely out of reach either. In December, a tanker was also hit off Sohar, on the same Gulf of Oman coast. So, why can only two countries get around Hormuz at scale? Partly geography. Saudi Arabia has a second coastline, and the Emirates have a corner that reaches past the strait. And partly foresight. Both built their pipes long before this war. Even so, the International Energy Agency estimated that pipelines could redirect only three and a half to five and a half million barrels a day. Against around twenty million that used to sail through. [building energy] The pipes are a safety valve, not a replacement. And that's why the Gulf is now racing to build more of them. Watch this space.",
+ "markers": [
+  {
+   "name": "Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "color": "red"
+  },
+  {
+   "name": "Abqaiq",
+   "lat": 25.94,
+   "lon": 49.68,
+   "color": "yellow"
+  },
+  {
+   "name": "Yanbu",
+   "lat": 24.09,
+   "lon": 38.06,
+   "color": "yellow"
+  },
+  {
+   "name": "Habshan",
+   "lat": 23.83,
+   "lon": 53.65,
+   "color": "yellow"
+  },
+  {
+   "name": "Fujairah",
+   "lat": 25.12,
+   "lon": 56.36,
+   "color": "yellow"
+  },
+  {
+   "name": "Jask",
+   "lat": 25.64,
+   "lon": 57.77,
+   "color": "white"
+  },
+  {
+   "name": "Ras Laffan",
+   "lat": 25.91,
+   "lon": 51.55,
+   "color": "sky"
+  },
+  {
+   "name": "Basra",
+   "lat": 30.51,
+   "lon": 47.81,
+   "color": "sky"
+  },
+  {
+   "name": "Kirkuk",
+   "lat": 35.47,
+   "lon": 44.39,
+   "color": "white"
+  },
+  {
+   "name": "Ceyhan",
+   "lat": 36.88,
+   "lon": 35.93,
+   "color": "white"
+  },
+  {
+   "name": "Kuwait",
+   "lat": 29.37,
+   "lon": 47.98,
+   "color": "sky"
+  },
+  {
+   "name": "Bahrain",
+   "lat": 26.07,
+   "lon": 50.55,
+   "color": "sky"
+  },
+  {
+   "name": "Bab el-Mandeb",
+   "lat": 12.6,
+   "lon": 43.35,
+   "color": "red"
+  },
+  {
+   "name": "Sohar",
+   "lat": 24.36,
+   "lon": 56.73,
+   "color": "red"
+  }
+ ],
+ "beats": [
+  {
+   "chapter": "Cold open",
+   "cam": {
+    "lat": 24,
+    "lon": 52,
+    "alt": 4.6,
+    "tilt": 0,
+    "drift": 2
+   },
+   "card": {
+    "kicker": "U.S. Energy Information Administration",
+    "text": "June 2025: a short note",
+    "sub": "about one narrow stretch of sea",
+    "source": "eia.gov"
+   }
+  },
+  {
+   "say": "Buried in it was",
+   "cam": {
+    "lat": 28,
+    "lon": 54,
+    "alt": 3.0,
+    "tilt": 6
+   },
+   "dots": [
+    "Hormuz"
+   ],
+   "focus": [
+    "Hormuz"
+   ],
+   "headline": [
+    {
+     "text": "One detail",
+     "size": 104
+    },
+    {
+     "text": "explains a lot",
+     "size": 60,
+     "weight": 700,
+     "color": "yellow",
+     "say": "now explains a lot"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Strait of Hormuz",
+     "marker": "Hormuz",
+     "dx": 30,
+     "dy": -30,
+     "align": "left",
+     "size": 42
+    }
+   ]
+  },
+  {
+   "say": "It listed the pipelines",
+   "cam": {
+    "lat": 25.5,
+    "lon": 47.5,
+    "alt": 2.15,
+    "tilt": 5
+   },
+   "dots": [
+    "Abqaiq",
+    "Yanbu",
+    "Habshan",
+    "Fujairah"
+   ],
+   "headline": [
+    {
+     "text": "Ways around Hormuz?",
+     "size": 92
+    }
+   ],
+   "fill": [
+    {
+     "id": "682",
+     "color": "yellow",
+     "alpha": 0.22,
+     "say": "Saudi Arabia"
+    },
+    {
+     "id": "784",
+     "color": "yellow",
+     "alpha": 0.3,
+     "say": "United Arab Emirates"
+    }
+   ],
+   "flags": [
+    {
+     "code": "sa",
+     "lat": 23.5,
+     "lon": 45,
+     "size": 90,
+     "say": "Saudi Arabia"
+    },
+    {
+     "code": "ae",
+     "lat": 23.3,
+     "lon": 54.3,
+     "size": 80,
+     "say": "United Arab Emirates"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       25.94,
+       49.68
+      ],
+      [
+       25.6,
+       48.2
+      ],
+      [
+       25.1,
+       46.6
+      ],
+      [
+       24.8,
+       44.6
+      ],
+      [
+       24.5,
+       42.4
+      ],
+      [
+       24.3,
+       40.2
+      ],
+      [
+       24.09,
+       38.06
+      ]
+     ],
+     "color": "yellow",
+     "dur": 2,
+     "hold": 1,
+     "say": "Saudi Arabia"
+    },
+    {
+     "points": [
+      [
+       23.83,
+       53.65
+      ],
+      [
+       24.1,
+       54.4
+      ],
+      [
+       24.45,
+       55.2
+      ],
+      [
+       24.85,
+       55.9
+      ],
+      [
+       25.12,
+       56.36
+      ]
+     ],
+     "color": "yellow",
+     "dur": 1.5,
+     "hold": 1,
+     "say": "United Arab Emirates"
+    }
+   ]
+  },
+  {
+   "say": "A third, in Iran",
+   "cam": {
+    "lat": 26.5,
+    "lon": 55,
+    "alt": 2.5,
+    "tilt": 6
+   },
+   "dots": [
+    "Jask"
+   ],
+   "labels": [
+    {
+     "text": "Jask",
+     "marker": "Jask",
+     "dx": 30,
+     "dy": 10,
+     "align": "left",
+     "size": 40
+    }
+   ],
+   "headline": [
+    {
+     "text": "A third, in Iran",
+     "size": 96,
+     "flag": "ir"
+    },
+    {
+     "text": "barely used",
+     "size": 60,
+     "weight": 700,
+     "color": "yellow",
+     "say": "barely been used"
+    }
+   ]
+  },
+  {
+   "say": "So what happens to everyone else",
+   "cam": {
+    "lat": 27,
+    "lon": 51,
+    "alt": 3.2,
+    "tilt": 4,
+    "drift": 1
+   },
+   "dots": [
+    "Ras Laffan",
+    "Basra",
+    "Kuwait",
+    "Bahrain"
+   ],
+   "headline": [
+    {
+     "text": "What about",
+     "size": 80
+    },
+    {
+     "text": "everyone else?",
+     "size": 110,
+     "color": "yellow",
+     "say": "everyone else"
+    }
+   ],
+   "shots": [
+    {
+     "say": "follow the pipes",
+     "cam": {
+      "lat": 26,
+      "lon": 50,
+      "alt": 2.6,
+      "tilt": 6
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "The gate",
+   "say": "First, the gate itself",
+   "cam": {
+    "lat": 26,
+    "lon": 56,
+    "alt": 4.0,
+    "tilt": 0
+   },
+   "card": {
+    "kicker": "Part 1",
+    "text": "The gate",
+    "sub": "the Strait of Hormuz"
+   }
+  },
+  {
+   "say": "At its narrowest point",
+   "cam": {
+    "lat": 27.0,
+    "lon": 56.4,
+    "alt": 1.3,
+    "tilt": 7
+   },
+   "focus": [
+    "Hormuz"
+   ],
+   "headline": [
+    {
+     "text": "~39 km",
+     "size": 116,
+     "color": "yellow",
+     "say": "thirty-nine kilometres"
+    },
+    {
+     "text": "at its narrowest",
+     "size": 58,
+     "weight": 700
+    }
+   ],
+   "labels": [
+    {
+     "text": "Iran",
+     "lat": 27.4,
+     "lon": 56.9,
+     "size": 38,
+     "color": "white"
+    },
+    {
+     "text": "Oman",
+     "lat": 26.1,
+     "lon": 56.15,
+     "size": 38,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "say": "And the shipping lanes",
+   "cam": {
+    "lat": 27.0,
+    "lon": 56.6,
+    "alt": 1.26,
+    "tilt": 8
+   },
+   "headline": [
+    {
+     "text": "Two lanes",
+     "size": 104
+    },
+    {
+     "text": "2 miles in, 2 miles out",
+     "size": 58,
+     "weight": 700,
+     "color": "yellow",
+     "say": "two miles for ships going in"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       26.85,
+       55.4
+      ],
+      [
+       26.62,
+       56.15
+      ],
+      [
+       26.5,
+       56.6
+      ],
+      [
+       26.0,
+       57.0
+      ]
+     ],
+     "color": "sky",
+     "icon": "tanker",
+     "dur": 2,
+     "say": "ships going in"
+    },
+    {
+     "points": [
+      [
+       25.95,
+       56.85
+      ],
+      [
+       26.4,
+       56.45
+      ],
+      [
+       26.5,
+       56.05
+      ],
+      [
+       26.7,
+       55.3
+      ]
+     ],
+     "color": "orange",
+     "icon": "tanker",
+     "dur": 2,
+     "say": "ships coming out"
+    }
+   ]
+  },
+  {
+   "say": "In twenty twenty-four, around",
+   "cam": {
+    "lat": 24,
+    "lon": 58,
+    "alt": 3.6,
+    "tilt": 3
+   },
+   "counter": {
+    "value": 20,
+    "suffix": "m",
+    "label": "barrels of oil a day (2024)",
+    "say": "twenty million barrels",
+    "size": 150
+   },
+   "routes": [
+    {
+     "points": [
+      [
+       26.9,
+       50.6
+      ],
+      [
+       27.0,
+       52.3
+      ],
+      [
+       26.6,
+       54.5
+      ],
+      [
+       26.35,
+       55.6
+      ],
+      [
+       26.5,
+       56.4
+      ],
+      [
+       26.0,
+       57.0
+      ],
+      [
+       25.2,
+       57.8
+      ],
+      [
+       24.3,
+       59.0
+      ]
+     ],
+     "color": "yellow",
+     "icon": "tanker",
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "say": "That's roughly a fifth",
+   "cam": {
+    "lat": 24,
+    "lon": 60,
+    "alt": 4.0,
+    "tilt": 0
+   },
+   "chart": {
+    "type": "bar",
+    "title": "Share passing Hormuz (2024)",
+    "unit": "%",
+    "points": [
+     [
+      "World oil use",
+      20,
+      "~20%"
+     ],
+     [
+      "World LNG trade",
+      20,
+      "~20%"
+     ]
+    ],
+    "suffix": "%",
+    "color": "yellow",
+    "highlight": 0,
+    "source": "https://www.eia.gov/todayinenergy/detail.php?id=65504",
+    "dur": 2.2
+   }
+  },
+  {
+   "say": "About a fifth of the world's trade",
+   "cam": {
+    "lat": 26.5,
+    "lon": 53.5,
+    "alt": 2.3,
+    "tilt": 6
+   },
+   "dots": [
+    "Ras Laffan"
+   ],
+   "focus": [
+    "Ras Laffan"
+   ],
+   "flags": [
+    {
+     "code": "qa",
+     "marker": "Ras Laffan",
+     "size": 80,
+     "dy": -20,
+     "say": "mostly from Qatar"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       26.1,
+       51.75
+      ],
+      [
+       26.6,
+       53.3
+      ],
+      [
+       26.5,
+       55.2
+      ],
+      [
+       26.4,
+       56.1
+      ],
+      [
+       26.45,
+       56.5
+      ],
+      [
+       25.9,
+       57.1
+      ],
+      [
+       25.0,
+       58.0
+      ]
+     ],
+     "color": "sky",
+     "icon": "gas",
+     "dur": 2.2,
+     "say": "liquefied natural gas"
+    }
+   ],
+   "headline": [
+    {
+     "text": "LNG too",
+     "size": 100
+    },
+    {
+     "text": "mostly from Qatar",
+     "size": 58,
+     "weight": 700,
+     "color": "sky",
+     "say": "mostly from Qatar"
+    }
+   ]
+  },
+  {
+   "say": "Then, at the end of February",
+   "cam": {
+    "lat": 27,
+    "lon": 54,
+    "alt": 3.4,
+    "tilt": 2
+   },
+   "timeline": {
+    "title": "2026",
+    "events": [
+     {
+      "year": "28 Feb",
+      "text": "U.S. and Israel launch air war on Iran",
+      "say": "launched an air war"
+     },
+     {
+      "year": "Mar",
+      "text": "Strait largely blocked",
+      "say": "largely blocked the strait"
+     },
+     {
+      "year": "Dec",
+      "text": "Ships still being struck",
+      "say": "never fully come back"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In December alone",
+   "cam": {
+    "lat": 27.1,
+    "lon": 56.3,
+    "alt": 1.4,
+    "tilt": 8
+   },
+   "props": [
+    {
+     "icon": "warning",
+     "lat": 26.6,
+     "lon": 56.5,
+     "say": "including a tanker",
+     "label": "tanker hit"
+    },
+    {
+     "icon": "warning",
+     "lat": 26.35,
+     "lon": 56.15,
+     "say": "a bulk carrier",
+     "label": "bulk carrier hit"
+    }
+   ],
+   "headline": [
+    {
+     "text": "December 2026",
+     "size": 96
+    },
+    {
+     "text": "ships struck again",
+     "size": 58,
+     "weight": 700,
+     "color": "yellow",
+     "say": "more ships were struck"
+    }
+   ]
+  },
+  {
+   "say": "So if you sell oil",
+   "cam": {
+    "lat": 25.5,
+    "lon": 52,
+    "alt": 3.3,
+    "tilt": 3,
+    "drift": 1
+   },
+   "dots": "all",
+   "dimOthers": true,
+   "headline": [
+    {
+     "text": "One question:",
+     "size": 80
+    },
+    {
+     "text": "Is there a way around?",
+     "size": 100,
+     "color": "yellow",
+     "say": "Do you have a way around"
+    }
+   ]
+  },
+  {
+   "chapter": "Saudi Arabia's back door",
+   "say": "Saudi Arabia does",
+   "cam": {
+    "lat": 24,
+    "lon": 44,
+    "alt": 3.6,
+    "tilt": 0
+   },
+   "card": {
+    "kicker": "Part 2",
+    "text": "Saudi Arabia's back door",
+    "sub": "the East-West pipeline"
+   }
+  },
+  {
+   "say": "This line starts at Abqaiq",
+   "cam": {
+    "lat": 26.5,
+    "lon": 44,
+    "alt": 2.6,
+    "tilt": 5
+   },
+   "focus": [
+    "Abqaiq",
+    "Yanbu"
+   ],
+   "fill": [
+    {
+     "id": "682",
+     "color": "yellow",
+     "alpha": 0.15
+    }
+   ],
+   "labels": [
+    {
+     "text": "Abqaiq",
+     "marker": "Abqaiq",
+     "dx": 26,
+     "dy": 24,
+     "align": "left",
+     "size": 40,
+     "say": "Abqaiq"
+    },
+    {
+     "text": "Yanbu",
+     "marker": "Yanbu",
+     "dx": -26,
+     "dy": 24,
+     "align": "right",
+     "size": 40,
+     "say": "Yanbu"
+    },
+    {
+     "text": "Red Sea",
+     "lat": 21.5,
+     "lon": 38.2,
+     "color": "sky",
+     "size": 38,
+     "say": "Red Sea"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       25.94,
+       49.68
+      ],
+      [
+       25.6,
+       48.2
+      ],
+      [
+       25.1,
+       46.6
+      ],
+      [
+       24.8,
+       44.6
+      ],
+      [
+       24.5,
+       42.4
+      ],
+      [
+       24.3,
+       40.2
+      ],
+      [
+       24.09,
+       38.06
+      ]
+     ],
+     "color": "yellow",
+     "icon": "barrel",
+     "dur": 2.5,
+     "hold": 1,
+     "say": "runs about twelve hundred"
+    }
+   ],
+   "headline": [
+    {
+     "text": "~1,200 km",
+     "size": 110,
+     "color": "yellow",
+     "say": "twelve hundred kilometres"
+    },
+    {
+     "text": "Gulf to Red Sea",
+     "size": 58,
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "say": "It's called the East-West pipeline",
+   "cam": {
+    "lat": 25.8,
+    "lon": 44,
+    "alt": 2.3,
+    "tilt": 7
+   },
+   "headline": [
+    {
+     "text": "East-West pipeline",
+     "size": 96
+    },
+    {
+     "text": "and it isn't new",
+     "size": 58,
+     "weight": 700,
+     "color": "yellow",
+     "say": "it isn't new"
+    }
+   ]
+  },
+  {
+   "say": "It was built in the nineteen eighties",
+   "cam": {
+    "lat": 26,
+    "lon": 46,
+    "alt": 3.0,
+    "tilt": 4
+   },
+   "timeline": {
+    "title": "East-West pipeline",
+    "events": [
+     {
+      "year": "1980s",
+      "text": "Built during the Iran-Iraq war",
+      "say": "built in the nineteen eighties"
+     },
+     {
+      "year": "2026",
+      "text": "Saudi Arabia's lifeline",
+      "say": "became Saudi Arabia's lifeline"
+     }
+    ]
+   }
+  },
+  {
+   "say": "For years, it was rated",
+   "cam": {
+    "lat": 25,
+    "lon": 44,
+    "alt": 3.2,
+    "tilt": 3
+   },
+   "chart": {
+    "type": "bar",
+    "title": "East-West pipeline capacity",
+    "unit": "million barrels/day",
+    "points": [
+     [
+      "For years",
+      5,
+      "~5m"
+     ],
+     [
+      "March 2026",
+      7,
+      "7m"
+     ]
+    ],
+    "suffix": "m",
+    "color": "yellow",
+    "highlight": 1,
+    "source": "https://en.wikipedia.org/wiki/East%E2%80%93West_Crude_Oil_Pipeline",
+    "dur": 2.4
+   },
+   "shots": [
+    {
+     "say": "pushed its capacity",
+     "cam": {
+      "lat": 24.6,
+      "lon": 43,
+      "alt": 3.0,
+      "tilt": 4
+     }
+    }
+   ]
+  },
+  {
+   "say": "By late March, Bloomberg reported",
+   "cam": {
+    "lat": 25.5,
+    "lon": 39.0,
+    "alt": 1.6,
+    "tilt": 8
+   },
+   "focus": [
+    "Yanbu"
+   ],
+   "props": [
+    {
+     "icon": "tanker",
+     "lat": 23.9,
+     "lon": 37.9,
+     "to": {
+      "lat": 21.0,
+      "lon": 38.7
+     },
+     "dur": 4,
+     "label": "~5m barrels/day",
+     "say": "crude exports from Yanbu",
+     "color": "yellow"
+    }
+   ],
+   "headline": [
+    {
+     "text": "Yanbu",
+     "size": 104
+    },
+    {
+     "text": "~5m barrels a day out",
+     "size": 58,
+     "weight": 700,
+     "color": "yellow",
+     "say": "about five million barrels"
+    }
+   ]
+  },
+  {
+   "say": "That sounds huge",
+   "cam": {
+    "lat": 25,
+    "lon": 48,
+    "alt": 3.4,
+    "tilt": 0
+   },
+   "compare": {
+    "title": "Crude per day, million barrels",
+    "rows": [
+     {
+      "label": "Hormuz before the war",
+      "value": 15,
+      "display": "~15m",
+      "color": "red",
+      "say": "nearly fifteen million"
+     },
+     {
+      "label": "Yanbu, March 2026",
+      "value": 5,
+      "display": "~5m",
+      "color": "yellow",
+      "flag": "sa"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So even Saudi Arabia's back door",
+   "cam": {
+    "lat": 25.5,
+    "lon": 46,
+    "alt": 2.8,
+    "tilt": 5
+   },
+   "routes": [
+    {
+     "points": [
+      [
+       25.94,
+       49.68
+      ],
+      [
+       25.6,
+       48.2
+      ],
+      [
+       25.1,
+       46.6
+      ],
+      [
+       24.8,
+       44.6
+      ],
+      [
+       24.5,
+       42.4
+      ],
+      [
+       24.3,
+       40.2
+      ],
+      [
+       24.09,
+       38.06
+      ]
+     ],
+     "color": "yellow",
+     "dur": 1.5
+    }
+   ],
+   "headline": [
+    {
+     "text": "A back door",
+     "size": 100,
+     "color": "yellow"
+    },
+    {
+     "text": "only partly replaces the front",
+     "size": 56,
+     "weight": 700,
+     "say": "only partly replaces"
+    }
+   ]
+  },
+  {
+   "chapter": "The Emirates' shortcut",
+   "say": "The Emirates found a different trick",
+   "cam": {
+    "lat": 24.6,
+    "lon": 55,
+    "alt": 3.6,
+    "tilt": 0
+   },
+   "card": {
+    "kicker": "Part 3",
+    "text": "The Emirates' shortcut",
+    "sub": "a pipeline to the other coast"
+   }
+  },
+  {
+   "say": "Look at where its oil fields are",
+   "cam": {
+    "lat": 25.3,
+    "lon": 55.0,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "focus": [
+    "Habshan"
+   ],
+   "fill": [
+    {
+     "id": "784",
+     "color": "yellow",
+     "alpha": 0.25
+    }
+   ],
+   "labels": [
+    {
+     "text": "Habshan",
+     "marker": "Habshan",
+     "dx": -24,
+     "dy": 26,
+     "align": "right",
+     "size": 40
+    }
+   ],
+   "shots": [
+    {
+     "say": "Now look at Fujairah",
+     "cam": {
+      "lat": 25.6,
+      "lon": 56.1,
+      "alt": 1.4,
+      "tilt": 8
+     }
+    }
+   ]
+  },
+  {
+   "say": "Fujairah sits on the Gulf of Oman",
+   "cam": {
+    "lat": 25.8,
+    "lon": 56.4,
+    "alt": 1.35,
+    "tilt": 8
+   },
+   "focus": [
+    "Fujairah",
+    "Hormuz"
+   ],
+   "labels": [
+    {
+     "text": "Fujairah",
+     "marker": "Fujairah",
+     "dx": 26,
+     "dy": 20,
+     "align": "left",
+     "size": 42
+    },
+    {
+     "text": "Gulf of Oman",
+     "lat": 24.3,
+     "lon": 58.4,
+     "color": "sky",
+     "size": 38,
+     "say": "Gulf of Oman"
+    }
+   ],
+   "headline": [
+    {
+     "text": "Outside the strait",
+     "size": 96,
+     "color": "yellow",
+     "say": "outside the strait"
+    }
+   ]
+  },
+  {
+   "say": "In twenty twelve, the UAE opened",
+   "cam": {
+    "lat": 25.0,
+    "lon": 55.2,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "routes": [
+    {
+     "points": [
+      [
+       23.83,
+       53.65
+      ],
+      [
+       24.1,
+       54.4
+      ],
+      [
+       24.45,
+       55.2
+      ],
+      [
+       24.85,
+       55.9
+      ],
+      [
+       25.12,
+       56.36
+      ]
+     ],
+     "color": "yellow",
+     "icon": "barrel",
+     "dur": 2,
+     "hold": 1,
+     "say": "from Habshan to Fujairah"
+    }
+   ],
+   "headline": [
+    {
+     "text": "Opened 2012",
+     "size": 96
+    },
+    {
+     "text": "~380 km pipeline",
+     "size": 58,
+     "weight": 700,
+     "color": "yellow",
+     "say": "three hundred and eighty"
+    }
+   ]
+  },
+  {
+   "say": "It's rated at one and a half",
+   "cam": {
+    "lat": 25.2,
+    "lon": 55.6,
+    "alt": 1.8,
+    "tilt": 6
+   },
+   "counter": {
+    "value": 1.8,
+    "prefix": "~",
+    "suffix": "m",
+    "label": "barrels a day (rated 1.5m)",
+    "say": "one point eight",
+    "size": 140
+   }
+  },
+  {
+   "say": "According to Reuters",
+   "cam": {
+    "lat": 24.8,
+    "lon": 55,
+    "alt": 2.2,
+    "tilt": 5
+   },
+   "headline": [
+    {
+     "text": "About half",
+     "size": 104,
+     "color": "yellow",
+     "say": "roughly half"
+    },
+    {
+     "text": "of pre-war output (Reuters)",
+     "size": 56,
+     "weight": 700
+    }
+   ],
+   "flags": [
+    {
+     "code": "ae",
+     "lat": 23.8,
+     "lon": 54.2,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "say": "So in May, the government ordered",
+   "cam": {
+    "lat": 25.1,
+    "lon": 55.4,
+    "alt": 1.7,
+    "tilt": 7
+   },
+   "routes": [
+    {
+     "points": [
+      [
+       23.6,
+       53.4
+      ],
+      [
+       23.95,
+       54.3
+      ],
+      [
+       24.35,
+       55.1
+      ],
+      [
+       24.8,
+       55.85
+      ],
+      [
+       25.05,
+       56.3
+      ]
+     ],
+     "color": "orange",
+     "dashed": true,
+     "dur": 2,
+     "say": "a second pipeline"
+    }
+   ],
+   "headline": [
+    {
+     "text": "Pipeline #2",
+     "size": 100
+    },
+    {
+     "text": "double capacity by 2027",
+     "size": 58,
+     "weight": 700,
+     "color": "yellow",
+     "say": "double export capacity"
+    }
+   ]
+  },
+  {
+   "chapter": "The ones left inside",
+   "say": "Now let's look at everyone else",
+   "cam": {
+    "lat": 27.5,
+    "lon": 50,
+    "alt": 3.6,
+    "tilt": 0
+   },
+   "card": {
+    "kicker": "Part 4",
+    "text": "The ones left inside",
+    "sub": "Qatar, Iraq, Kuwait, Bahrain"
+   }
+  },
+  {
+   "say": "Qatar has around a fifth",
+   "cam": {
+    "lat": 26.9,
+    "lon": 51.6,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "focus": [
+    "Ras Laffan"
+   ],
+   "fill": [
+    {
+     "id": "634",
+     "color": "sky",
+     "alpha": 0.3
+    }
+   ],
+   "flags": [
+    {
+     "code": "qa",
+     "lat": 25.0,
+     "lon": 51.2,
+     "size": 80
+    }
+   ],
+   "labels": [
+    {
+     "text": "Ras Laffan",
+     "marker": "Ras Laffan",
+     "dx": 26,
+     "dy": -18,
+     "align": "left",
+     "size": 40,
+     "say": "Ras Laffan"
+    }
+   ],
+   "headline": [
+    {
+     "text": "~1/5 of world LNG capacity",
+     "size": 70,
+     "color": "sky",
+     "say": "around a fifth"
+    }
+   ]
+  },
+  {
+   "say": "And for that gas",
+   "cam": {
+    "lat": 26.8,
+    "lon": 54,
+    "alt": 2.2,
+    "tilt": 6
+   },
+   "routes": [
+    {
+     "points": [
+      [
+       26.1,
+       51.75
+      ],
+      [
+       26.6,
+       53.3
+      ],
+      [
+       26.5,
+       55.2
+      ],
+      [
+       26.4,
+       56.1
+      ],
+      [
+       26.45,
+       56.5
+      ],
+      [
+       25.9,
+       57.1
+      ],
+      [
+       25.0,
+       58.0
+      ]
+     ],
+     "color": "sky",
+     "icon": "gas",
+     "dur": 2.4,
+     "say": "The cargoes have to sail"
+    }
+   ],
+   "headline": [
+    {
+     "text": "No pipeline.",
+     "size": 100
+    },
+    {
+     "text": "No other route.",
+     "size": 100,
+     "color": "yellow",
+     "say": "no other route out"
+    }
+   ]
+  },
+  {
+   "say": "In the first six months",
+   "cam": {
+    "lat": 26,
+    "lon": 52,
+    "alt": 3.0,
+    "tilt": 0
+   },
+   "compare": {
+    "title": "Qatar LNG cargoes, first 6 months of the war",
+    "rows": [
+     {
+      "label": "A year earlier",
+      "value": 509,
+      "display": "509",
+      "color": "sky",
+      "say": "more than five hundred"
+     },
+     {
+      "label": "War, 2026",
+      "value": 18,
+      "display": "18",
+      "color": "red",
+      "say": "shipped eighteen cargoes"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Iraq is in a similar position",
+   "cam": {
+    "lat": 30.8,
+    "lon": 48.2,
+    "alt": 1.7,
+    "tilt": 7
+   },
+   "focus": [
+    "Basra"
+   ],
+   "fill": [
+    {
+     "id": "368",
+     "color": "sky",
+     "alpha": 0.2
+    }
+   ],
+   "flags": [
+    {
+     "code": "iq",
+     "lat": 32,
+     "lon": 45.5,
+     "size": 80
+    }
+   ],
+   "labels": [
+    {
+     "text": "Basra",
+     "marker": "Basra",
+     "dx": -24,
+     "dy": 20,
+     "align": "right",
+     "size": 40
+    }
+   ],
+   "headline": [
+    {
+     "text": "Iraq: ~97%",
+     "size": 104,
+     "color": "yellow",
+     "say": "ninety-seven percent"
+    },
+    {
+     "text": "of exports went via Hormuz",
+     "size": 56,
+     "weight": 700
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       29.7,
+       48.8
+      ],
+      [
+       28.9,
+       49.6
+      ],
+      [
+       27.6,
+       50.7
+      ],
+      [
+       26.9,
+       52.3
+      ],
+      [
+       26.6,
+       54.5
+      ],
+      [
+       26.4,
+       55.7
+      ],
+      [
+       26.5,
+       56.4
+      ],
+      [
+       25.8,
+       57.2
+      ]
+     ],
+     "color": "sky",
+     "icon": "tanker",
+     "dur": 2.5,
+     "say": "left through the strait"
+    }
+   ]
+  },
+  {
+   "say": "In February, Iraq exported",
+   "cam": {
+    "lat": 30,
+    "lon": 47,
+    "alt": 3.0,
+    "tilt": 0
+   },
+   "chart": {
+    "type": "bar",
+    "title": "Iraq oil exports, 2026",
+    "unit": "barrels/day",
+    "points": [
+     [
+      "February",
+      3360000,
+      "3.36m"
+     ],
+     [
+      "April",
+      131000,
+      "131k"
+     ]
+    ],
+    "color": "sky",
+    "highlight": 1,
+    "source": "https://thenationalnews.com/business/energy/2026/11/17/iraq-resumes-pumping-crude-oil-for-export-through-pipeline-to-turkey",
+    "dur": 2.4
+   }
+  },
+  {
+   "say": "Iraq does have a route north",
+   "cam": {
+    "lat": 36,
+    "lon": 41,
+    "alt": 2.4,
+    "tilt": 5
+   },
+   "dots": [
+    "Kirkuk",
+    "Ceyhan"
+   ],
+   "labels": [
+    {
+     "text": "Ceyhan",
+     "marker": "Ceyhan",
+     "dx": -20,
+     "dy": 26,
+     "align": "right",
+     "size": 40,
+     "say": "Ceyhan in Turkey"
+    },
+    {
+     "text": "Kirkuk",
+     "marker": "Kirkuk",
+     "dx": 24,
+     "dy": 20,
+     "align": "left",
+     "size": 40
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       35.47,
+       44.39
+      ],
+      [
+       36.4,
+       43.3
+      ],
+      [
+       37.1,
+       42.4
+      ],
+      [
+       37.1,
+       40.6
+      ],
+      [
+       37.0,
+       38.5
+      ],
+      [
+       36.88,
+       35.93
+      ]
+     ],
+     "color": "white",
+     "icon": "barrel",
+     "dur": 2.2,
+     "hold": 1,
+     "say": "a route north"
+    }
+   ],
+   "flags": [
+    {
+     "code": "tr",
+     "lat": 38.8,
+     "lon": 35.5,
+     "size": 80,
+     "say": "Turkey"
+    }
+   ]
+  },
+  {
+   "say": "But before the war, that northern route",
+   "cam": {
+    "lat": 35.5,
+    "lon": 42,
+    "alt": 2.7,
+    "tilt": 4
+   },
+   "headline": [
+    {
+     "text": "Northern route",
+     "size": 96
+    },
+    {
+     "text": "only ~3-5% of exports",
+     "size": 60,
+     "weight": 700,
+     "color": "yellow",
+     "say": "three to five percent"
+    }
+   ]
+  },
+  {
+   "say": "And Kuwait and Bahrain",
+   "cam": {
+    "lat": 28.3,
+    "lon": 49.2,
+    "alt": 1.9,
+    "tilt": 7
+   },
+   "focus": [
+    "Kuwait",
+    "Bahrain"
+   ],
+   "fill": [
+    {
+     "id": "414",
+     "color": "sky",
+     "alpha": 0.3,
+     "say": "Kuwait"
+    },
+    {
+     "id": "048",
+     "color": "sky",
+     "alpha": 0.4,
+     "say": "Bahrain"
+    }
+   ],
+   "flags": [
+    {
+     "code": "kw",
+     "marker": "Kuwait",
+     "size": 70,
+     "dy": -20,
+     "say": "Kuwait"
+    },
+    {
+     "code": "bh",
+     "marker": "Bahrain",
+     "size": 70,
+     "dy": -20,
+     "say": "Bahrain"
+    }
+   ],
+   "headline": [
+    {
+     "text": "Kuwait & Bahrain",
+     "size": 96
+    },
+    {
+     "text": "no comparable pipeline",
+     "size": 58,
+     "weight": 700,
+     "color": "yellow",
+     "say": "no comparable pipeline"
+    }
+   ]
+  },
+  {
+   "chapter": "The catch",
+   "say": "But here's the part we didn't expect",
+   "cam": {
+    "lat": 20,
+    "lon": 45,
+    "alt": 3.8,
+    "tilt": 0
+   },
+   "card": {
+    "kicker": "Part 5",
+    "text": "The back doors have locks",
+    "sub": "new chokepoints on the other side"
+   }
+  },
+  {
+   "say": "Oil loaded at Yanbu",
+   "cam": {
+    "lat": 19.5,
+    "lon": 41,
+    "alt": 2.8,
+    "tilt": 5
+   },
+   "dots": [
+    "Bab el-Mandeb"
+   ],
+   "focus": [
+    "Bab el-Mandeb"
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       23.95,
+       37.9
+      ],
+      [
+       21.5,
+       38.6
+      ],
+      [
+       18.5,
+       40.0
+      ],
+      [
+       15.5,
+       41.6
+      ],
+      [
+       13.4,
+       42.8
+      ],
+      [
+       12.6,
+       43.35
+      ],
+      [
+       12.1,
+       44.5
+      ],
+      [
+       12.3,
+       46.5
+      ]
+     ],
+     "color": "yellow",
+     "icon": "tanker",
+     "dur": 2.5,
+     "hold": 1,
+     "say": "has to sail south"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Bab el-Mandeb",
+     "marker": "Bab el-Mandeb",
+     "dx": 26,
+     "dy": 22,
+     "align": "left",
+     "size": 40,
+     "say": "Bab el-Mandeb"
+    }
+   ],
+   "headline": [
+    {
+     "text": "Another strait",
+     "size": 100,
+     "color": "yellow",
+     "say": "another narrow strait"
+    }
+   ]
+  },
+  {
+   "say": "In July, Yemen's Houthi movement",
+   "cam": {
+    "lat": 15.5,
+    "lon": 43,
+    "alt": 2.2,
+    "tilt": 6
+   },
+   "props": [
+    {
+     "icon": "warning",
+     "lat": 13.0,
+     "lon": 43.2,
+     "label": "Saudi-linked ships",
+     "say": "blockade on Saudi shipping"
+    }
+   ],
+   "headline": [
+    {
+     "text": "July 2026",
+     "size": 96
+    },
+    {
+     "text": "Houthi blockade on Saudi shipping",
+     "size": 54,
+     "weight": 700,
+     "color": "yellow",
+     "say": "declared a blockade"
+    }
+   ],
+   "shots": [
+    {
+     "say": "Other ships still pass",
+     "cam": {
+      "lat": 14.5,
+      "lon": 43.5,
+      "alt": 1.8,
+      "tilt": 7
+     }
+    }
+   ]
+  },
+  {
+   "say": "Britain's maritime trade agency",
+   "cam": {
+    "lat": 16,
+    "lon": 40,
+    "alt": 2.6,
+    "tilt": 4
+   },
+   "card": {
+    "kicker": "UKMTO, 18 December 2026",
+    "text": "Threat appears aimed at Saudi-linked vessels",
+    "source": "UK Maritime Trade Operations, via Safety4Sea"
+   }
+  },
+  {
+   "say": "And in December, a Houthi spokesman",
+   "cam": {
+    "lat": 22.5,
+    "lon": 39.5,
+    "alt": 2.4,
+    "tilt": 5
+   },
+   "focus": [
+    "Yanbu"
+   ],
+   "props": [
+    {
+     "icon": "warning",
+     "lat": 21.5,
+     "lon": 39.15,
+     "label": "Jeddah"
+    },
+    {
+     "icon": "warning",
+     "marker": "Yanbu",
+     "label": "Yanbu",
+     "say": "pull their ships out"
+    }
+   ],
+   "headline": [
+    {
+     "text": "Warning to shipping",
+     "size": 92
+    },
+    {
+     "text": "leave Saudi Red Sea ports",
+     "size": 58,
+     "weight": 700,
+     "color": "yellow",
+     "say": "Saudi ports on the Red Sea"
+    }
+   ]
+  },
+  {
+   "say": "Fujairah isn't completely out of reach",
+   "cam": {
+    "lat": 25.4,
+    "lon": 56.7,
+    "alt": 1.45,
+    "tilt": 8
+   },
+   "focus": [
+    "Fujairah",
+    "Sohar"
+   ],
+   "labels": [
+    {
+     "text": "Sohar",
+     "marker": "Sohar",
+     "dx": 24,
+     "dy": 20,
+     "align": "left",
+     "size": 40,
+     "say": "off Sohar"
+    }
+   ],
+   "props": [
+    {
+     "icon": "warning",
+     "lat": 24.5,
+     "lon": 57.0,
+     "label": "tanker hit",
+     "say": "a tanker was also hit"
+    }
+   ],
+   "headline": [
+    {
+     "text": "Outside the strait",
+     "size": 90
+    },
+    {
+     "text": "but not out of reach",
+     "size": 58,
+     "weight": 700,
+     "color": "yellow",
+     "say": "isn't completely out of reach"
+    }
+   ]
+  },
+  {
+   "chapter": "The answer",
+   "say": "So, why can only two countries",
+   "cam": {
+    "lat": 24,
+    "lon": 47,
+    "alt": 3.2,
+    "tilt": 2
+   },
+   "list": {
+    "title": "Why only two?",
+    "items": [
+     {
+      "text": "Geography: a second coast",
+      "say": "Partly geography"
+     },
+     {
+      "text": "Foresight: pipes built early",
+      "say": "partly foresight"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Saudi Arabia has a second coastline",
+   "cam": {
+    "lat": 25.2,
+    "lon": 47.5,
+    "alt": 2.25,
+    "tilt": 4
+   },
+   "routes": [
+    {
+     "points": [
+      [
+       25.94,
+       49.68
+      ],
+      [
+       25.6,
+       48.2
+      ],
+      [
+       25.1,
+       46.6
+      ],
+      [
+       24.8,
+       44.6
+      ],
+      [
+       24.5,
+       42.4
+      ],
+      [
+       24.3,
+       40.2
+      ],
+      [
+       24.09,
+       38.06
+      ]
+     ],
+     "color": "yellow",
+     "dur": 1.5,
+     "hold": 1
+    },
+    {
+     "points": [
+      [
+       23.83,
+       53.65
+      ],
+      [
+       24.1,
+       54.4
+      ],
+      [
+       24.45,
+       55.2
+      ],
+      [
+       24.85,
+       55.9
+      ],
+      [
+       25.12,
+       56.36
+      ]
+     ],
+     "color": "yellow",
+     "dur": 1.2,
+     "hold": 1
+    }
+   ],
+   "fill": [
+    {
+     "id": "682",
+     "color": "yellow",
+     "alpha": 0.18
+    },
+    {
+     "id": "784",
+     "color": "yellow",
+     "alpha": 0.25,
+     "say": "the Emirates"
+    }
+   ]
+  },
+  {
+   "say": "And partly foresight",
+   "cam": {
+    "lat": 25.5,
+    "lon": 50,
+    "alt": 3.4,
+    "tilt": 0,
+    "drift": 1
+   },
+   "headline": [
+    {
+     "text": "Built",
+     "size": 96
+    },
+    {
+     "text": "long before this war",
+     "size": 64,
+     "weight": 700,
+     "color": "yellow",
+     "say": "long before this war"
+    }
+   ]
+  },
+  {
+   "say": "Even so, the International Energy Agency",
+   "cam": {
+    "lat": 25,
+    "lon": 54,
+    "alt": 3.8,
+    "tilt": 0
+   },
+   "compare": {
+    "title": "Million barrels a day",
+    "rows": [
+     {
+      "label": "Through Hormuz before",
+      "value": 20,
+      "display": "~20m",
+      "color": "red",
+      "say": "around twenty million"
+     },
+     {
+      "label": "Pipeline bypass (IEA est.)",
+      "value": 5.5,
+      "display": "3.5-5.5m",
+      "color": "yellow",
+      "say": "three and a half"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The pipes are a safety valve",
+   "cam": {
+    "lat": 26,
+    "lon": 53,
+    "alt": 3.0,
+    "tilt": 4,
+    "drift": 1.5
+   },
+   "dots": "all",
+   "routes": [
+    {
+     "points": [
+      [
+       25.94,
+       49.68
+      ],
+      [
+       25.6,
+       48.2
+      ],
+      [
+       25.1,
+       46.6
+      ],
+      [
+       24.8,
+       44.6
+      ],
+      [
+       24.5,
+       42.4
+      ],
+      [
+       24.3,
+       40.2
+      ],
+      [
+       24.09,
+       38.06
+      ]
+     ],
+     "color": "yellow",
+     "dur": 1.4
+    },
+    {
+     "points": [
+      [
+       23.83,
+       53.65
+      ],
+      [
+       24.1,
+       54.4
+      ],
+      [
+       24.45,
+       55.2
+      ],
+      [
+       24.85,
+       55.9
+      ],
+      [
+       25.12,
+       56.36
+      ]
+     ],
+     "color": "yellow",
+     "dur": 1.2
+    },
+    {
+     "points": [
+      [
+       35.47,
+       44.39
+      ],
+      [
+       36.4,
+       43.3
+      ],
+      [
+       37.1,
+       42.4
+      ],
+      [
+       37.1,
+       40.6
+      ],
+      [
+       37.0,
+       38.5
+      ],
+      [
+       36.88,
+       35.93
+      ]
+     ],
+     "color": "white",
+     "dur": 1.4
+    }
+   ],
+   "headline": [
+    {
+     "text": "A safety valve,",
+     "size": 96
+    },
+    {
+     "text": "not a replacement",
+     "size": 96,
+     "color": "red",
+     "say": "not a replacement"
+    }
+   ],
+   "shots": [
+    {
+     "say": "racing to build more",
+     "cam": {
+      "lat": 25.5,
+      "lon": 51,
+      "alt": 4.3,
+      "tilt": 0,
+      "drift": 2
+     }
+    }
+   ]
+  }
+ ],
+ "thumbnail": {
+  "beat": 45,
+  "lines": [
+   {
+    "text": "2 BIG BYPASSES",
+    "color": "yellow",
+    "size": 140
+   },
+   {
+    "text": "AROUND HORMUZ",
+    "color": "white",
+    "size": 110
+   }
+  ]
+ },
+ "youtube": {
+  "title": "Why Only Two Countries Can Really Bypass the Strait of Hormuz",
+  "description": "Why can only Saudi Arabia and the UAE move oil around the Strait of Hormuz? We follow the bypass pipelines, from the East-West pipeline to Yanbu and the Habshan-Fujairah line, to the countries left with no way around: Qatar, Iraq, Kuwait and Bahrain. Then we find the catch on the other side.\n\nFigures are from the sources below, with dates: Hormuz flows are 2024 (EIA); Yanbu exports are a March 2026 Bloomberg report; Qatar cargo counts are as reported by Euronews; bypass capacity is an IEA estimate. Attacks on ships are described as reported, without attributing blame where sources do not.\n\nSources:\n- https://www.eia.gov/todayinenergy/detail.php?id=65504\n- https://www.iea.org/about/oil-security-and-emergency-reserve/strait-of-hormuz\n- https://en.wikipedia.org/wiki/East%E2%80%93West_Crude_Oil_Pipeline\n- https://fortune.com/2026/03/28/saudi-arabia-east-west-oil-pipeline-strait-hormuz-bypass-7-million-barrels-yanbu-red-sea/\n- https://www.aljazeera.com/news/2026/5/15/uae-to-accelerate-oil-pipeline-project-to-bypass-hormuz\n- https://www.argusmedia.com/en/news-and-insights/latest-market-news/2897787-adnoc-s-new-hormuz-bypass-seen-ready-by-2q-2027\n- https://boereport.com/2026/06/18/gulf-exporters-quest-to-bypass-hormuz-will-reshape-the-region-bousso/amp/\n- https://www.euronews.com/business/2026/09/08/six-months-into-hormuz-blockade-qatar-and-uae-test-ways-to-keep-lng-moving\n- https://cyprus-mail.com/2026/10/12/qatar-lng-exports-remain-severely-disrupted-despite-recovery-in-gulf-oil-shipments\n- https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-03/iraqi-oil-sector-crisis-and-search-solutions\n- https://thenationalnews.com/business/energy/2026/11/17/iraq-resumes-pumping-crude-oil-for-export-through-pipeline-to-turkey\n- https://www.csis.org/analysis/battle-hormuz-will-reshape-global-lng-market\n- https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant\n- https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/\n- https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat\n- https://safety4sea.com/houthis-threaten-saudi-ports-following-coalition-operation-in-yemen/\n\nMap imagery: NASA Blue Marble / GIBS. Voice: AI-generated (ElevenLabs).\n\n#StraitOfHormuz #Geopolitics #Oil",
+  "tags": [
+   "Strait of Hormuz",
+   "Hormuz pipelines",
+   "East-West pipeline",
+   "Yanbu",
+   "Fujairah",
+   "Habshan Fujairah pipeline",
+   "Qatar LNG",
+   "Iraq oil exports",
+   "Bab el-Mandeb",
+   "Saudi Arabia oil",
+   "UAE oil",
+   "oil chokepoints",
+   "geopolitics explained"
+  ]
+ },
+ "facts": [
+  {
+   "claim": "EIA note published June 2025 lists only Saudi Arabia and the UAE as having operational pipelines to bypass Hormuz; Iran's Goreh-Jask barely used (loading stopped after Sept 2024)",
+   "value": "2025",
+   "source": "https://www.eia.gov/todayinenergy/detail.php?id=65504",
+   "source2": "https://www.iea.org/about/oil-security-and-emergency-reserve/strait-of-hormuz"
+  },
+  {
+   "claim": "Strait of Hormuz is 21 nautical miles (39 km) wide at its narrowest; shipping lanes are 2 miles wide each way",
+   "value": "39 2",
+   "source": "https://www.iea.org/about/oil-security-and-emergency-reserve/strait-of-hormuz"
+  },
+  {
+   "claim": "About 20 million barrels per day passed Hormuz in 2024, about 20% of global petroleum liquids consumption",
+   "value": "20 2024",
+   "source": "https://www.eia.gov/todayinenergy/detail.php?id=65504",
+   "source2": "https://www.iea.org/about/oil-security-and-emergency-reserve/strait-of-hormuz"
+  },
+  {
+   "claim": "About one-fifth (20%) of global LNG trade transited Hormuz in 2024, mostly from Qatar",
+   "value": "20",
+   "source": "https://www.eia.gov/todayinenergy/detail.php?id=65504",
+   "source2": "https://www.iea.org/about/oil-security-and-emergency-reserve/strait-of-hormuz"
+  },
+  {
+   "claim": "28 Feb 2026: U.S. and Israel launched an air war on Iran; strait largely blocked by Iran since then",
+   "value": "28 2026",
+   "source": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+   "source2": "https://www.bluewin.ch/en/news/energy-shipments-via-the-strait-of-hormuz-are-declining-li.3711036"
+  },
+  {
+   "claim": "December 2026: ships struck in the strait, including a tanker and a bulk carrier that caught fire (20 Dec); traffic still well below pre-war",
+   "value": "2026",
+   "source": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+   "source2": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/"
+  },
+  {
+   "claim": "East-West pipeline Abqaiq to Yanbu, about 1,200 km, built in the 1980s during the Iran-Iraq war",
+   "value": "1200 1980",
+   "source": "https://en.wikipedia.org/wiki/East%E2%80%93West_Crude_Oil_Pipeline",
+   "source2": "https://boereport.com/2026/06/18/gulf-exporters-quest-to-bypass-hormuz-will-reshape-the-region-bousso/amp/"
+  },
+  {
+   "claim": "East-West pipeline rated about 5 million b/d; converted to 7 million b/d in March 2026",
+   "value": "5 7 2026",
+   "source": "https://en.wikipedia.org/wiki/East%E2%80%93West_Crude_Oil_Pipeline",
+   "source2": "https://fortune.com/2026/03/28/saudi-arabia-east-west-oil-pipeline-strait-hormuz-bypass-7-million-barrels-yanbu-red-sea/"
+  },
+  {
+   "claim": "Late March 2026: crude exports from Yanbu reached about 5 million b/d (Bloomberg)",
+   "value": "5",
+   "source": "https://fortune.com/2026/03/28/saudi-arabia-east-west-oil-pipeline-strait-hormuz-bypass-7-million-barrels-yanbu-red-sea/"
+  },
+  {
+   "claim": "Nearly 15 million b/d of crude passed Hormuz before the war",
+   "value": "15",
+   "source": "https://www.iea.org/about/oil-security-and-emergency-reserve/strait-of-hormuz",
+   "source2": "https://fortune.com/2026/03/28/saudi-arabia-east-west-oil-pipeline-strait-hormuz-bypass-7-million-barrels-yanbu-red-sea/"
+  },
+  {
+   "claim": "UAE Habshan-Fujairah pipeline (ADCOP), about 380 km, opened in 2012, rated 1.5 million b/d, running near 1.8 million b/d",
+   "value": "380 2012 1.5 1.8",
+   "source": "https://www.aljazeera.com/news/2026/5/15/uae-to-accelerate-oil-pipeline-project-to-bypass-hormuz",
+   "source2": "https://www.iea.org/about/oil-security-and-emergency-reserve/strait-of-hormuz"
+  },
+  {
+   "claim": "UAE exports of about 1.8 million b/d via Fujairah are roughly half of pre-war output (Reuters)",
+   "value": "1.8",
+   "source": "https://boereport.com/2026/06/18/gulf-exporters-quest-to-bypass-hormuz-will-reshape-the-region-bousso/amp/",
+   "source2": "https://www.ogj.com/general-interest/news/55386033/uae-exits-opec-highlights-strategic-value-of-fujairah-exports-amid-strait-of-hormuz-disruption"
+  },
+  {
+   "claim": "May 2026: UAE fast-tracks second pipeline to double export capacity through Fujairah by 2027",
+   "value": "2 2027",
+   "source": "https://www.aljazeera.com/news/2026/5/15/uae-to-accelerate-oil-pipeline-project-to-bypass-hormuz",
+   "source2": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2897787-adnoc-s-new-hormuz-bypass-seen-ready-by-2q-2027"
+  },
+  {
+   "claim": "Qatar has around a fifth (1/5) of global LNG capacity; no pipeline or alternative route exists for Ras Laffan output",
+   "value": "1 5",
+   "source": "https://cyprus-mail.com/2026/10/12/qatar-lng-exports-remain-severely-disrupted-despite-recovery-in-gulf-oil-shipments",
+   "source2": "https://www.euronews.com/business/2026/09/08/six-months-into-hormuz-blockade-qatar-and-uae-test-ways-to-keep-lng-moving"
+  },
+  {
+   "claim": "Qatar exported 18 LNG cargoes in the first 6 months of the war vs 509 a year earlier",
+   "value": "18 509 6",
+   "source": "https://www.euronews.com/business/2026/09/08/six-months-into-hormuz-blockade-qatar-and-uae-test-ways-to-keep-lng-moving",
+   "source2": "https://cyprus-mail.com/2026/10/12/qatar-lng-exports-remain-severely-disrupted-despite-recovery-in-gulf-oil-shipments"
+  },
+  {
+   "claim": "Before the war, 97% of Iraq's oil exports from Basra passed through Hormuz; northern route about 3-5% of exports",
+   "value": "97 3 5",
+   "source": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-03/iraqi-oil-sector-crisis-and-search-solutions",
+   "source2": "https://boereport.com/2026/06/18/gulf-exporters-quest-to-bypass-hormuz-will-reshape-the-region-bousso/amp/"
+  },
+  {
+   "claim": "Iraq exports fell from 3.36 million b/d in February to 131,000 b/d (131k) in April 2026",
+   "value": "3.36 131",
+   "source": "https://thenationalnews.com/business/energy/2026/11/17/iraq-resumes-pumping-crude-oil-for-export-through-pipeline-to-turkey",
+   "source2": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-03/iraqi-oil-sector-crisis-and-search-solutions"
+  },
+  {
+   "claim": "Kuwait and Bahrain have no comparable bypass pipeline; CSIS calls them far more constrained",
+   "value": "",
+   "source": "https://www.csis.org/analysis/battle-hormuz-will-reshape-global-lng-market",
+   "source2": "https://www.eia.gov/todayinenergy/detail.php?id=65504"
+  },
+  {
+   "claim": "Houthis declared a blockade on Saudi shipping in July 2026; other ships still pass",
+   "value": "2026",
+   "source": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat",
+   "source2": "https://moderndiplomacy.eu/2026/12/15/the-houthis-have-reopened-the-red-sea-for-everyone-except-saudi-arabia/"
+  },
+  {
+   "claim": "UKMTO, 18 December 2026: threat appears consistent with restrictions targeting Saudi-linked vessels",
+   "value": "18 2026",
+   "source": "https://safety4sea.com/houthis-threaten-saudi-ports-following-coalition-operation-in-yemen/"
+  },
+  {
+   "claim": "December 2026: Houthi spokesman urged shipping companies to evacuate ships from Saudi Red Sea ports",
+   "value": "",
+   "source": "https://safety4sea.com/houthis-threaten-saudi-ports-following-coalition-operation-in-yemen/",
+   "source2": "https://www.democracynow.org/2026/12/21/headlines"
+  },
+  {
+   "claim": "December 2026: a tanker hit off Sohar, Oman, in the Gulf of Oman",
+   "value": "",
+   "source": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/",
+   "source2": "https://www.bluewin.ch/en/news/energy-shipments-via-the-strait-of-hormuz-are-declining-li.3711036"
+  },
+  {
+   "claim": "IEA: pipelines could redirect 3.5 to 5.5 million b/d of crude around Hormuz, against about 20 million b/d",
+   "value": "3.5 5.5 20",
+   "source": "https://www.iea.org/about/oil-security-and-emergency-reserve/strait-of-hormuz"
+  }
+ ],
+ "sources": [
+  "https://boereport.com/2026/06/18/gulf-exporters-quest-to-bypass-hormuz-will-reshape-the-region-bousso/amp/",
+  "https://cyprus-mail.com/2026/10/12/qatar-lng-exports-remain-severely-disrupted-despite-recovery-in-gulf-oil-shipments",
+  "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+  "https://en.wikipedia.org/wiki/East%E2%80%93West_Crude_Oil_Pipeline",
+  "https://fortune.com/2026/03/28/saudi-arabia-east-west-oil-pipeline-strait-hormuz-bypass-7-million-barrels-yanbu-red-sea/",
+  "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/",
+  "https://moderndiplomacy.eu/2026/12/15/the-houthis-have-reopened-the-red-sea-for-everyone-except-saudi-arabia/",
+  "https://safety4sea.com/houthis-threaten-saudi-ports-following-coalition-operation-in-yemen/",
+  "https://thenationalnews.com/business/energy/2026/11/17/iraq-resumes-pumping-crude-oil-for-export-through-pipeline-to-turkey",
+  "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+  "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat",
+  "https://www.aljazeera.com/news/2026/5/15/uae-to-accelerate-oil-pipeline-project-to-bypass-hormuz",
+  "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2897787-adnoc-s-new-hormuz-bypass-seen-ready-by-2q-2027",
+  "https://www.bluewin.ch/en/news/energy-shipments-via-the-strait-of-hormuz-are-declining-li.3711036",
+  "https://www.csis.org/analysis/battle-hormuz-will-reshape-global-lng-market",
+  "https://www.democracynow.org/2026/12/21/headlines",
+  "https://www.eia.gov/todayinenergy/detail.php?id=65504",
+  "https://www.euronews.com/business/2026/09/08/six-months-into-hormuz-blockade-qatar-and-uae-test-ways-to-keep-lng-moving",
+  "https://www.iea.org/about/oil-security-and-emergency-reserve/strait-of-hormuz",
+  "https://www.ogj.com/general-interest/news/55386033/uae-exits-opec-highlights-strategic-value-of-fujairah-exports-amid-strait-of-hormuz-disruption",
+  "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-03/iraqi-oil-sector-crisis-and-search-solutions",
+  "https://www.thenationalnews.com/business/energy/2026/05/15/uaes-west-east-pipeline-expansion-to-become-operational-in-2027-doubling-oil-export-capacity/"
+ ]
+}

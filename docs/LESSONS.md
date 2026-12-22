@@ -11,3 +11,6 @@
 - A `compare` panel clashes with a headline in the same beat: drop the headline and put the date or context in the compare title.
 - Keep accented letters (ñ, é) out of the script and `say` phrases; the phrase matcher drops them. Use them only in on-screen text.
 - Preview locally before pushing: fake alignment + `timeline.py` + `render.mjs --fps 1 --ss 0.5` (needs three and playwright-core in vendor/node_modules).
+- The thumbnail frame is taken 1.6 s into its beat: pick a beat whose fills/routes have no `say` (they draw at beat start), never a panel beat (globe is dimmed).
+- A plain wide globe with one tiny marker makes a dull thumbnail (2026-12-22-a): use a closer view (alt ~2.2) with a fill or route.
+- STATS so far: too few views (under 10 per video) to favour any topic or style yet; keep rotating.
