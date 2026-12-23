@@ -1,0 +1,973 @@
+{
+  "id": "2026-12-23-a",
+  "title": "The blockade's blind spot",
+  "kind": "short",
+  "script": "[storytelling] In August twenty eighteen, five leaders met in Aktau, beside a sea with no way out. [short pause] They signed a deal: no foreign armed forces on the Caspian. [intrigued] I wanted to know why that line matters so much right now. Here's what we found. [serious] Before the war, Iran's southern ports handled about eighty percent of its trade. Then a U.S. naval blockade nearly shut them down. So trade shifted north. The Caspian's share of Iran's essential imports jumped from eighteen percent to about thirty. Russian ships carry grain from the Volga to Bandar Anzali. [confident] And the U.S. Navy has no way in. This sea is landlocked. [short pause] But there's one thing no navy can stop. [whispers] Most winters, ice halts Russia's Volga ports. And winter has just begun.",
+  "markers": [
+    {
+      "name": "Aktau",
+      "lat": 43.65,
+      "lon": 51.17,
+      "color": "white"
+    },
+    {
+      "name": "Astrakhan",
+      "lat": 46.35,
+      "lon": 48.03,
+      "color": "sky"
+    },
+    {
+      "name": "Olya",
+      "lat": 45.78,
+      "lon": 47.55,
+      "color": "sky"
+    },
+    {
+      "name": "Bandar Anzali",
+      "lat": 37.47,
+      "lon": 49.46,
+      "color": "orange"
+    },
+    {
+      "name": "Amirabad",
+      "lat": 36.86,
+      "lon": 53.37,
+      "color": "orange"
+    },
+    {
+      "name": "Bandar Abbas",
+      "lat": 27.18,
+      "lon": 56.27,
+      "color": "orange"
+    },
+    {
+      "name": "Strait of Hormuz",
+      "lat": 26.57,
+      "lon": 56.25,
+      "color": "red"
+    }
+  ],
+  "beats": [
+    {
+      "cam": {
+        "lat": 37,
+        "lon": 50,
+        "alt": 4.3,
+        "drift": 1
+      },
+      "dots": [
+        "Aktau"
+      ],
+      "focus": [
+        "Aktau"
+      ],
+      "headline": [
+        {
+          "text": "August 2018",
+          "size": 110,
+          "color": "sky"
+        },
+        {
+          "text": "Aktau, Kazakhstan",
+          "size": 60,
+          "weight": 700,
+          "flag": "kz"
+        }
+      ],
+      "flags": [
+        {
+          "code": "kz",
+          "lat": 47.5,
+          "lon": 60.0,
+          "size": 70,
+          "say": "five leaders"
+        },
+        {
+          "code": "ru",
+          "lat": 49.5,
+          "lon": 45.5,
+          "size": 70,
+          "say": "five leaders"
+        },
+        {
+          "code": "az",
+          "lat": 40.5,
+          "lon": 47.6,
+          "size": 70,
+          "say": "five leaders"
+        },
+        {
+          "code": "tm",
+          "lat": 39.0,
+          "lon": 59.5,
+          "size": 70,
+          "say": "five leaders"
+        },
+        {
+          "code": "ir",
+          "lat": 33.5,
+          "lon": 53.0,
+          "size": 70,
+          "say": "five leaders"
+        }
+      ]
+    },
+    {
+      "say": "beside a sea with",
+      "cam": {
+        "lat": 44.5,
+        "lon": 50.6,
+        "alt": 2.1,
+        "tilt": 5
+      },
+      "headline": [
+        {
+          "text": "A sea",
+          "size": 104
+        },
+        {
+          "text": "with no way out",
+          "size": 64,
+          "weight": 700,
+          "color": "sky",
+          "say": "no way out"
+        }
+      ],
+      "areas": [
+        {
+          "lat": 41.8,
+          "lon": 50.6,
+          "radius": 3.5,
+          "to": 5.2,
+          "color": "sky",
+          "alpha": 0.22,
+          "say": "no way out"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Caspian Sea",
+          "lat": 42.2,
+          "lon": 50.6,
+          "color": "white",
+          "size": 44
+        }
+      ]
+    },
+    {
+      "say": "They signed a deal",
+      "card": {
+        "kicker": "Aktau, 12 August 2018",
+        "text": "No foreign armed forces",
+        "sub": "Caspian Sea convention, signed by all five coastal states",
+        "source": "Dawn; RFE/RL",
+        "say": "They signed a deal"
+      },
+      "cam": {
+        "lat": 44,
+        "lon": 50.5,
+        "alt": 2.4,
+        "tilt": 3
+      }
+    },
+    {
+      "say": "I wanted to know",
+      "cam": {
+        "lat": 33,
+        "lon": 52,
+        "alt": 4.2,
+        "drift": 1.5
+      },
+      "headline": [
+        {
+          "text": "Why does it",
+          "size": 96
+        },
+        {
+          "text": "matter right now?",
+          "size": 96,
+          "color": "sky",
+          "say": "right now"
+        }
+      ],
+      "dots": [
+        "Bandar Anzali",
+        "Amirabad",
+        "Bandar Abbas"
+      ],
+      "shots": [
+        {
+          "say": "Here's what we found",
+          "cam": {
+            "lat": 31,
+            "lon": 54,
+            "alt": 3.6,
+            "tilt": 3
+          }
+        }
+      ]
+    },
+    {
+      "say": "Before the war, Iran's",
+      "cam": {
+        "lat": 29.5,
+        "lon": 55.5,
+        "alt": 2.1,
+        "tilt": 6
+      },
+      "focus": [
+        "Bandar Abbas"
+      ],
+      "fill": [
+        {
+          "id": "364",
+          "color": "orange",
+          "alpha": 0.22,
+          "say": "southern ports"
+        }
+      ],
+      "headline": [
+        {
+          "text": "~80%",
+          "size": 120,
+          "color": "yellow"
+        },
+        {
+          "text": "of Iran's trade: southern ports",
+          "size": 56,
+          "weight": 700
+        }
+      ],
+      "labels": [
+        {
+          "text": "Bandar Abbas",
+          "marker": "Bandar Abbas",
+          "dx": 30,
+          "dy": -20,
+          "align": "left",
+          "size": 40
+        }
+      ],
+      "props": [
+        {
+          "icon": "ship",
+          "lat": 25.4,
+          "lon": 57.6,
+          "to": {
+            "lat": 26.95,
+            "lon": 56.3
+          },
+          "dur": 2.5,
+          "color": "white",
+          "size": 36,
+          "say": "southern ports"
+        }
+      ],
+      "shots": [
+        {
+          "say": "of its trade",
+          "cam": {
+            "lat": 29.0,
+            "lon": 56.0,
+            "alt": 1.85,
+            "tilt": 7
+          }
+        }
+      ]
+    },
+    {
+      "say": "Then a U.S. naval",
+      "cam": {
+        "lat": 28.3,
+        "lon": 56.6,
+        "alt": 1.8,
+        "tilt": 7
+      },
+      "headline": [
+        {
+          "text": "U.S. naval blockade",
+          "size": 100
+        },
+        {
+          "text": "of Iranian ports, 2026",
+          "size": 56,
+          "weight": 700,
+          "color": "yellow"
+        }
+      ],
+      "fill": [
+        {
+          "id": "364",
+          "color": "orange",
+          "alpha": 0.18
+        }
+      ],
+      "props": [
+        {
+          "icon": "warning",
+          "marker": "Strait of Hormuz",
+          "color": "red",
+          "size": 44,
+          "say": "naval blockade"
+        },
+        {
+          "icon": "ship",
+          "lat": 25.1,
+          "lon": 58.3,
+          "color": "sky",
+          "size": 36,
+          "say": "nearly shut them"
+        }
+      ]
+    },
+    {
+      "say": "So trade shifted north",
+      "cam": {
+        "lat": 36,
+        "lon": 52.5,
+        "alt": 2.9,
+        "tilt": 3
+      },
+      "fill": [
+        {
+          "id": "364",
+          "color": "orange",
+          "alpha": 0.18
+        }
+      ],
+      "headline": [
+        {
+          "text": "So trade",
+          "size": 100
+        },
+        {
+          "text": "shifted north",
+          "size": 100,
+          "color": "yellow"
+        }
+      ],
+      "arcs": [
+        {
+          "from": "Bandar Abbas",
+          "to": "Bandar Anzali",
+          "color": "yellow",
+          "say": "shifted north"
+        },
+        {
+          "from": "Bandar Abbas",
+          "to": "Amirabad",
+          "color": "yellow",
+          "say": "shifted north"
+        }
+      ]
+    },
+    {
+      "say": "The Caspian's share of",
+      "cam": {
+        "lat": 40,
+        "lon": 51,
+        "alt": 3.0
+      },
+      "compare": {
+        "title": "Caspian share of Iran's essential imports",
+        "rows": [
+          {
+            "label": "March 2026",
+            "value": 18,
+            "display": "18%",
+            "color": "white"
+          },
+          {
+            "label": "September 2026",
+            "value": 30,
+            "display": "~30%",
+            "color": "yellow",
+            "say": "about thirty"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Russian ships carry grain",
+      "cam": {
+        "lat": 44.5,
+        "lon": 49.6,
+        "alt": 2.0,
+        "tilt": 5
+      },
+      "dots": [
+        "Astrakhan",
+        "Olya"
+      ],
+      "focus": [
+        "Bandar Anzali"
+      ],
+      "headline": [
+        {
+          "text": "Grain",
+          "size": 110,
+          "color": "yellow"
+        },
+        {
+          "text": "Volga to Bandar Anzali",
+          "size": 56,
+          "weight": 700
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              46.3,
+              48.1
+            ],
+            [
+              45.8,
+              48.2
+            ],
+            [
+              45.3,
+              48.3
+            ],
+            [
+              44.4,
+              48.8
+            ],
+            [
+              43.0,
+              49.4
+            ],
+            [
+              41.6,
+              50.3
+            ],
+            [
+              40.6,
+              50.8
+            ],
+            [
+              39.6,
+              50.3
+            ],
+            [
+              38.6,
+              49.7
+            ],
+            [
+              37.8,
+              49.5
+            ],
+            [
+              37.52,
+              49.46
+            ]
+          ],
+          "color": "sky",
+          "icon": "ship",
+          "dur": 2.2,
+          "hold": 1,
+          "say": "from the Volga"
+        }
+      ],
+      "flags": [
+        {
+          "code": "ru",
+          "marker": "Astrakhan",
+          "size": 80,
+          "dx": 0,
+          "dy": -20,
+          "say": "Russian ships"
+        },
+        {
+          "code": "ir",
+          "marker": "Bandar Anzali",
+          "size": 80,
+          "dx": 0,
+          "dy": -20,
+          "say": "Bandar Anzali"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Bandar Anzali",
+          "marker": "Bandar Anzali",
+          "dx": -30,
+          "dy": 20,
+          "align": "right",
+          "size": 38,
+          "say": "Bandar Anzali"
+        }
+      ],
+      "shots": [
+        {
+          "say": "to Bandar Anzali",
+          "cam": {
+            "lat": 41.5,
+            "lon": 49.6,
+            "alt": 1.75,
+            "tilt": 7
+          }
+        }
+      ]
+    },
+    {
+      "say": "And the U.S. Navy",
+      "cam": {
+        "lat": 35.5,
+        "lon": 47,
+        "alt": 3.4,
+        "tilt": 2
+      },
+      "headline": [
+        {
+          "text": "No way in",
+          "size": 112,
+          "color": "sky"
+        },
+        {
+          "text": "for the U.S. Navy",
+          "size": 60,
+          "weight": 700
+        }
+      ],
+      "labels": [
+        {
+          "text": "Black Sea",
+          "lat": 43.3,
+          "lon": 34.5,
+          "color": "white",
+          "size": 36
+        },
+        {
+          "text": "Persian Gulf",
+          "lat": 27.0,
+          "lon": 51.0,
+          "color": "white",
+          "size": 36
+        },
+        {
+          "text": "Caspian",
+          "lat": 42.0,
+          "lon": 50.6,
+          "color": "sky",
+          "size": 40
+        }
+      ],
+      "props": [
+        {
+          "icon": "ship",
+          "lat": 24.8,
+          "lon": 58.6,
+          "to": {
+            "lat": 25.6,
+            "lon": 57.2
+          },
+          "dur": 2,
+          "color": "white",
+          "size": 38,
+          "say": "U.S. Navy"
+        }
+      ]
+    },
+    {
+      "say": "This sea is landlocked",
+      "cam": {
+        "lat": 44.5,
+        "lon": 50.6,
+        "alt": 2.1,
+        "tilt": 5
+      },
+      "dots": [
+        "Amirabad"
+      ],
+      "headline": [
+        {
+          "text": "Landlocked",
+          "size": 116,
+          "color": "sky"
+        },
+        {
+          "text": "five coasts, no ocean",
+          "size": 56,
+          "weight": 700
+        }
+      ],
+      "areas": [
+        {
+          "lat": 41.8,
+          "lon": 50.6,
+          "radius": 5.2,
+          "color": "sky",
+          "alpha": 0.16
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              46.3,
+              48.1
+            ],
+            [
+              45.8,
+              48.2
+            ],
+            [
+              45.3,
+              48.3
+            ],
+            [
+              44.4,
+              48.8
+            ],
+            [
+              43.0,
+              49.4
+            ],
+            [
+              41.6,
+              50.3
+            ],
+            [
+              40.6,
+              50.8
+            ],
+            [
+              39.6,
+              50.3
+            ],
+            [
+              38.6,
+              49.7
+            ],
+            [
+              37.8,
+              49.5
+            ],
+            [
+              37.52,
+              49.46
+            ]
+          ],
+          "color": "sky",
+          "icon": "ship",
+          "dur": 1.4
+        },
+        {
+          "points": [
+            [
+              46.3,
+              48.1
+            ],
+            [
+              45.8,
+              48.2
+            ],
+            [
+              45.3,
+              48.3
+            ],
+            [
+              44.3,
+              49.5
+            ],
+            [
+              42.8,
+              50.6
+            ],
+            [
+              41.2,
+              51.4
+            ],
+            [
+              39.8,
+              51.9
+            ],
+            [
+              38.4,
+              52.3
+            ],
+            [
+              37.3,
+              53.1
+            ],
+            [
+              36.9,
+              53.36
+            ]
+          ],
+          "color": "yellow",
+          "icon": "ship",
+          "dur": 1.6
+        }
+      ]
+    },
+    {
+      "say": "But there's one thing",
+      "cam": {
+        "lat": 48,
+        "lon": 48.5,
+        "alt": 1.9,
+        "tilt": 6
+      },
+      "headline": [
+        {
+          "text": "One thing",
+          "size": 104
+        },
+        {
+          "text": "no navy can stop",
+          "size": 64,
+          "weight": 700,
+          "color": "yellow",
+          "say": "no navy can stop"
+        }
+      ],
+      "focus": [
+        "Astrakhan",
+        "Olya"
+      ]
+    },
+    {
+      "say": "Most winters, ice halts",
+      "cam": {
+        "lat": 47.6,
+        "lon": 48.2,
+        "alt": 1.55,
+        "tilt": 7
+      },
+      "focus": [
+        "Astrakhan",
+        "Olya"
+      ],
+      "headline": [
+        {
+          "text": "Ice",
+          "size": 120,
+          "color": "white"
+        },
+        {
+          "text": "halts the Volga ports",
+          "size": 60,
+          "weight": 700,
+          "color": "sky"
+        }
+      ],
+      "areas": [
+        {
+          "lat": 46.0,
+          "lon": 48.6,
+          "radius": 0.6,
+          "to": 2.0,
+          "color": "white",
+          "alpha": 0.45,
+          "hold": 1,
+          "say": "ice halts"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Astrakhan",
+          "marker": "Astrakhan",
+          "dx": 30,
+          "dy": -20,
+          "align": "left",
+          "size": 40
+        },
+        {
+          "text": "Olya",
+          "marker": "Olya",
+          "dx": -30,
+          "dy": 20,
+          "align": "right",
+          "size": 40
+        }
+      ],
+      "shots": [
+        {
+          "say": "Volga ports",
+          "cam": {
+            "lat": 47.8,
+            "lon": 48.0,
+            "alt": 1.45,
+            "tilt": 8
+          }
+        }
+      ]
+    },
+    {
+      "say": "And winter has just",
+      "cam": {
+        "lat": 45,
+        "lon": 50.2,
+        "alt": 2.3,
+        "tilt": 4
+      },
+      "headline": [
+        {
+          "text": "Winter",
+          "size": 112,
+          "color": "red"
+        },
+        {
+          "text": "has just begun.",
+          "size": 64,
+          "weight": 700
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              46.3,
+              48.1
+            ],
+            [
+              45.8,
+              48.2
+            ],
+            [
+              45.3,
+              48.3
+            ],
+            [
+              44.4,
+              48.8
+            ],
+            [
+              43.0,
+              49.4
+            ],
+            [
+              41.6,
+              50.3
+            ],
+            [
+              40.6,
+              50.8
+            ],
+            [
+              39.6,
+              50.3
+            ],
+            [
+              38.6,
+              49.7
+            ],
+            [
+              37.8,
+              49.5
+            ],
+            [
+              37.52,
+              49.46
+            ]
+          ],
+          "color": "sky",
+          "icon": "ship",
+          "dur": 2.0
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "beat": 10,
+    "lines": [
+      {
+        "text": "THE BLOCKADE'S",
+        "color": "white",
+        "size": 140
+      },
+      {
+        "text": "BLIND SPOT",
+        "color": "yellow",
+        "size": 170
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Why Iran's Trade Moved to the Caspian Sea",
+    "description": "With a U.S. naval blockade squeezing its Gulf ports, Iran has moved trade north to the Caspian Sea, a landlocked sea shared by five countries and closed to the U.S. Navy. Russian grain now crosses it from the Volga to ports like Bandar Anzali and Amirabad. The catch: in most winters, ice halts Russia's Volga ports.\n\nNotes: the 80% pre-war figure is an estimate reported by the Carnegie Endowment and The Maritime Executive. The 18% to ~30% share of essential imports is as stated by Iran's ports chief (Al Jazeera, Sept 2026). The 2018 Aktau convention, which bars armed forces of non-coastal states from the Caspian, was signed by all five coastal states; Iran had not completed ratification as of August 2026. Routes on the map are simplified.\n\nSources:\n- Bloomberg via gCaptain (22 Dec 2026): https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade/\n- Al Jazeera (27 Sep 2026): https://www.aljazeera.com/economy/2026/9/27/can-iran-shift-trade-north-to-caspian-sea-as-war-impairs-strait-of-hormuz\n- Carnegie Endowment (Nov 2026): https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-iran-new-grain-terminal\n- The Maritime Executive: https://maritime-executive.com/article/the-caspian-sea-is-busy-between-russia-and-iran\n- OilPrice (4 Dec 2026): https://oilprice.com/Energy/Energy-General/Winter-Threatens-to-Sever-Irans-Caspian-Lifeline.html\n- U.S. Central Command (Apr 2026): https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4457255/us-to-blockade-ships-entering-or-exiting-iranian-ports/\n- RFE/RL (Nov 2026): https://www.rferl.org/a/us-iran-war-supply-trade-blockade-russia-caspian/33898178.html\n- Dawn (Aug 2018): https://www.dawn.com/news/1426714\n\nMap imagery: NASA Blue Marble / GIBS. Voice: AI-generated (ElevenLabs).\n\n#geopolitics #caspiansea #maps",
+    "tags": [
+      "geopolitics",
+      "Caspian Sea",
+      "Iran trade",
+      "Iran blockade",
+      "Caspian Sea trade",
+      "Bandar Anzali",
+      "Astrakhan",
+      "Volga River",
+      "Russia Iran grain",
+      "Aktau convention",
+      "landlocked sea",
+      "map explained",
+      "geography"
+    ]
+  },
+  "instagram": {
+    "caption": "A U.S. blockade squeezed Iran's Gulf ports, so trade moved to a sea no outside navy can reach. But winter is coming to the Volga.\n\n#caspiansea #iran #geopolitics #maps #geography #shipping",
+    "cover_ms": 2200
+  },
+  "facts": [
+    {
+      "claim": "The Caspian Sea convention was signed in Aktau, Kazakhstan, on 12 August 2018 by the leaders of Azerbaijan, Iran, Kazakhstan, Russia and Turkmenistan",
+      "value": "2018, five",
+      "source": "https://www.dawn.com/news/1426714",
+      "source2": "https://en.radiofarda.com/a/russia-ratifies-caspian-convention-with-iran-still-holding-out/30195078.html"
+    },
+    {
+      "claim": "The convention prohibits the presence of armed forces not belonging to the five coastal states (Iran had not completed ratification as of Aug 2026)",
+      "value": "",
+      "source": "https://en.radiofarda.com/a/russia-ratifies-caspian-convention-with-iran-still-holding-out/30195078.html",
+      "source2": "https://www.gktoday.in/iran-ratifies-caspian-sea-convention/"
+    },
+    {
+      "claim": "Before the war, Iran's southern (Gulf) ports handled about 80% of its imports/trade",
+      "value": "80",
+      "source": "https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-iran-new-grain-terminal",
+      "source2": "https://maritime-executive.com/article/the-caspian-sea-is-busy-between-russia-and-iran"
+    },
+    {
+      "claim": "A U.S. naval blockade of Iranian ports began 13 April 2026 (reimposed in July); the southern ports were almost totally shut down",
+      "value": "2026",
+      "source": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4457255/us-to-blockade-ships-entering-or-exiting-iranian-ports/",
+      "source2": "https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-iran-new-grain-terminal"
+    },
+    {
+      "claim": "Northern (Caspian) ports' share of Iran's essential-goods imports rose from 18% (March) to about 30-31% (Sept 2026)",
+      "value": "18, 30",
+      "source": "https://www.aljazeera.com/economy/2026/9/27/can-iran-shift-trade-north-to-caspian-sea-as-war-impairs-strait-of-hormuz",
+      "source2": "https://oilprice.com/Energy/Energy-General/Winter-Threatens-to-Sever-Irans-Caspian-Lifeline.html"
+    },
+    {
+      "claim": "Russian grain is shipped across the Caspian from the Volga ports (Astrakhan, Olya) to Iranian ports including Bandar Anzali and Amirabad",
+      "value": "",
+      "source": "https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade/",
+      "source2": "https://oilprice.com/Energy/Energy-General/Winter-Threatens-to-Sever-Irans-Caspian-Lifeline.html"
+    },
+    {
+      "claim": "The Caspian is enclosed by the five coastal states, leaving the U.S. without direct access ('The US Navy cannot plow through the Caspian')",
+      "value": "",
+      "source": "https://www.rferl.org/a/us-iran-war-supply-trade-blockade-russia-caspian/33898178.html",
+      "source2": "https://www.rferl.org/a/caspian-lifeline-russia-iran-ukraine-shipping/33833672.html"
+    },
+    {
+      "claim": "In winter, Russia's Volga ports usually halt operations because of heavy ice (Astrakhan and Olya, roughly December to April)",
+      "value": "",
+      "source": "https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-iran-new-grain-terminal",
+      "source2": "https://oilprice.com/Energy/Energy-General/Winter-Threatens-to-Sever-Irans-Caspian-Lifeline.html"
+    }
+  ],
+  "sources": [
+    "https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade/",
+    "https://www.aljazeera.com/economy/2026/9/27/can-iran-shift-trade-north-to-caspian-sea-as-war-impairs-strait-of-hormuz",
+    "https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-iran-new-grain-terminal",
+    "https://maritime-executive.com/article/the-caspian-sea-is-busy-between-russia-and-iran",
+    "https://oilprice.com/Energy/Energy-General/Winter-Threatens-to-Sever-Irans-Caspian-Lifeline.html",
+    "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4457255/us-to-blockade-ships-entering-or-exiting-iranian-ports/",
+    "https://www.rferl.org/a/us-iran-war-supply-trade-blockade-russia-caspian/33898178.html",
+    "https://www.rferl.org/a/caspian-lifeline-russia-iran-ukraine-shipping/33833672.html",
+    "https://www.dawn.com/news/1426714",
+    "https://en.radiofarda.com/a/russia-ratifies-caspian-convention-with-iran-still-holding-out/30195078.html"
+  ]
+}

@@ -17,3 +17,6 @@
 - A `say` phrase must fall inside its own beat's words (before the next beat's `say`), or the element never shows (caught in the 2026-12-22-b preview).
 - Widescreen: markers near the top-left can sit behind headlines (2026-12-22-long, "1.8m barrels" beat); move `lat` so they sit mid-frame.
 - Fake-alignment preview: `npm install` in vendor/, then timeline.py, copy kit to vendor/projects/<id>, render.mjs --fps 1 --ss 0.5; tile frames with ffmpeg to review.
+- Every beat needs a `cam`, card and compare beats too, or timeline.py fails with KeyError 'cam' (2026-12-23-a preview).
+- To put a subject mid-frame at alt 1.5–2.4, set cam `lat` 2–4° north of it; a cam south of it pushes the subject up under the headlines.
+- Don't put a `say` on a headline's main line when its sub-line has none: the sub-line then shows alone first.
