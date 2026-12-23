@@ -22,3 +22,4 @@
 - Don't put a `say` on a headline's main line when its sub-line has none: the sub-line then shows alone first.
 - A question beat ("Why does it matter right now?") on a wide plain globe with tiny dots looks empty (2026-12-23-a); zoom to alt ~2.2 with a fill or route.
 - Openers on a far wide globe with one small circle (2026-12-22-b "Look at this map") make a weak first frame; open close on the subject with motion.
+- Polar views: the base globe had a dark ring at about 84.5-87.4°S (fixed in kit/assets/earth.jpg on 23 Dec); for Antarctica set cam `lat` -78 to -84 (never -90) so the continent sits mid-frame, not under the captions.
