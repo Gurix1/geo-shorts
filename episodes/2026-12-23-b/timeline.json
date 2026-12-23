@@ -1,0 +1,2303 @@
+{
+ "id": "2026-12-23-b",
+ "title": "Who owns Antarctica?",
+ "kind": "short",
+ "chapters": [],
+ "duration": 69.15,
+ "bgm": "docu_drone",
+ "markers": [
+  {
+   "name": "Great Wall",
+   "lat": -62.22,
+   "lon": -58.96,
+   "color": "red"
+  },
+  {
+   "name": "Zhongshan",
+   "lat": -69.37,
+   "lon": 76.37,
+   "color": "red"
+  },
+  {
+   "name": "Qinling",
+   "lat": -74.93,
+   "lon": 163.72,
+   "color": "red"
+  },
+  {
+   "name": "Vostok",
+   "lat": -78.46,
+   "lon": 106.84,
+   "color": "sky"
+  },
+  {
+   "name": "McMurdo",
+   "lat": -77.85,
+   "lon": 166.67,
+   "color": "white"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.0,
+   "t1": 6.957,
+   "cam": {
+    "lat": -78,
+    "lon": 110,
+    "alt": 2.7,
+    "tilt": 2,
+    "drift": 4,
+    "push": 0.04
+   },
+   "dots": [
+    "Zhongshan",
+    "Vostok"
+   ],
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "010",
+     "color": "sky",
+     "alpha": 0.22,
+     "say": "in a place",
+     "at": 2.547
+    }
+   ],
+   "flags": [
+    {
+     "code": "cn",
+     "marker": "Zhongshan",
+     "size": 90,
+     "dx": 0,
+     "dy": -20,
+     "say": "China",
+     "at": 0.92
+    },
+    {
+     "code": "ru",
+     "marker": "Vostok",
+     "size": 90,
+     "dx": 0,
+     "dy": -20,
+     "say": "Russia",
+     "at": 1.629
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Why build here?",
+     "size": 104,
+     "at": 0.05
+    },
+    {
+     "text": "no new land claims allowed",
+     "size": 58,
+     "weight": 700,
+     "color": "sky",
+     "say": "no new land claims",
+     "at": 3.507
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 6.957,
+   "t1": 9.23,
+   "cam": {
+    "lat": -80,
+    "lon": 40,
+    "alt": 2.8,
+    "tilt": 3,
+    "drift": 3
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "010",
+     "color": "white",
+     "alpha": 0.18,
+     "at": 7.007
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "First:",
+     "size": 100,
+     "at": 7.007
+    },
+    {
+     "text": "the rules",
+     "size": 100,
+     "color": "yellow",
+     "at": 7.307
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 9.23,
+   "t1": 12.983,
+   "cam": {
+    "lat": -66,
+    "lon": 30,
+    "alt": 3.0,
+    "tilt": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "card": {
+    "kicker": "The Antarctic Treaty, 1959",
+    "text": "Peaceful purposes only",
+    "sub": "First signed by 12 countries",
+    "source": "NTI; Japan MOFA",
+    "say": "A treaty from nineteen",
+    "at": 9.3
+   }
+  },
+  {
+   "t0": 12.983,
+   "t1": 18.032,
+   "cam": {
+    "lat": -77,
+    "lon": -40,
+    "alt": 2.3,
+    "tilt": 4,
+    "drift": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "010",
+     "color": "sky",
+     "alpha": 0.2,
+     "say": "every territorial claim",
+     "at": 14.987
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "No military bases",
+     "size": 96,
+     "at": 13.033
+    },
+    {
+     "text": "every claim frozen",
+     "size": 58,
+     "weight": 700,
+     "color": "sky",
+     "say": "every territorial claim",
+     "at": 14.987
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "warning",
+     "lat": -80,
+     "lon": -40,
+     "color": "red",
+     "size": 42,
+     "say": "military bases",
+     "at": 13.542
+    }
+   ]
+  },
+  {
+   "t0": 18.032,
+   "t1": 20.29,
+   "cam": {
+    "lat": -82,
+    "lon": 100,
+    "alt": 3.0,
+    "tilt": 2,
+    "drift": 3
+   },
+   "dots": "all",
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Research stations",
+     "size": 100,
+     "at": 18.082
+    },
+    {
+     "text": "allowed, and open to inspection",
+     "size": 58,
+     "weight": 700,
+     "at": 18.382
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 20.29,
+   "t1": 23.91,
+   "cam": {
+    "lat": -84,
+    "lon": 60,
+    "alt": 3.2,
+    "tilt": 2,
+    "drift": 2
+   },
+   "dots": null,
+   "focus": [
+    "Great Wall",
+    "Zhongshan",
+    "Qinling"
+   ],
+   "dimOthers": true,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "China",
+     "size": 100,
+     "flag": "cn",
+     "at": 20.34
+    },
+    {
+     "text": "3 open all year",
+     "size": 58,
+     "weight": 700,
+     "color": "yellow",
+     "say": "three open all year",
+     "at": 22.267
+    }
+   ],
+   "labels": [
+    {
+     "text": "Great Wall",
+     "marker": "Great Wall",
+     "dx": 30,
+     "dy": -20,
+     "align": "left",
+     "size": 38,
+     "say": "three open",
+     "at": 22.267
+    },
+    {
+     "text": "Zhongshan",
+     "marker": "Zhongshan",
+     "dx": 30,
+     "dy": -20,
+     "align": "left",
+     "size": 38,
+     "say": "three open",
+     "at": 22.267
+    },
+    {
+     "text": "Qinling",
+     "marker": "Qinling",
+     "dx": -30,
+     "dy": -20,
+     "align": "right",
+     "size": 38,
+     "say": "three open",
+     "at": 22.267
+    }
+   ],
+   "arcs": [],
+   "counter": {
+    "value": 5,
+    "label": "Chinese stations",
+    "say": "China has five",
+    "size": 150,
+    "at": 20.36
+   },
+   "props": []
+  },
+  {
+   "t0": 23.91,
+   "t1": 28.21,
+   "cam": {
+    "lat": -71.5,
+    "lon": 163.7,
+    "alt": 1.65,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [
+    "Qinling"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [
+    {
+     "code": "cn",
+     "marker": "Qinling",
+     "size": 90,
+     "dx": 0,
+     "dy": -20,
+     "say": "Qinling",
+     "at": 25.32
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Qinling",
+     "size": 108,
+     "color": "yellow",
+     "at": 23.96
+    },
+    {
+     "text": "opened 2024, Ross Sea",
+     "size": 58,
+     "weight": 700,
+     "say": "twenty twenty-four",
+     "at": 26.794
+    }
+   ],
+   "labels": [
+    {
+     "text": "Ross Sea",
+     "lat": -73.5,
+     "lon": 178,
+     "color": "sky",
+     "size": 40,
+     "at": 24.26
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 28.21,
+   "t1": 31.97,
+   "cam": {
+    "lat": -74,
+    "lon": -120,
+    "alt": 2.3,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [
+    {
+     "lat": -79,
+     "lon": -120,
+     "radius": 2.5,
+     "to": 5,
+     "color": "yellow",
+     "alpha": 0.25,
+     "hold": 0,
+     "say": "no country claims",
+     "at": 30.147,
+     "t1": 31.97
+    }
+   ],
+   "headline": [
+    {
+     "text": "Station No. 6",
+     "size": 100,
+     "color": "yellow",
+     "at": 28.26
+    },
+    {
+     "text": "planned on unclaimed land",
+     "size": 58,
+     "weight": 700,
+     "say": "no country claims",
+     "at": 30.147
+    }
+   ],
+   "labels": [
+    {
+     "text": "Marie Byrd Land",
+     "lat": -78,
+     "lon": -120,
+     "color": "white",
+     "size": 40,
+     "say": "no country claims",
+     "at": 30.147
+    }
+   ],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "pin",
+     "lat": -77,
+     "lon": -125,
+     "color": "yellow",
+     "size": 40,
+     "say": "A sixth",
+     "at": 28.28
+    }
+   ]
+  },
+  {
+   "t0": 31.97,
+   "t1": 36.381,
+   "cam": {
+    "lat": -75,
+    "lon": 106.8,
+    "alt": 2.2,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [
+    "Vostok"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [
+    {
+     "code": "ru",
+     "marker": "Vostok",
+     "size": 90,
+     "dx": 0,
+     "dy": -20,
+     "at": 32.32
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Russia",
+     "size": 104,
+     "flag": "ru",
+     "at": 32.02
+    },
+    {
+     "text": "5 year-round stations",
+     "size": 58,
+     "weight": 700,
+     "color": "sky",
+     "say": "five year-round",
+     "at": 33.576
+    }
+   ],
+   "labels": [
+    {
+     "text": "Vostok",
+     "marker": "Vostok",
+     "dx": 30,
+     "dy": 10,
+     "align": "left",
+     "size": 40,
+     "at": 32.32
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 36.381,
+   "t1": 40.47,
+   "cam": {
+    "lat": -50,
+    "lon": 60,
+    "alt": 4.4,
+    "drift": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       10,
+       40
+      ],
+      [
+       -20,
+       38
+      ],
+      [
+       -45,
+       34
+      ],
+      [
+       -70,
+       25
+      ],
+      [
+       -85,
+       0
+      ],
+      [
+       -80,
+       -100
+      ],
+      [
+       -60,
+       -130
+      ],
+      [
+       -30,
+       -138
+      ],
+      [
+       0,
+       -140
+      ]
+     ],
+     "color": "sky",
+     "icon": false,
+     "dur": 2.2,
+     "dashed": true,
+     "hold": 1,
+     "say": "Polar satellites",
+     "at": 37.747,
+     "t1": 43.37
+    },
+    {
+     "points": [
+      [
+       10,
+       120
+      ],
+      [
+       -20,
+       118
+      ],
+      [
+       -45,
+       112
+      ],
+      [
+       -70,
+       100
+      ],
+      [
+       -86,
+       60
+      ],
+      [
+       -78,
+       -30
+      ],
+      [
+       -55,
+       -50
+      ],
+      [
+       -25,
+       -58
+      ],
+      [
+       5,
+       -60
+      ]
+     ],
+     "color": "sky",
+     "icon": false,
+     "dur": 2.2,
+     "dashed": true,
+     "hold": 1,
+     "say": "pass overhead",
+     "at": 39.32,
+     "t1": 43.37
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Second:",
+     "size": 100,
+     "at": 36.431
+    },
+    {
+     "text": "the sky",
+     "size": 100,
+     "color": "yellow",
+     "at": 36.731
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 40.47,
+   "t1": 43.37,
+   "cam": {
+    "lat": -66,
+    "lon": 76.4,
+    "alt": 2.0,
+    "tilt": 6
+   },
+   "dots": null,
+   "focus": [
+    "Zhongshan"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [
+    {
+     "lat": -69.37,
+     "lon": 76.37,
+     "radius": 0.6,
+     "to": 3.5,
+     "color": "sky",
+     "alpha": 0.22,
+     "say": "download their data",
+     "at": 41.782,
+     "t1": 43.37
+    }
+   ],
+   "headline": [
+    {
+     "text": "Ground stations",
+     "size": 96,
+     "at": 40.52
+    },
+    {
+     "text": "download satellite data",
+     "size": 58,
+     "weight": 700,
+     "color": "sky",
+     "say": "download their data",
+     "at": 41.782
+    }
+   ],
+   "labels": [
+    {
+     "text": "Zhongshan",
+     "marker": "Zhongshan",
+     "dx": 30,
+     "dy": -20,
+     "align": "left",
+     "size": 40,
+     "at": 40.82
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 43.37,
+   "t1": 46.83,
+   "cam": {
+    "lat": -74,
+    "lon": 166,
+    "alt": 2.0,
+    "tilt": 6
+   },
+   "dots": null,
+   "focus": [
+    "McMurdo"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [
+    {
+     "code": "us",
+     "marker": "McMurdo",
+     "size": 90,
+     "dx": 0,
+     "dy": -20,
+     "at": 43.72
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "U.S. concern",
+     "size": 100,
+     "flag": "us",
+     "at": 43.42
+    },
+    {
+     "text": "possible military use",
+     "size": 58,
+     "weight": 700,
+     "color": "orange",
+     "say": "help militaries",
+     "at": 45.608
+    }
+   ],
+   "labels": [
+    {
+     "text": "McMurdo (U.S.)",
+     "marker": "McMurdo",
+     "dx": 30,
+     "dy": 14,
+     "align": "left",
+     "size": 38,
+     "at": 43.72
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 46.83,
+   "t1": 51.487,
+   "cam": {
+    "lat": -72.5,
+    "lon": 162,
+    "alt": 1.85,
+    "tilt": 6
+   },
+   "dots": null,
+   "focus": [
+    "Qinling"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [
+    {
+     "code": "cn",
+     "marker": "Qinling",
+     "size": 90,
+     "dx": 0,
+     "dy": -20,
+     "at": 47.18
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Beijing:",
+     "size": 100,
+     "flag": "cn",
+     "at": 46.88
+    },
+    {
+     "text": "no geopolitical motive",
+     "size": 58,
+     "weight": 700,
+     "color": "sky",
+     "at": 47.18
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 51.487,
+   "t1": 52.701,
+   "cam": {
+    "lat": -80,
+    "lon": 0,
+    "alt": 2.7,
+    "tilt": 3,
+    "drift": 3
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [
+    {
+     "lat": -82,
+     "lon": 0,
+     "radius": 6,
+     "to": 14,
+     "color": "white",
+     "alpha": 0.3,
+     "say": "the ice",
+     "at": 51.8,
+     "t1": 52.701
+    }
+   ],
+   "headline": [
+    {
+     "text": "Third:",
+     "size": 100,
+     "at": 51.537
+    },
+    {
+     "text": "the ice",
+     "size": 100,
+     "color": "yellow",
+     "at": 51.837
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 52.701,
+   "t1": 59.712,
+   "cam": {
+    "lat": -70,
+    "lon": 10,
+    "alt": 2.8
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "timeline": {
+    "title": "Antarctica's rules",
+    "events": [
+     {
+      "year": 1959,
+      "text": "Treaty: peaceful use only",
+      "at": 52.751
+     },
+     {
+      "year": 1991,
+      "text": "Mining banned (Madrid Protocol)",
+      "say": "Mining is banned",
+      "at": 52.771
+     },
+     {
+      "year": 2048,
+      "text": "Review can be requested",
+      "say": "twenty forty-eight",
+      "at": 55.457
+     }
+    ],
+    "at": 52.751
+   }
+  },
+  {
+   "t0": 59.712,
+   "t1": 62.539,
+   "cam": {
+    "lat": -82,
+    "lon": 140,
+    "alt": 3.0,
+    "tilt": 2,
+    "drift": 4
+   },
+   "dots": null,
+   "focus": [
+    "Great Wall",
+    "Zhongshan",
+    "Qinling",
+    "Vostok",
+    "McMurdo"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "010",
+     "color": "sky",
+     "alpha": 0.3,
+     "at": 59.762
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "For now:",
+     "size": 100,
+     "at": 59.762
+    },
+    {
+     "text": "claims stay frozen",
+     "size": 64,
+     "weight": 700,
+     "color": "sky",
+     "say": "claims stay frozen",
+     "at": 60.769
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 62.539,
+   "t1": 69.15,
+   "cam": {
+    "lat": -80,
+    "lon": 170,
+    "alt": 2.6,
+    "tilt": 3,
+    "drift": 3
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [
+    {
+     "lat": -74.93,
+     "lon": 163.72,
+     "radius": 0.5,
+     "to": 4,
+     "color": "red",
+     "alpha": 0.2,
+     "say": "better placed",
+     "at": 65.215,
+     "t1": 70.15
+    },
+    {
+     "lat": -78.46,
+     "lon": 106.84,
+     "radius": 0.5,
+     "to": 4,
+     "color": "red",
+     "alpha": 0.2,
+     "say": "better placed",
+     "at": 65.215,
+     "t1": 70.15
+    }
+   ],
+   "headline": [
+    {
+     "text": "But builders now",
+     "size": 96,
+     "at": 62.589
+    },
+    {
+     "text": "may be better placed",
+     "size": 58,
+     "weight": 700,
+     "color": "red",
+     "say": "better placed",
+     "at": 65.215
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  }
+ ],
+ "cams": [
+  {
+   "t0": 0.0,
+   "cam": {
+    "lat": -78,
+    "lon": 110,
+    "alt": 2.7,
+    "tilt": 2,
+    "drift": 4,
+    "push": 0.04
+   }
+  },
+  {
+   "t0": 3.507,
+   "cam": {
+    "lat": -80,
+    "lon": 125,
+    "alt": 2.4,
+    "tilt": 3
+   }
+  },
+  {
+   "t0": 6.957,
+   "cam": {
+    "lat": -80,
+    "lon": 40,
+    "alt": 2.8,
+    "tilt": 3,
+    "drift": 3
+   }
+  },
+  {
+   "t0": 9.23,
+   "cam": {
+    "lat": -66,
+    "lon": 30,
+    "alt": 3.0,
+    "tilt": 2
+   }
+  },
+  {
+   "t0": 12.983,
+   "cam": {
+    "lat": -77,
+    "lon": -40,
+    "alt": 2.3,
+    "tilt": 4,
+    "drift": 2
+   }
+  },
+  {
+   "t0": 18.032,
+   "cam": {
+    "lat": -82,
+    "lon": 100,
+    "alt": 3.0,
+    "tilt": 2,
+    "drift": 3
+   }
+  },
+  {
+   "t0": 20.29,
+   "cam": {
+    "lat": -84,
+    "lon": 60,
+    "alt": 3.2,
+    "tilt": 2,
+    "drift": 2
+   }
+  },
+  {
+   "t0": 23.91,
+   "cam": {
+    "lat": -71.5,
+    "lon": 163.7,
+    "alt": 1.65,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 26.794,
+   "cam": {
+    "lat": -72.2,
+    "lon": 164.5,
+    "alt": 1.5,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 28.21,
+   "cam": {
+    "lat": -74,
+    "lon": -120,
+    "alt": 2.3,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 31.97,
+   "cam": {
+    "lat": -75,
+    "lon": 106.8,
+    "alt": 2.2,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 36.381,
+   "cam": {
+    "lat": -50,
+    "lon": 60,
+    "alt": 4.4,
+    "drift": 5
+   }
+  },
+  {
+   "t0": 40.47,
+   "cam": {
+    "lat": -66,
+    "lon": 76.4,
+    "alt": 2.0,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 43.37,
+   "cam": {
+    "lat": -74,
+    "lon": 166,
+    "alt": 2.0,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 46.83,
+   "cam": {
+    "lat": -72.5,
+    "lon": 162,
+    "alt": 1.85,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 51.487,
+   "cam": {
+    "lat": -80,
+    "lon": 0,
+    "alt": 2.7,
+    "tilt": 3,
+    "drift": 3
+   }
+  },
+  {
+   "t0": 52.701,
+   "cam": {
+    "lat": -70,
+    "lon": 10,
+    "alt": 2.8
+   }
+  },
+  {
+   "t0": 55.457,
+   "cam": {
+    "lat": -80,
+    "lon": 40,
+    "alt": 2.6
+   }
+  },
+  {
+   "t0": 59.712,
+   "cam": {
+    "lat": -82,
+    "lon": 140,
+    "alt": 3.0,
+    "tilt": 2,
+    "drift": 4
+   }
+  },
+  {
+   "t0": 62.539,
+   "cam": {
+    "lat": -80,
+    "lon": 170,
+    "alt": 2.6,
+    "tilt": 3,
+    "drift": 3
+   }
+  },
+  {
+   "t0": 66.209,
+   "cam": {
+    "lat": -82,
+    "lon": 150,
+    "alt": 2.9,
+    "tilt": 2
+   }
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.47,
+   "t1": 1.43,
+   "words": [
+    {
+     "w": "Why",
+     "t": 0.47
+    },
+    {
+     "w": "are",
+     "t": 0.71
+    },
+    {
+     "w": "China",
+     "t": 0.97
+    }
+   ]
+  },
+  {
+   "t0": 1.43,
+   "t1": 2.597,
+   "words": [
+    {
+     "w": "and",
+     "t": 1.43
+    },
+    {
+     "w": "Russia",
+     "t": 1.679
+    },
+    {
+     "w": "building",
+     "t": 2.143
+    }
+   ]
+  },
+  {
+   "t0": 2.597,
+   "t1": 3.25,
+   "words": [
+    {
+     "w": "in",
+     "t": 2.597
+    },
+    {
+     "w": "a",
+     "t": 2.69
+    },
+    {
+     "w": "place",
+     "t": 2.81
+    }
+   ]
+  },
+  {
+   "t0": 3.25,
+   "t1": 4.467,
+   "words": [
+    {
+     "w": "where",
+     "t": 3.25
+    },
+    {
+     "w": "no",
+     "t": 3.557
+    },
+    {
+     "w": "new",
+     "t": 3.85
+    },
+    {
+     "w": "land",
+     "t": 4.154
+    }
+   ]
+  },
+  {
+   "t0": 4.467,
+   "t1": 6.11,
+   "words": [
+    {
+     "w": "claims",
+     "t": 4.467
+    },
+    {
+     "w": "are",
+     "t": 4.85
+    },
+    {
+     "w": "allowed?",
+     "t": 5.04
+    }
+   ]
+  },
+  {
+   "t0": 7.077,
+   "t1": 7.87,
+   "words": [
+    {
+     "w": "First",
+     "t": 7.077
+    }
+   ]
+  },
+  {
+   "t0": 7.87,
+   "t1": 9.35,
+   "words": [
+    {
+     "w": "the",
+     "t": 7.87
+    },
+    {
+     "w": "rules",
+     "t": 8.037
+    }
+   ]
+  },
+  {
+   "t0": 9.35,
+   "t1": 10.026,
+   "words": [
+    {
+     "w": "A",
+     "t": 9.35
+    },
+    {
+     "w": "treaty",
+     "t": 9.667
+    }
+   ]
+  },
+  {
+   "t0": 10.026,
+   "t1": 10.557,
+   "words": [
+    {
+     "w": "from",
+     "t": 10.026
+    },
+    {
+     "w": "nineteen",
+     "t": 10.134
+    }
+   ]
+  },
+  {
+   "t0": 10.557,
+   "t1": 11.661,
+   "words": [
+    {
+     "w": "fifty-nine",
+     "t": 10.557
+    },
+    {
+     "w": "keeps",
+     "t": 11.21
+    }
+   ]
+  },
+  {
+   "t0": 11.661,
+   "t1": 13.103,
+   "words": [
+    {
+     "w": "Antarctica",
+     "t": 11.661
+    },
+    {
+     "w": "peaceful",
+     "t": 12.241
+    }
+   ]
+  },
+  {
+   "t0": 13.103,
+   "t1": 14.91,
+   "words": [
+    {
+     "w": "No",
+     "t": 13.103
+    },
+    {
+     "w": "military",
+     "t": 13.592
+    },
+    {
+     "w": "bases",
+     "t": 14.17
+    }
+   ]
+  },
+  {
+   "t0": 14.91,
+   "t1": 15.43,
+   "words": [
+    {
+     "w": "and",
+     "t": 14.91
+    },
+    {
+     "w": "every",
+     "t": 15.037
+    }
+   ]
+  },
+  {
+   "t0": 15.43,
+   "t1": 16.57,
+   "words": [
+    {
+     "w": "territorial",
+     "t": 15.43
+    },
+    {
+     "w": "claim",
+     "t": 16.157
+    }
+   ]
+  },
+  {
+   "t0": 16.57,
+   "t1": 17.95,
+   "words": [
+    {
+     "w": "is",
+     "t": 16.57
+    },
+    {
+     "w": "frozen",
+     "t": 16.81
+    }
+   ]
+  },
+  {
+   "t0": 18.152,
+   "t1": 19.183,
+   "words": [
+    {
+     "w": "So",
+     "t": 18.152
+    },
+    {
+     "w": "countries",
+     "t": 18.226
+    },
+    {
+     "w": "build",
+     "t": 18.797
+    }
+   ]
+  },
+  {
+   "t0": 19.183,
+   "t1": 20.41,
+   "words": [
+    {
+     "w": "research",
+     "t": 19.183
+    },
+    {
+     "w": "stations",
+     "t": 19.672
+    }
+   ]
+  },
+  {
+   "t0": 20.41,
+   "t1": 22.317,
+   "words": [
+    {
+     "w": "China",
+     "t": 20.41
+    },
+    {
+     "w": "has",
+     "t": 21.27
+    },
+    {
+     "w": "five",
+     "t": 21.562
+    }
+   ]
+  },
+  {
+   "t0": 22.317,
+   "t1": 24.03,
+   "words": [
+    {
+     "w": "three",
+     "t": 22.317
+    },
+    {
+     "w": "open",
+     "t": 22.73
+    },
+    {
+     "w": "all",
+     "t": 23.11
+    },
+    {
+     "w": "year",
+     "t": 23.386
+    }
+   ]
+  },
+  {
+   "t0": 24.03,
+   "t1": 25.37,
+   "words": [
+    {
+     "w": "The",
+     "t": 24.03
+    },
+    {
+     "w": "newest",
+     "t": 24.639
+    }
+   ]
+  },
+  {
+   "t0": 25.37,
+   "t1": 26.227,
+   "words": [
+    {
+     "w": "Qinling",
+     "t": 25.37
+    }
+   ]
+  },
+  {
+   "t0": 26.227,
+   "t1": 26.844,
+   "words": [
+    {
+     "w": "opened",
+     "t": 26.227
+    },
+    {
+     "w": "in",
+     "t": 26.65
+    }
+   ]
+  },
+  {
+   "t0": 26.844,
+   "t1": 28.33,
+   "words": [
+    {
+     "w": "twenty",
+     "t": 26.844
+    },
+    {
+     "w": "twenty-four",
+     "t": 27.096
+    }
+   ]
+  },
+  {
+   "t0": 28.33,
+   "t1": 29.36,
+   "words": [
+    {
+     "w": "A",
+     "t": 28.33
+    },
+    {
+     "w": "sixth",
+     "t": 28.73
+    },
+    {
+     "w": "is",
+     "t": 29.183
+    }
+   ]
+  },
+  {
+   "t0": 29.36,
+   "t1": 30.46,
+   "words": [
+    {
+     "w": "planned",
+     "t": 29.36
+    },
+    {
+     "w": "where",
+     "t": 29.89
+    },
+    {
+     "w": "no",
+     "t": 30.197
+    }
+   ]
+  },
+  {
+   "t0": 30.46,
+   "t1": 32.09,
+   "words": [
+    {
+     "w": "country",
+     "t": 30.46
+    },
+    {
+     "w": "claims",
+     "t": 30.879
+    },
+    {
+     "w": "land",
+     "t": 31.386
+    }
+   ]
+  },
+  {
+   "t0": 32.09,
+   "t1": 33.626,
+   "words": [
+    {
+     "w": "Russia",
+     "t": 32.09
+    },
+    {
+     "w": "runs",
+     "t": 33.146
+    }
+   ]
+  },
+  {
+   "t0": 33.626,
+   "t1": 36.07,
+   "words": [
+    {
+     "w": "five",
+     "t": 33.626
+    },
+    {
+     "w": "year-round",
+     "t": 34.074
+    }
+   ]
+  },
+  {
+   "t0": 36.501,
+   "t1": 36.91,
+   "words": [
+    {
+     "w": "Second",
+     "t": 36.501
+    }
+   ]
+  },
+  {
+   "t0": 36.91,
+   "t1": 37.797,
+   "words": [
+    {
+     "w": "the",
+     "t": 36.91
+    },
+    {
+     "w": "sky",
+     "t": 37.11
+    }
+   ]
+  },
+  {
+   "t0": 37.797,
+   "t1": 39.37,
+   "words": [
+    {
+     "w": "Polar",
+     "t": 37.797
+    },
+    {
+     "w": "satellites",
+     "t": 38.781
+    }
+   ]
+  },
+  {
+   "t0": 39.37,
+   "t1": 40.59,
+   "words": [
+    {
+     "w": "pass",
+     "t": 39.37
+    },
+    {
+     "w": "overhead",
+     "t": 39.77
+    }
+   ]
+  },
+  {
+   "t0": 40.59,
+   "t1": 41.274,
+   "words": [
+    {
+     "w": "and",
+     "t": 40.59
+    },
+    {
+     "w": "stations",
+     "t": 40.712
+    }
+   ]
+  },
+  {
+   "t0": 41.274,
+   "t1": 41.832,
+   "words": [
+    {
+     "w": "here",
+     "t": 41.274
+    },
+    {
+     "w": "can",
+     "t": 41.59
+    }
+   ]
+  },
+  {
+   "t0": 41.832,
+   "t1": 43.49,
+   "words": [
+    {
+     "w": "download",
+     "t": 41.832
+    },
+    {
+     "w": "their",
+     "t": 42.357
+    },
+    {
+     "w": "data",
+     "t": 42.57
+    }
+   ]
+  },
+  {
+   "t0": 43.49,
+   "t1": 44.637,
+   "words": [
+    {
+     "w": "U.S.",
+     "t": 43.49
+    },
+    {
+     "w": "officials",
+     "t": 44.138
+    }
+   ]
+  },
+  {
+   "t0": 44.637,
+   "t1": 45.658,
+   "words": [
+    {
+     "w": "worry",
+     "t": 44.637
+    },
+    {
+     "w": "that",
+     "t": 45.034
+    },
+    {
+     "w": "could",
+     "t": 45.343
+    }
+   ]
+  },
+  {
+   "t0": 45.658,
+   "t1": 46.95,
+   "words": [
+    {
+     "w": "help",
+     "t": 45.658
+    },
+    {
+     "w": "militaries",
+     "t": 45.917
+    }
+   ]
+  },
+  {
+   "t0": 46.95,
+   "t1": 48.792,
+   "words": [
+    {
+     "w": "Beijing",
+     "t": 46.95
+    },
+    {
+     "w": "denies",
+     "t": 47.999
+    },
+    {
+     "w": "any",
+     "t": 48.49
+    }
+   ]
+  },
+  {
+   "t0": 48.792,
+   "t1": 50.67,
+   "words": [
+    {
+     "w": "geopolitical",
+     "t": 48.792
+    },
+    {
+     "w": "motive",
+     "t": 49.61
+    }
+   ]
+  },
+  {
+   "t0": 51.607,
+   "t1": 51.85,
+   "words": [
+    {
+     "w": "Third",
+     "t": 51.607
+    }
+   ]
+  },
+  {
+   "t0": 51.85,
+   "t1": 52.821,
+   "words": [
+    {
+     "w": "the",
+     "t": 51.85
+    },
+    {
+     "w": "ice",
+     "t": 52.21
+    }
+   ]
+  },
+  {
+   "t0": 52.821,
+   "t1": 55.0,
+   "words": [
+    {
+     "w": "Mining",
+     "t": 52.821
+    },
+    {
+     "w": "is",
+     "t": 53.93
+    },
+    {
+     "w": "banned",
+     "t": 54.17
+    }
+   ]
+  },
+  {
+   "t0": 55.0,
+   "t1": 55.507,
+   "words": [
+    {
+     "w": "But",
+     "t": 55.0
+    },
+    {
+     "w": "after",
+     "t": 55.25
+    }
+   ]
+  },
+  {
+   "t0": 55.507,
+   "t1": 56.776,
+   "words": [
+    {
+     "w": "twenty",
+     "t": 55.507
+    },
+    {
+     "w": "forty-eight",
+     "t": 55.903
+    }
+   ]
+  },
+  {
+   "t0": 56.776,
+   "t1": 57.818,
+   "words": [
+    {
+     "w": "treaty",
+     "t": 56.776
+    },
+    {
+     "w": "members",
+     "t": 57.11
+    },
+    {
+     "w": "can",
+     "t": 57.59
+    }
+   ]
+  },
+  {
+   "t0": 57.818,
+   "t1": 59.832,
+   "words": [
+    {
+     "w": "call",
+     "t": 57.818
+    },
+    {
+     "w": "for",
+     "t": 58.07
+    },
+    {
+     "w": "a",
+     "t": 58.29
+    },
+    {
+     "w": "review",
+     "t": 58.421
+    }
+   ]
+  },
+  {
+   "t0": 59.832,
+   "t1": 60.619,
+   "words": [
+    {
+     "w": "So",
+     "t": 59.832
+    },
+    {
+     "w": "for",
+     "t": 59.899
+    },
+    {
+     "w": "now",
+     "t": 60.119
+    }
+   ]
+  },
+  {
+   "t0": 60.619,
+   "t1": 61.379,
+   "words": [
+    {
+     "w": "the",
+     "t": 60.619
+    },
+    {
+     "w": "claims",
+     "t": 60.819
+    }
+   ]
+  },
+  {
+   "t0": 61.379,
+   "t1": 62.659,
+   "words": [
+    {
+     "w": "stay",
+     "t": 61.379
+    },
+    {
+     "w": "frozen",
+     "t": 61.79
+    }
+   ]
+  },
+  {
+   "t0": 62.659,
+   "t1": 64.279,
+   "words": [
+    {
+     "w": "But",
+     "t": 62.659
+    },
+    {
+     "w": "whoever",
+     "t": 63.429
+    },
+    {
+     "w": "builds",
+     "t": 63.836
+    }
+   ]
+  },
+  {
+   "t0": 64.279,
+   "t1": 65.265,
+   "words": [
+    {
+     "w": "now",
+     "t": 64.279
+    },
+    {
+     "w": "could",
+     "t": 64.646
+    },
+    {
+     "w": "be",
+     "t": 65.059
+    }
+   ]
+  },
+  {
+   "t0": 65.265,
+   "t1": 66.752,
+   "words": [
+    {
+     "w": "better",
+     "t": 65.265
+    },
+    {
+     "w": "placed",
+     "t": 65.619
+    },
+    {
+     "w": "if",
+     "t": 66.259
+    },
+    {
+     "w": "the",
+     "t": 66.599
+    }
+   ]
+  },
+  {
+   "t0": 66.752,
+   "t1": 68.759,
+   "words": [
+    {
+     "w": "rules",
+     "t": 66.752
+    },
+    {
+     "w": "ever",
+     "t": 67.283
+    },
+    {
+     "w": "change",
+     "t": 67.63
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 3.51,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 6.86,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 7.31,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 9.13,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 12.88,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 14.99,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 17.93,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 18.38,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 20.19,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 21.76,
+   "sfx": "impact",
+   "gain": 0.3
+  },
+  {
+   "t": 22.27,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 23.81,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 26.79,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 28.11,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 30.15,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 31.87,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 33.58,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 36.28,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 36.73,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 37.75,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 39.32,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 40.37,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 41.78,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 43.27,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 45.61,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 46.73,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 47.18,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 51.39,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 51.84,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 52.6,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 59.61,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 60.77,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 62.44,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 62.64,
+   "sfx": "impact",
+   "gain": 0.4
+  },
+  {
+   "t": 65.22,
+   "sfx": "data_tick",
+   "gain": 0.22
+  }
+ ],
+ "thumbnail": {
+  "lines": [
+   {
+    "text": "WHO OWNS",
+    "color": "white",
+    "size": 150
+   },
+   {
+    "text": "ANTARCTICA?",
+    "color": "yellow",
+    "size": 150
+   }
+  ],
+  "at": 61.312000000000005
+ },
+ "patches": [
+  {
+   "file": "hires_0.jpg",
+   "lat0": -85,
+   "lat1": -61.0,
+   "lon0": -85.71428571428572,
+   "lon1": 5.714285714285715
+  },
+  {
+   "file": "hires_1.jpg",
+   "lat0": -85,
+   "lat1": -57.599999999999994,
+   "lon0": 119.42857142857142,
+   "lon1": 180
+  },
+  {
+   "file": "hires_2.jpg",
+   "lat0": -85,
+   "lat1": -58.0,
+   "lon0": -165.71428571428572,
+   "lon1": -74.28571428571428
+  },
+  {
+   "file": "hires_3.jpg",
+   "lat0": -85,
+   "lat1": -50.0,
+   "lon0": 37.062506630812194,
+   "lon1": 152.5142857142857
+  }
+ ]
+}
