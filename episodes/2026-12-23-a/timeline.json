@@ -1,0 +1,2171 @@
+{
+ "id": "2026-12-23-a",
+ "title": "The blockade's blind spot",
+ "kind": "short",
+ "chapters": [],
+ "duration": 57.71,
+ "bgm": "docu_drone",
+ "markers": [
+  {
+   "name": "Aktau",
+   "lat": 43.65,
+   "lon": 51.17,
+   "color": "white"
+  },
+  {
+   "name": "Astrakhan",
+   "lat": 46.35,
+   "lon": 48.03,
+   "color": "sky"
+  },
+  {
+   "name": "Olya",
+   "lat": 45.78,
+   "lon": 47.55,
+   "color": "sky"
+  },
+  {
+   "name": "Bandar Anzali",
+   "lat": 37.47,
+   "lon": 49.46,
+   "color": "orange"
+  },
+  {
+   "name": "Amirabad",
+   "lat": 36.86,
+   "lon": 53.37,
+   "color": "orange"
+  },
+  {
+   "name": "Bandar Abbas",
+   "lat": 27.18,
+   "lon": 56.27,
+   "color": "orange"
+  },
+  {
+   "name": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "color": "red"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.0,
+   "t1": 4.027,
+   "cam": {
+    "lat": 37,
+    "lon": 50,
+    "alt": 4.3,
+    "drift": 1
+   },
+   "dots": [
+    "Aktau"
+   ],
+   "focus": [
+    "Aktau"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [
+    {
+     "code": "kz",
+     "lat": 47.5,
+     "lon": 60.0,
+     "size": 70,
+     "say": "five leaders",
+     "at": 2.04
+    },
+    {
+     "code": "ru",
+     "lat": 49.5,
+     "lon": 45.5,
+     "size": 70,
+     "say": "five leaders",
+     "at": 2.04
+    },
+    {
+     "code": "az",
+     "lat": 40.5,
+     "lon": 47.6,
+     "size": 70,
+     "say": "five leaders",
+     "at": 2.04
+    },
+    {
+     "code": "tm",
+     "lat": 39.0,
+     "lon": 59.5,
+     "size": 70,
+     "say": "five leaders",
+     "at": 2.04
+    },
+    {
+     "code": "ir",
+     "lat": 33.5,
+     "lon": 53.0,
+     "size": 70,
+     "say": "five leaders",
+     "at": 2.04
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "August 2018",
+     "size": 110,
+     "color": "sky",
+     "at": 0.05
+    },
+    {
+     "text": "Aktau, Kazakhstan",
+     "size": 60,
+     "weight": 700,
+     "flag": "kz",
+     "at": 0.35
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 4.027,
+   "t1": 7.152,
+   "cam": {
+    "lat": 44.5,
+    "lon": 50.6,
+    "alt": 2.1,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [
+    {
+     "lat": 41.8,
+     "lon": 50.6,
+     "radius": 3.5,
+     "to": 5.2,
+     "color": "sky",
+     "alpha": 0.22,
+     "say": "no way out",
+     "at": 5.347,
+     "t1": 7.152
+    }
+   ],
+   "headline": [
+    {
+     "text": "A sea",
+     "size": 104,
+     "at": 4.077
+    },
+    {
+     "text": "with no way out",
+     "size": 64,
+     "weight": 700,
+     "color": "sky",
+     "say": "no way out",
+     "at": 5.347
+    }
+   ],
+   "labels": [
+    {
+     "text": "Caspian Sea",
+     "lat": 42.2,
+     "lon": 50.6,
+     "color": "white",
+     "size": 44,
+     "at": 4.377
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 7.152,
+   "t1": 12.045,
+   "cam": {
+    "lat": 44,
+    "lon": 50.5,
+    "alt": 2.4,
+    "tilt": 3
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "card": {
+    "kicker": "Aktau, 12 August 2018",
+    "text": "No foreign armed forces",
+    "sub": "Caspian Sea convention, signed by all five coastal states",
+    "source": "Dawn; RFE/RL",
+    "say": "They signed a deal",
+    "at": 7.222
+   }
+  },
+  {
+   "t0": 12.045,
+   "t1": 18.099,
+   "cam": {
+    "lat": 33,
+    "lon": 52,
+    "alt": 4.2,
+    "drift": 1.5
+   },
+   "dots": [
+    "Bandar Anzali",
+    "Amirabad",
+    "Bandar Abbas"
+   ],
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Why does it",
+     "size": 96,
+     "at": 12.095
+    },
+    {
+     "text": "matter right now?",
+     "size": 96,
+     "color": "sky",
+     "say": "right now",
+     "at": 14.803
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 18.099,
+   "t1": 22.853,
+   "cam": {
+    "lat": 29.5,
+    "lon": 55.5,
+    "alt": 2.1,
+    "tilt": 6
+   },
+   "dots": null,
+   "focus": [
+    "Bandar Abbas"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "364",
+     "color": "orange",
+     "alpha": 0.22,
+     "say": "southern ports",
+     "at": 19.519
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "~80%",
+     "size": 120,
+     "color": "yellow",
+     "at": 18.149
+    },
+    {
+     "text": "of Iran's trade: southern ports",
+     "size": 56,
+     "weight": 700,
+     "at": 18.449
+    }
+   ],
+   "labels": [
+    {
+     "text": "Bandar Abbas",
+     "marker": "Bandar Abbas",
+     "dx": 30,
+     "dy": -20,
+     "align": "left",
+     "size": 40,
+     "at": 18.449
+    }
+   ],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "ship",
+     "lat": 25.4,
+     "lon": 57.6,
+     "to": {
+      "lat": 26.95,
+      "lon": 56.3
+     },
+     "dur": 2.5,
+     "color": "white",
+     "size": 36,
+     "say": "southern ports",
+     "at": 19.519
+    }
+   ]
+  },
+  {
+   "t0": 22.853,
+   "t1": 26.933,
+   "cam": {
+    "lat": 28.3,
+    "lon": 56.6,
+    "alt": 1.8,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "364",
+     "color": "orange",
+     "alpha": 0.18,
+     "at": 22.903
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "U.S. naval blockade",
+     "size": 100,
+     "at": 22.903
+    },
+    {
+     "text": "of Iranian ports, 2026",
+     "size": 56,
+     "weight": 700,
+     "color": "yellow",
+     "at": 23.203
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "warning",
+     "marker": "Strait of Hormuz",
+     "color": "red",
+     "size": 44,
+     "say": "naval blockade",
+     "at": 24.516
+    },
+    {
+     "icon": "ship",
+     "lat": 25.1,
+     "lon": 58.3,
+     "color": "sky",
+     "size": 36,
+     "say": "nearly shut them",
+     "at": 25.392
+    }
+   ]
+  },
+  {
+   "t0": 26.933,
+   "t1": 29.193,
+   "cam": {
+    "lat": 36,
+    "lon": 52.5,
+    "alt": 2.9,
+    "tilt": 3
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "364",
+     "color": "orange",
+     "alpha": 0.18,
+     "at": 26.983
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "So trade",
+     "size": 100,
+     "at": 26.983
+    },
+    {
+     "text": "shifted north",
+     "size": 100,
+     "color": "yellow",
+     "at": 27.283
+    }
+   ],
+   "labels": [],
+   "arcs": [
+    {
+     "from": "Bandar Abbas",
+     "to": "Bandar Anzali",
+     "color": "yellow",
+     "say": "shifted north",
+     "at": 28.043
+    },
+    {
+     "from": "Bandar Abbas",
+     "to": "Amirabad",
+     "color": "yellow",
+     "say": "shifted north",
+     "at": 28.043
+    }
+   ],
+   "props": []
+  },
+  {
+   "t0": 29.193,
+   "t1": 35.633,
+   "cam": {
+    "lat": 40,
+    "lon": 51,
+    "alt": 3.0
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "compare": {
+    "title": "Caspian share of Iran's essential imports",
+    "rows": [
+     {
+      "label": "March 2026",
+      "value": 18,
+      "display": "18%",
+      "color": "white",
+      "at": 29.243
+     },
+     {
+      "label": "September 2026",
+      "value": 30,
+      "display": "~30%",
+      "color": "yellow",
+      "say": "about thirty",
+      "at": 34.576
+     }
+    ]
+   },
+   "props": []
+  },
+  {
+   "t0": 35.633,
+   "t1": 40.918,
+   "cam": {
+    "lat": 44.5,
+    "lon": 49.6,
+    "alt": 2.0,
+    "tilt": 5
+   },
+   "dots": [
+    "Astrakhan",
+    "Olya"
+   ],
+   "focus": [
+    "Bandar Anzali"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [
+    {
+     "code": "ru",
+     "marker": "Astrakhan",
+     "size": 80,
+     "dx": 0,
+     "dy": -20,
+     "say": "Russian ships",
+     "at": 35.703
+    },
+    {
+     "code": "ir",
+     "marker": "Bandar Anzali",
+     "size": 80,
+     "dx": 0,
+     "dy": -20,
+     "say": "Bandar Anzali",
+     "at": 39.243
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       46.3,
+       48.1
+      ],
+      [
+       45.8,
+       48.2
+      ],
+      [
+       45.3,
+       48.3
+      ],
+      [
+       44.4,
+       48.8
+      ],
+      [
+       43.0,
+       49.4
+      ],
+      [
+       41.6,
+       50.3
+      ],
+      [
+       40.6,
+       50.8
+      ],
+      [
+       39.6,
+       50.3
+      ],
+      [
+       38.6,
+       49.7
+      ],
+      [
+       37.8,
+       49.5
+      ],
+      [
+       37.52,
+       49.46
+      ]
+     ],
+     "color": "sky",
+     "icon": "ship",
+     "dur": 2.2,
+     "hold": 1,
+     "say": "from the Volga",
+     "at": 38.091,
+     "t1": 43.669
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Grain",
+     "size": 110,
+     "color": "yellow",
+     "at": 35.683
+    },
+    {
+     "text": "Volga to Bandar Anzali",
+     "size": 56,
+     "weight": 700,
+     "at": 35.983
+    }
+   ],
+   "labels": [
+    {
+     "text": "Bandar Anzali",
+     "marker": "Bandar Anzali",
+     "dx": -30,
+     "dy": 20,
+     "align": "right",
+     "size": 38,
+     "say": "Bandar Anzali",
+     "at": 39.243
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 40.918,
+   "t1": 43.669,
+   "cam": {
+    "lat": 35.5,
+    "lon": 47,
+    "alt": 3.4,
+    "tilt": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "No way in",
+     "size": 112,
+     "color": "sky",
+     "at": 40.968
+    },
+    {
+     "text": "for the U.S. Navy",
+     "size": 60,
+     "weight": 700,
+     "at": 41.268
+    }
+   ],
+   "labels": [
+    {
+     "text": "Black Sea",
+     "lat": 43.3,
+     "lon": 34.5,
+     "color": "white",
+     "size": 36,
+     "at": 41.268
+    },
+    {
+     "text": "Persian Gulf",
+     "lat": 27.0,
+     "lon": 51.0,
+     "color": "white",
+     "size": 36,
+     "at": 41.568
+    },
+    {
+     "text": "Caspian",
+     "lat": 42.0,
+     "lon": 50.6,
+     "color": "sky",
+     "size": 40,
+     "at": 41.868
+    }
+   ],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "ship",
+     "lat": 24.8,
+     "lon": 58.6,
+     "to": {
+      "lat": 25.6,
+      "lon": 57.2
+     },
+     "dur": 2,
+     "color": "white",
+     "size": 38,
+     "say": "U.S. Navy",
+     "at": 41.163
+    }
+   ]
+  },
+  {
+   "t0": 43.669,
+   "t1": 47.152,
+   "cam": {
+    "lat": 44.5,
+    "lon": 50.6,
+    "alt": 2.1,
+    "tilt": 5
+   },
+   "dots": [
+    "Amirabad"
+   ],
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       46.3,
+       48.1
+      ],
+      [
+       45.8,
+       48.2
+      ],
+      [
+       45.3,
+       48.3
+      ],
+      [
+       44.4,
+       48.8
+      ],
+      [
+       43.0,
+       49.4
+      ],
+      [
+       41.6,
+       50.3
+      ],
+      [
+       40.6,
+       50.8
+      ],
+      [
+       39.6,
+       50.3
+      ],
+      [
+       38.6,
+       49.7
+      ],
+      [
+       37.8,
+       49.5
+      ],
+      [
+       37.52,
+       49.46
+      ]
+     ],
+     "color": "sky",
+     "icon": "ship",
+     "dur": 1.4,
+     "at": 43.719,
+     "t1": 47.152
+    },
+    {
+     "points": [
+      [
+       46.3,
+       48.1
+      ],
+      [
+       45.8,
+       48.2
+      ],
+      [
+       45.3,
+       48.3
+      ],
+      [
+       44.3,
+       49.5
+      ],
+      [
+       42.8,
+       50.6
+      ],
+      [
+       41.2,
+       51.4
+      ],
+      [
+       39.8,
+       51.9
+      ],
+      [
+       38.4,
+       52.3
+      ],
+      [
+       37.3,
+       53.1
+      ],
+      [
+       36.9,
+       53.36
+      ]
+     ],
+     "color": "yellow",
+     "icon": "ship",
+     "dur": 1.6,
+     "at": 44.019,
+     "t1": 47.152
+    }
+   ],
+   "areas": [
+    {
+     "lat": 41.8,
+     "lon": 50.6,
+     "radius": 5.2,
+     "color": "sky",
+     "alpha": 0.16,
+     "at": 43.719,
+     "t1": 47.152
+    }
+   ],
+   "headline": [
+    {
+     "text": "Landlocked",
+     "size": 116,
+     "color": "sky",
+     "at": 43.719
+    },
+    {
+     "text": "five coasts, no ocean",
+     "size": 56,
+     "weight": 700,
+     "at": 44.019
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 47.152,
+   "t1": 50.574,
+   "cam": {
+    "lat": 48,
+    "lon": 48.5,
+    "alt": 1.9,
+    "tilt": 6
+   },
+   "dots": null,
+   "focus": [
+    "Astrakhan",
+    "Olya"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "One thing",
+     "size": 104,
+     "at": 47.202
+    },
+    {
+     "text": "no navy can stop",
+     "size": 64,
+     "weight": 700,
+     "color": "yellow",
+     "say": "no navy can stop",
+     "at": 48.265
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 50.574,
+   "t1": 53.982,
+   "cam": {
+    "lat": 47.6,
+    "lon": 48.2,
+    "alt": 1.55,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [
+    "Astrakhan",
+    "Olya"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [
+    {
+     "lat": 46.0,
+     "lon": 48.6,
+     "radius": 0.6,
+     "to": 2.0,
+     "color": "white",
+     "alpha": 0.45,
+     "hold": 1,
+     "say": "ice halts",
+     "at": 51.592,
+     "t1": 58.71
+    }
+   ],
+   "headline": [
+    {
+     "text": "Ice",
+     "size": 120,
+     "color": "white",
+     "at": 50.624
+    },
+    {
+     "text": "halts the Volga ports",
+     "size": 60,
+     "weight": 700,
+     "color": "sky",
+     "at": 50.924
+    }
+   ],
+   "labels": [
+    {
+     "text": "Astrakhan",
+     "marker": "Astrakhan",
+     "dx": 30,
+     "dy": -20,
+     "align": "left",
+     "size": 40,
+     "at": 50.924
+    },
+    {
+     "text": "Olya",
+     "marker": "Olya",
+     "dx": -30,
+     "dy": 20,
+     "align": "right",
+     "size": 40,
+     "at": 51.224
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 53.982,
+   "t1": 57.71,
+   "cam": {
+    "lat": 45,
+    "lon": 50.2,
+    "alt": 2.3,
+    "tilt": 4
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       46.3,
+       48.1
+      ],
+      [
+       45.8,
+       48.2
+      ],
+      [
+       45.3,
+       48.3
+      ],
+      [
+       44.4,
+       48.8
+      ],
+      [
+       43.0,
+       49.4
+      ],
+      [
+       41.6,
+       50.3
+      ],
+      [
+       40.6,
+       50.8
+      ],
+      [
+       39.6,
+       50.3
+      ],
+      [
+       38.6,
+       49.7
+      ],
+      [
+       37.8,
+       49.5
+      ],
+      [
+       37.52,
+       49.46
+      ]
+     ],
+     "color": "sky",
+     "icon": "ship",
+     "dur": 2.0,
+     "at": 54.032,
+     "t1": 58.71
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Winter",
+     "size": 112,
+     "color": "red",
+     "at": 54.032
+    },
+    {
+     "text": "has just begun.",
+     "size": 64,
+     "weight": 700,
+     "at": 54.332
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  }
+ ],
+ "cams": [
+  {
+   "t0": 0.0,
+   "cam": {
+    "lat": 37,
+    "lon": 50,
+    "alt": 4.3,
+    "drift": 1
+   }
+  },
+  {
+   "t0": 4.027,
+   "cam": {
+    "lat": 44.5,
+    "lon": 50.6,
+    "alt": 2.1,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 7.152,
+   "cam": {
+    "lat": 44,
+    "lon": 50.5,
+    "alt": 2.4,
+    "tilt": 3
+   }
+  },
+  {
+   "t0": 12.045,
+   "cam": {
+    "lat": 33,
+    "lon": 52,
+    "alt": 4.2,
+    "drift": 1.5
+   }
+  },
+  {
+   "t0": 15.883,
+   "cam": {
+    "lat": 31,
+    "lon": 54,
+    "alt": 3.6,
+    "tilt": 3
+   }
+  },
+  {
+   "t0": 18.099,
+   "cam": {
+    "lat": 29.5,
+    "lon": 55.5,
+    "alt": 2.1,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 21.91,
+   "cam": {
+    "lat": 29.0,
+    "lon": 56.0,
+    "alt": 1.85,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 22.853,
+   "cam": {
+    "lat": 28.3,
+    "lon": 56.6,
+    "alt": 1.8,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 26.933,
+   "cam": {
+    "lat": 36,
+    "lon": 52.5,
+    "alt": 2.9,
+    "tilt": 3
+   }
+  },
+  {
+   "t0": 29.193,
+   "cam": {
+    "lat": 40,
+    "lon": 51,
+    "alt": 3.0
+   }
+  },
+  {
+   "t0": 35.633,
+   "cam": {
+    "lat": 44.5,
+    "lon": 49.6,
+    "alt": 2.0,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 38.95,
+   "cam": {
+    "lat": 41.5,
+    "lon": 49.6,
+    "alt": 1.75,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 40.918,
+   "cam": {
+    "lat": 35.5,
+    "lon": 47,
+    "alt": 3.4,
+    "tilt": 2
+   }
+  },
+  {
+   "t0": 43.669,
+   "cam": {
+    "lat": 44.5,
+    "lon": 50.6,
+    "alt": 2.1,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 47.152,
+   "cam": {
+    "lat": 48,
+    "lon": 48.5,
+    "alt": 1.9,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 50.574,
+   "cam": {
+    "lat": 47.6,
+    "lon": 48.2,
+    "alt": 1.55,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 52.992,
+   "cam": {
+    "lat": 47.8,
+    "lon": 48.0,
+    "alt": 1.45,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 53.982,
+   "cam": {
+    "lat": 45,
+    "lon": 50.2,
+    "alt": 2.3,
+    "tilt": 4
+   }
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.392,
+   "t1": 0.856,
+   "words": [
+    {
+     "w": "In",
+     "t": 0.392
+    },
+    {
+     "w": "August",
+     "t": 0.467
+    }
+   ]
+  },
+  {
+   "t0": 0.856,
+   "t1": 2.09,
+   "words": [
+    {
+     "w": "twenty",
+     "t": 0.856
+    },
+    {
+     "w": "eighteen",
+     "t": 1.174
+    }
+   ]
+  },
+  {
+   "t0": 2.09,
+   "t1": 2.97,
+   "words": [
+    {
+     "w": "five",
+     "t": 2.09
+    },
+    {
+     "w": "leaders",
+     "t": 2.47
+    }
+   ]
+  },
+  {
+   "t0": 2.97,
+   "t1": 4.147,
+   "words": [
+    {
+     "w": "met",
+     "t": 2.97
+    },
+    {
+     "w": "in",
+     "t": 3.237
+    },
+    {
+     "w": "Aktau",
+     "t": 3.397
+    }
+   ]
+  },
+  {
+   "t0": 4.147,
+   "t1": 5.034,
+   "words": [
+    {
+     "w": "beside",
+     "t": 4.147
+    },
+    {
+     "w": "a",
+     "t": 4.53
+    },
+    {
+     "w": "sea",
+     "t": 4.67
+    }
+   ]
+  },
+  {
+   "t0": 5.034,
+   "t1": 6.83,
+   "words": [
+    {
+     "w": "with",
+     "t": 5.034
+    },
+    {
+     "w": "no",
+     "t": 5.397
+    },
+    {
+     "w": "way",
+     "t": 5.69
+    },
+    {
+     "w": "out",
+     "t": 6.01
+    }
+   ]
+  },
+  {
+   "t0": 7.272,
+   "t1": 8.893,
+   "words": [
+    {
+     "w": "They",
+     "t": 7.272
+    },
+    {
+     "w": "signed",
+     "t": 7.35
+    },
+    {
+     "w": "a",
+     "t": 7.773
+    },
+    {
+     "w": "deal",
+     "t": 7.933
+    }
+   ]
+  },
+  {
+   "t0": 8.893,
+   "t1": 9.6,
+   "words": [
+    {
+     "w": "no",
+     "t": 8.893
+    },
+    {
+     "w": "foreign",
+     "t": 9.113
+    }
+   ]
+  },
+  {
+   "t0": 9.6,
+   "t1": 10.36,
+   "words": [
+    {
+     "w": "armed",
+     "t": 9.6
+    },
+    {
+     "w": "forces",
+     "t": 9.99
+    }
+   ]
+  },
+  {
+   "t0": 10.36,
+   "t1": 12.153,
+   "words": [
+    {
+     "w": "on",
+     "t": 10.36
+    },
+    {
+     "w": "the",
+     "t": 10.433
+    },
+    {
+     "w": "Caspian",
+     "t": 10.593
+    }
+   ]
+  },
+  {
+   "t0": 12.165,
+   "t1": 12.59,
+   "words": [
+    {
+     "w": "I",
+     "t": 12.165
+    },
+    {
+     "w": "wanted",
+     "t": 12.207
+    },
+    {
+     "w": "to",
+     "t": 12.44
+    }
+   ]
+  },
+  {
+   "t0": 12.541,
+   "t1": 13.597,
+   "words": [
+    {
+     "w": "know",
+     "t": 12.541
+    },
+    {
+     "w": "why",
+     "t": 12.853
+    },
+    {
+     "w": "that",
+     "t": 13.277
+    }
+   ]
+  },
+  {
+   "t0": 13.597,
+   "t1": 14.557,
+   "words": [
+    {
+     "w": "line",
+     "t": 13.597
+    },
+    {
+     "w": "matters",
+     "t": 13.903
+    },
+    {
+     "w": "so",
+     "t": 14.333
+    }
+   ]
+  },
+  {
+   "t0": 14.557,
+   "t1": 15.933,
+   "words": [
+    {
+     "w": "much",
+     "t": 14.557
+    },
+    {
+     "w": "right",
+     "t": 14.853
+    },
+    {
+     "w": "now",
+     "t": 15.153
+    }
+   ]
+  },
+  {
+   "t0": 15.933,
+   "t1": 16.499,
+   "words": [
+    {
+     "w": "Here's",
+     "t": 15.933
+    },
+    {
+     "w": "what",
+     "t": 16.349
+    }
+   ]
+  },
+  {
+   "t0": 16.466,
+   "t1": 17.993,
+   "words": [
+    {
+     "w": "we",
+     "t": 16.466
+    },
+    {
+     "w": "found",
+     "t": 16.653
+    }
+   ]
+  },
+  {
+   "t0": 18.219,
+   "t1": 19.069,
+   "words": [
+    {
+     "w": "Before",
+     "t": 18.219
+    },
+    {
+     "w": "the",
+     "t": 18.353
+    },
+    {
+     "w": "war",
+     "t": 18.513
+    }
+   ]
+  },
+  {
+   "t0": 19.069,
+   "t1": 19.946,
+   "words": [
+    {
+     "w": "Iran's",
+     "t": 19.069
+    },
+    {
+     "w": "southern",
+     "t": 19.569
+    }
+   ]
+  },
+  {
+   "t0": 19.946,
+   "t1": 20.853,
+   "words": [
+    {
+     "w": "ports",
+     "t": 19.946
+    },
+    {
+     "w": "handled",
+     "t": 20.463
+    }
+   ]
+  },
+  {
+   "t0": 20.853,
+   "t1": 21.96,
+   "words": [
+    {
+     "w": "about",
+     "t": 20.853
+    },
+    {
+     "w": "eighty",
+     "t": 21.099
+    },
+    {
+     "w": "percent",
+     "t": 21.443
+    }
+   ]
+  },
+  {
+   "t0": 21.96,
+   "t1": 22.973,
+   "words": [
+    {
+     "w": "of",
+     "t": 21.96
+    },
+    {
+     "w": "its",
+     "t": 22.053
+    },
+    {
+     "w": "trade",
+     "t": 22.253
+    }
+   ]
+  },
+  {
+   "t0": 22.973,
+   "t1": 24.804,
+   "words": [
+    {
+     "w": "Then",
+     "t": 22.973
+    },
+    {
+     "w": "a",
+     "t": 23.733
+    },
+    {
+     "w": "U.S.",
+     "t": 24.013
+    },
+    {
+     "w": "naval",
+     "t": 24.566
+    }
+   ]
+  },
+  {
+   "t0": 24.804,
+   "t1": 25.901,
+   "words": [
+    {
+     "w": "blockade",
+     "t": 24.804
+    },
+    {
+     "w": "nearly",
+     "t": 25.442
+    }
+   ]
+  },
+  {
+   "t0": 25.901,
+   "t1": 27.053,
+   "words": [
+    {
+     "w": "shut",
+     "t": 25.901
+    },
+    {
+     "w": "them",
+     "t": 26.125
+    },
+    {
+     "w": "down",
+     "t": 26.349
+    }
+   ]
+  },
+  {
+   "t0": 27.053,
+   "t1": 28.093,
+   "words": [
+    {
+     "w": "So",
+     "t": 27.053
+    },
+    {
+     "w": "trade",
+     "t": 27.613
+    }
+   ]
+  },
+  {
+   "t0": 28.093,
+   "t1": 29.313,
+   "words": [
+    {
+     "w": "shifted",
+     "t": 28.093
+    },
+    {
+     "w": "north",
+     "t": 28.72
+    }
+   ]
+  },
+  {
+   "t0": 29.313,
+   "t1": 30.866,
+   "words": [
+    {
+     "w": "The",
+     "t": 29.313
+    },
+    {
+     "w": "Caspian's",
+     "t": 29.933
+    },
+    {
+     "w": "share",
+     "t": 30.546
+    }
+   ]
+  },
+  {
+   "t0": 30.866,
+   "t1": 32.023,
+   "words": [
+    {
+     "w": "of",
+     "t": 30.866
+    },
+    {
+     "w": "Iran's",
+     "t": 31.053
+    },
+    {
+     "w": "essential",
+     "t": 31.501
+    }
+   ]
+  },
+  {
+   "t0": 32.023,
+   "t1": 33.266,
+   "words": [
+    {
+     "w": "imports",
+     "t": 32.023
+    },
+    {
+     "w": "jumped",
+     "t": 32.71
+    },
+    {
+     "w": "from",
+     "t": 33.085
+    }
+   ]
+  },
+  {
+   "t0": 33.266,
+   "t1": 34.413,
+   "words": [
+    {
+     "w": "eighteen",
+     "t": 33.266
+    },
+    {
+     "w": "percent",
+     "t": 33.773
+    }
+   ]
+  },
+  {
+   "t0": 34.413,
+   "t1": 35.753,
+   "words": [
+    {
+     "w": "to",
+     "t": 34.413
+    },
+    {
+     "w": "about",
+     "t": 34.626
+    },
+    {
+     "w": "thirty",
+     "t": 34.973
+    }
+   ]
+  },
+  {
+   "t0": 35.753,
+   "t1": 37.693,
+   "words": [
+    {
+     "w": "Russian",
+     "t": 35.753
+    },
+    {
+     "w": "ships",
+     "t": 36.813
+    },
+    {
+     "w": "carry",
+     "t": 37.28
+    }
+   ]
+  },
+  {
+   "t0": 37.693,
+   "t1": 39.0,
+   "words": [
+    {
+     "w": "grain",
+     "t": 37.693
+    },
+    {
+     "w": "from",
+     "t": 38.141
+    },
+    {
+     "w": "the",
+     "t": 38.353
+    },
+    {
+     "w": "Volga",
+     "t": 38.493
+    }
+   ]
+  },
+  {
+   "t0": 39.0,
+   "t1": 40.993,
+   "words": [
+    {
+     "w": "to",
+     "t": 39.0
+    },
+    {
+     "w": "Bandar",
+     "t": 39.293
+    },
+    {
+     "w": "Anzali",
+     "t": 39.853
+    }
+   ]
+  },
+  {
+   "t0": 41.038,
+   "t1": 41.223,
+   "words": [
+    {
+     "w": "And",
+     "t": 41.038
+    },
+    {
+     "w": "the",
+     "t": 41.073
+    }
+   ]
+  },
+  {
+   "t0": 41.213,
+   "t1": 42.546,
+   "words": [
+    {
+     "w": "U.S.",
+     "t": 41.213
+    },
+    {
+     "w": "Navy",
+     "t": 41.613
+    },
+    {
+     "w": "has",
+     "t": 42.053
+    }
+   ]
+  },
+  {
+   "t0": 42.546,
+   "t1": 43.789,
+   "words": [
+    {
+     "w": "no",
+     "t": 42.546
+    },
+    {
+     "w": "way",
+     "t": 42.893
+    },
+    {
+     "w": "in",
+     "t": 43.293
+    }
+   ]
+  },
+  {
+   "t0": 43.789,
+   "t1": 45.026,
+   "words": [
+    {
+     "w": "This",
+     "t": 43.789
+    },
+    {
+     "w": "sea",
+     "t": 44.593
+    }
+   ]
+  },
+  {
+   "t0": 45.026,
+   "t1": 46.593,
+   "words": [
+    {
+     "w": "is",
+     "t": 45.026
+    },
+    {
+     "w": "landlocked",
+     "t": 45.373
+    }
+   ]
+  },
+  {
+   "t0": 47.272,
+   "t1": 47.602,
+   "words": [
+    {
+     "w": "But",
+     "t": 47.272
+    },
+    {
+     "w": "there's",
+     "t": 47.329
+    }
+   ]
+  },
+  {
+   "t0": 47.602,
+   "t1": 48.662,
+   "words": [
+    {
+     "w": "one",
+     "t": 47.602
+    },
+    {
+     "w": "thing",
+     "t": 47.849
+    },
+    {
+     "w": "no",
+     "t": 48.315
+    }
+   ]
+  },
+  {
+   "t0": 48.662,
+   "t1": 50.282,
+   "words": [
+    {
+     "w": "navy",
+     "t": 48.662
+    },
+    {
+     "w": "can",
+     "t": 49.042
+    },
+    {
+     "w": "stop",
+     "t": 49.302
+    }
+   ]
+  },
+  {
+   "t0": 50.694,
+   "t1": 51.642,
+   "words": [
+    {
+     "w": "Most",
+     "t": 50.694
+    },
+    {
+     "w": "winters",
+     "t": 50.812
+    }
+   ]
+  },
+  {
+   "t0": 51.642,
+   "t1": 53.042,
+   "words": [
+    {
+     "w": "ice",
+     "t": 51.642
+    },
+    {
+     "w": "halts",
+     "t": 52.022
+    },
+    {
+     "w": "Russia's",
+     "t": 52.559
+    }
+   ]
+  },
+  {
+   "t0": 53.042,
+   "t1": 54.102,
+   "words": [
+    {
+     "w": "Volga",
+     "t": 53.042
+    },
+    {
+     "w": "ports",
+     "t": 53.462
+    }
+   ]
+  },
+  {
+   "t0": 54.102,
+   "t1": 55.202,
+   "words": [
+    {
+     "w": "And",
+     "t": 54.102
+    },
+    {
+     "w": "winter",
+     "t": 54.651
+    }
+   ]
+  },
+  {
+   "t0": 55.202,
+   "t1": 57.322,
+   "words": [
+    {
+     "w": "has",
+     "t": 55.202
+    },
+    {
+     "w": "just",
+     "t": 55.702
+    },
+    {
+     "w": "begun",
+     "t": 56.129
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.35,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 2.04,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 3.93,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 5.35,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 7.05,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 11.95,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 14.8,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 18.0,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 18.45,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 19.52,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 22.75,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 23.2,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 24.52,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 25.39,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 26.83,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 27.28,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 29.09,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 35.53,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 35.98,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 39.24,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 40.82,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 41.27,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 41.87,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 43.57,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 44.02,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 47.05,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 48.27,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 50.47,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 50.92,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 53.88,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 54.08,
+   "sfx": "impact",
+   "gain": 0.4
+  },
+  {
+   "t": 54.33,
+   "sfx": "data_tick",
+   "gain": 0.22
+  }
+ ],
+ "thumbnail": {
+  "lines": [
+   {
+    "text": "THE BLOCKADE'S",
+    "color": "white",
+    "size": 140
+   },
+   {
+    "text": "BLIND SPOT",
+    "color": "yellow",
+    "size": 170
+   }
+  ],
+  "at": 45.269
+ },
+ "patches": [
+  {
+   "file": "hires_0.jpg",
+   "lat0": 13.5,
+   "lat1": 63.599999999999994,
+   "lon0": 25.18616582211211,
+   "lon1": 73.883288665356
+  }
+ ]
+}
