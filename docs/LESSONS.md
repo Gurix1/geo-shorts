@@ -13,10 +13,12 @@
 - Preview locally before pushing (see the fake-alignment line below).
 - The thumbnail frame is taken 1.6 s into its beat: pick a beat whose fills/routes have no `say` (they draw at beat start), never a panel beat (globe is dimmed).
 - A plain wide globe with one tiny marker makes a dull thumbnail (2026-12-22-a): use a closer view (alt ~2.2) with a fill or route.
-- STATS so far: too few views (under 10 per video) to favour any topic or style yet; keep rotating.
+- STATS (23 Dec): "Why <country> wants/moved …" with a fresh news hook won big (Arctic 1276, Caspian 591 views); generic chokepoint explainers flopped (Malacca 7, Panama 4). Lead with a country actor and a current reason.
 - A `say` phrase must fall inside its own beat's words (before the next beat's `say`), or the element never shows (caught in the 2026-12-22-b preview).
-- Widescreen: markers near the top-left can sit behind headlines (2026-12-22-long, "1.8m barrels" beat); move `lat` so they sit mid-frame.
+- Widescreen: markers near the top-left can sit behind headlines (2026-12-22-long: "1.8m barrels", "Opened 2012", "Pipeline #2" beats); check every beat that reuses that cam and move `lat` so markers sit mid-frame.
 - Fake-alignment preview: `npm install` in vendor/, then timeline.py, copy kit to vendor/projects/<id>, render.mjs --fps 1 --ss 0.5; tile frames with ffmpeg to review.
 - Every beat needs a `cam`, card and compare beats too, or timeline.py fails with KeyError 'cam' (2026-12-23-a preview).
 - To put a subject mid-frame at alt 1.5–2.4, set cam `lat` 2–4° north of it; a cam south of it pushes the subject up under the headlines.
 - Don't put a `say` on a headline's main line when its sub-line has none: the sub-line then shows alone first.
+- A question beat ("Why does it matter right now?") on a wide plain globe with tiny dots looks empty (2026-12-23-a); zoom to alt ~2.2 with a fill or route.
+- Openers on a far wide globe with one small circle (2026-12-22-b "Look at this map") lost viewers; open close on the subject with motion.
