@@ -21,4 +21,4 @@
 - To put a subject mid-frame at alt 1.5–2.4, set cam `lat` 2–4° north of it; a cam south of it pushes the subject up under the headlines.
 - Don't put a `say` on a headline's main line when its sub-line has none: the sub-line then shows alone first.
 - A question beat ("Why does it matter right now?") on a wide plain globe with tiny dots looks empty (2026-12-23-a); zoom to alt ~2.2 with a fill or route.
-- Openers on a far wide globe with one small circle (2026-12-22-b "Look at this map") lost viewers; open close on the subject with motion.
+- Openers on a far wide globe with one small circle (2026-12-22-b "Look at this map") make a weak first frame; open close on the subject with motion.
