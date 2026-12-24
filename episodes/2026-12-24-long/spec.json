@@ -1,0 +1,1940 @@
+{
+ "id": "2026-12-24-long",
+ "kind": "long",
+ "title": "Why China can't just make its own chips",
+ "script": "[confident] Here's a popular idea. China makes almost everything, so surely it can make its own computer chips. Here's the reality. In twenty twenty-four, China spent about three hundred and eighty-five billion dollars importing chips. That's more than it spent on crude oil, which was about three hundred and twenty-five billion. And this week, the United States moved to make that gap even harder to close. So here's the big question. Why can't China just build its own most advanced chips? The answer is spread across a map. Let's follow it. [serious] First, what just happened. On Sunday, the twentieth of December, the US Senate passed a bill by unanimous consent. The next day, the House passed it three hundred and thirty-one to zero. It's called the Export Controls Modernization Act. It bans sales of the most powerful American AI chips to China and other countries of concern. But one part reaches far beyond America. It's called the MATCH Act. Within ninety days, the US Commerce Department must list chipmaking machines that China cannot make in large enough numbers. Allies like the Netherlands and Japan then get one hundred and fifty days to bring in matching rules. If they don't, the US would claim authority over foreign-made machines that contain any American content. Even servicing machines already installed at listed Chinese plants would need a US licence. The reactions came fast. The European Commission said it regrets the law. The Dutch government called it unnecessary. China's foreign ministry warned against a silicon curtain, and Beijing has reportedly warned of countermeasures. The bill then went to President Trump's desk. So why are the Netherlands and Japan in an American law about China? Because of what they make. [intrigued] Second, the machine. In Veldhoven, near Eindhoven in the Netherlands, one company called ASML builds extreme ultraviolet lithography machines. These machines print the tiniest patterns on the most advanced chips. And ASML is the only company in the world that makes them. Each one costs around two hundred and fifty million dollars. It's about the size of a school bus and weighs around one hundred and fifty tons. To deliver one, ASML packs it into about forty containers and flies it on Boeing seven forty-sevens. But here's the thing. ASML doesn't build it alone. It relies on about eight hundred suppliers. The mirrors come from Zeiss in Germany. The lasers come from Trumpf, also in Germany. The light source is made in San Diego, in the United States. So one machine is really a chain of countries. And China has never been allowed to buy one. US export controls stop ASML from selling these machines to China, a ban that began under the first Trump administration. That's why the new law reaches one level down, to the older deep ultraviolet machines that Chinese factories still use. [storytelling] Third, the chemicals. A chip is printed with light onto a light-sensitive coating called photoresist. And for the most advanced machines, that coating mostly comes from Japan. Three Japanese companies, Tokyo Ohka Kogyo, JSR and Shin-Etsu Chemical, hold about ninety percent of the world market for extreme ultraviolet photoresist. And Japan is one of the allies the new law gives a deadline to match its rules. [confident] Fourth, the factories. Even with the machines and the chemicals, someone has to run the factory. And one company dominates. TSMC, based in Hsinchu, Taiwan, took almost seventy percent of the world's contract chipmaking market in twenty twenty-five. By the third quarter of twenty twenty-six, the research firm TrendForce put its share at a record seventy-four percent. Samsung, in South Korea, had about five percent. China's top chipmaker, SMIC, based in Shanghai, had about five percent too. And SMIC has never been able to buy an extreme ultraviolet machine. [intrigued] So is China stuck? Not exactly. In twenty twenty-three, Huawei's Mate sixty Pro phone came with a seven nanometer chip made by SMIC. It was made with the older deep ultraviolet machines, by printing the same layer several times. That trick is called multi-patterning. In late twenty twenty-five, analysts at TechInsights found SMIC had pushed further, in Huawei's Kirin ninety thirty chip. But they said it was still significantly less scaled than the leading five nanometer processes from TSMC and Samsung. And there's one more clue. In December twenty twenty-five, Reuters reported that in a guarded lab in Shenzhen, a team including former ASML engineers had built a prototype extreme ultraviolet machine. It could make extreme ultraviolet light, but it had not yet made working chips. Beijing's goal is working chips by twenty twenty-eight. People close to the project told Reuters that twenty thirty is more realistic. Supporters of the new law want to slow this workaround by covering the older machines and their servicing. Critics in Europe say the rules reach too far. [serious] So, why can't China just build its own most advanced chips? First, the key machine is made by one Dutch company, from parts made in Germany and the United States, and China can't buy it. Second, the special chemicals come mostly from Japan. Third, most of the world's contract chipmaking revenue goes to one company in Taiwan. China is building its own version of each step, and it is making progress. But it is trying to rebuild, on its own, a chain that today runs through several countries. If the law takes effect, allies will have one hundred and fifty days to decide whether to match America's rules. [confident] So watch the Netherlands and Japan. Their answer will shape the chip race for years.",
+ "markers": [
+  {
+   "name": "Veldhoven",
+   "lat": 51.42,
+   "lon": 5.4,
+   "color": "yellow"
+  },
+  {
+   "name": "Zeiss",
+   "lat": 48.8,
+   "lon": 10.1,
+   "color": "sky"
+  },
+  {
+   "name": "Trumpf",
+   "lat": 48.83,
+   "lon": 9.07,
+   "color": "sky"
+  },
+  {
+   "name": "San Diego",
+   "lat": 32.72,
+   "lon": -117.16,
+   "color": "sky"
+  },
+  {
+   "name": "Washington",
+   "lat": 38.9,
+   "lon": -77.04,
+   "color": "white"
+  },
+  {
+   "name": "Tokyo",
+   "lat": 35.68,
+   "lon": 139.69,
+   "color": "orange"
+  },
+  {
+   "name": "Hsinchu",
+   "lat": 24.8,
+   "lon": 120.97,
+   "color": "green"
+  },
+  {
+   "name": "Shanghai",
+   "lat": 31.23,
+   "lon": 121.47,
+   "color": "red"
+  },
+  {
+   "name": "Shenzhen",
+   "lat": 22.54,
+   "lon": 114.06,
+   "color": "red"
+  },
+  {
+   "name": "Beijing",
+   "lat": 39.9,
+   "lon": 116.4,
+   "color": "red"
+  },
+  {
+   "name": "Seoul",
+   "lat": 37.57,
+   "lon": 126.98,
+   "color": "white"
+  },
+  {
+   "name": "Brussels",
+   "lat": 50.85,
+   "lon": 4.35,
+   "color": "white"
+  }
+ ],
+ "beats": [
+  {
+   "chapter": "Cold open",
+   "cam": {
+    "lat": 33,
+    "lon": 118,
+    "alt": 2.4,
+    "tilt": 6,
+    "push": 0.02
+   },
+   "dots": [
+    "Shanghai",
+    "Shenzhen",
+    "Beijing"
+   ],
+   "headline": [
+    {
+     "text": "A popular idea",
+     "size": 96
+    },
+    {
+     "text": "China makes almost everything",
+     "size": 58,
+     "weight": 700,
+     "color": "yellow",
+     "say": "China makes almost everything"
+    }
+   ],
+   "props": [
+    {
+     "icon": "factory",
+     "marker": "Shenzhen",
+     "size": 40
+    },
+    {
+     "icon": "factory",
+     "marker": "Shanghai",
+     "size": 40,
+     "say": "make its own"
+    }
+   ]
+  },
+  {
+   "say": "Here's the reality. In",
+   "cam": {
+    "lat": 31,
+    "lon": 121,
+    "alt": 3.4,
+    "tilt": 2
+   },
+   "shots": [
+    {
+     "say": "That's more than it",
+     "cam": {
+      "lat": 30,
+      "lon": 100,
+      "alt": 3.8,
+      "tilt": 0
+     }
+    }
+   ],
+   "compare": {
+    "title": "China's imports, 2024 (US$ billion)",
+    "rows": [
+     {
+      "label": "Computer chips",
+      "value": 385,
+      "display": "$385bn",
+      "color": "yellow"
+     },
+     {
+      "label": "Crude oil",
+      "value": 325,
+      "display": "$325bn",
+      "color": "sky"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And this week, the",
+   "cam": {
+    "lat": 36,
+    "lon": -40,
+    "alt": 4.6,
+    "tilt": 0
+   },
+   "dots": [
+    "Washington",
+    "Veldhoven",
+    "Tokyo"
+   ],
+   "arcs": [
+    {
+     "from": "Washington",
+     "to": "Veldhoven",
+     "color": "yellow"
+    }
+   ],
+   "headline": [
+    {
+     "text": "This week",
+     "size": 104,
+     "color": "yellow"
+    },
+    {
+     "text": "a new U.S. law",
+     "size": 60,
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "say": "So here's the big question",
+   "cam": {
+    "lat": 35,
+    "lon": 60,
+    "alt": 4.6,
+    "tilt": 0,
+    "drift": 2
+   },
+   "headline": [
+    {
+     "text": "The big question",
+     "size": 80
+    },
+    {
+     "text": "Why can't China build its own?",
+     "size": 96,
+     "color": "yellow",
+     "say": "Why can't China just"
+    }
+   ],
+   "arcs": [
+    {
+     "from": "Veldhoven",
+     "to": "Tokyo",
+     "color": "sky",
+     "say": "spread across a map"
+    },
+    {
+     "from": "Tokyo",
+     "to": "Hsinchu",
+     "color": "sky",
+     "say": "spread across a map"
+    }
+   ]
+  },
+  {
+   "chapter": "The new law",
+   "say": "First, what just happened",
+   "cam": {
+    "lat": 38.9,
+    "lon": -77,
+    "alt": 3.2,
+    "tilt": 2
+   },
+   "card": {
+    "kicker": "Part 1",
+    "text": "What just happened",
+    "sub": "a bill in Washington"
+   }
+  },
+  {
+   "say": "On Sunday, the twentieth",
+   "cam": {
+    "lat": 41,
+    "lon": -77,
+    "alt": 1.8,
+    "tilt": 7
+   },
+   "focus": [
+    "Washington"
+   ],
+   "fill": [
+    {
+     "id": "840",
+     "color": "sky",
+     "alpha": 0.22
+    }
+   ],
+   "flags": [
+    {
+     "code": "us",
+     "marker": "Washington",
+     "size": 90,
+     "dy": -20
+    }
+   ],
+   "timeline": {
+    "title": "December 2026",
+    "events": [
+     {
+      "year": "20 Dec",
+      "text": "Senate: unanimous consent"
+     },
+     {
+      "year": "21 Dec",
+      "text": "House: 331-0",
+      "say": "The next day"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's called the Export",
+   "cam": {
+    "lat": 40,
+    "lon": -80,
+    "alt": 2.4,
+    "tilt": 5
+   },
+   "headline": [
+    {
+     "text": "Export Controls",
+     "size": 96
+    },
+    {
+     "text": "Modernization Act",
+     "size": 96,
+     "color": "yellow"
+    },
+    {
+     "text": "top AI chips banned for China",
+     "size": 56,
+     "weight": 700,
+     "say": "most powerful American AI chips"
+    }
+   ],
+   "props": [
+    {
+     "icon": "chip",
+     "marker": "Washington",
+     "size": 44,
+     "say": "most powerful American"
+    }
+   ]
+  },
+  {
+   "say": "But one part reaches",
+   "cam": {
+    "lat": 45,
+    "lon": -35,
+    "alt": 4.4,
+    "tilt": 0
+   },
+   "headline": [
+    {
+     "text": "The MATCH Act",
+     "size": 104,
+     "color": "yellow",
+     "say": "It's called the MATCH"
+    }
+   ],
+   "arcs": [
+    {
+     "from": "Washington",
+     "to": "Veldhoven",
+     "color": "yellow",
+     "say": "far beyond America"
+    },
+    {
+     "from": "Washington",
+     "to": "Tokyo",
+     "color": "yellow",
+     "say": "It's called the MATCH"
+    }
+   ]
+  },
+  {
+   "say": "Within ninety days, the",
+   "cam": {
+    "lat": 38.9,
+    "lon": -77,
+    "alt": 3.4,
+    "tilt": 0
+   },
+   "shots": [
+    {
+     "say": "Allies like the Netherlands",
+     "cam": {
+      "lat": 45,
+      "lon": -40,
+      "alt": 4.0,
+      "tilt": 0
+     }
+    },
+    {
+     "say": "Even servicing machines",
+     "cam": {
+      "lat": 35,
+      "lon": 100,
+      "alt": 4.0,
+      "tilt": 0
+     }
+    }
+   ],
+   "list": {
+    "title": "The MATCH Act",
+    "items": [
+     {
+      "text": "90 days: U.S. lists machines China can't make enough of"
+     },
+     {
+      "text": "150 days: allies match the rules",
+      "say": "Allies like the Netherlands"
+     },
+     {
+      "text": "Or: U.S. claims machines with any American content",
+      "say": "If they don't"
+     },
+     {
+      "text": "Servicing in listed Chinese plants needs a licence",
+      "say": "Even servicing machines"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The reactions came fast",
+   "cam": {
+    "lat": 51,
+    "lon": 5,
+    "alt": 1.75,
+    "tilt": 6
+   },
+   "dots": [
+    "Brussels"
+   ],
+   "fill": [
+    {
+     "id": "528",
+     "color": "orange",
+     "alpha": 0.35,
+     "say": "The Dutch government"
+    }
+   ],
+   "flags": [
+    {
+     "code": "eu",
+     "marker": "Brussels",
+     "size": 80,
+     "dy": -10,
+     "say": "European Commission"
+    },
+    {
+     "code": "nl",
+     "marker": "Veldhoven",
+     "size": 80,
+     "dx": 30,
+     "say": "The Dutch government"
+    }
+   ],
+   "headline": [
+    {
+     "text": "Europe objects",
+     "size": 100
+    },
+    {
+     "text": "\"regrets\" the law",
+     "size": 58,
+     "weight": 700,
+     "color": "yellow",
+     "say": "regrets the law"
+    }
+   ]
+  },
+  {
+   "say": "China's foreign ministry warned",
+   "cam": {
+    "lat": 42,
+    "lon": 116,
+    "alt": 2.4,
+    "tilt": 5
+   },
+   "focus": [
+    "Beijing"
+   ],
+   "flags": [
+    {
+     "code": "cn",
+     "marker": "Beijing",
+     "size": 90,
+     "dy": -20
+    }
+   ],
+   "headline": [
+    {
+     "text": "\"Silicon curtain\"",
+     "size": 100,
+     "color": "yellow"
+    },
+    {
+     "text": "countermeasures reportedly threatened",
+     "size": 56,
+     "weight": 700,
+     "say": "warned of countermeasures"
+    }
+   ]
+  },
+  {
+   "say": "The bill then went",
+   "cam": {
+    "lat": 42,
+    "lon": -40,
+    "alt": 4.4,
+    "tilt": 0,
+    "drift": 1.5
+   },
+   "headline": [
+    {
+     "text": "Why the Netherlands",
+     "size": 90
+    },
+    {
+     "text": "and Japan?",
+     "size": 90,
+     "color": "yellow",
+     "say": "Netherlands and Japan in"
+    }
+   ],
+   "fill": [
+    {
+     "id": "528",
+     "color": "orange",
+     "alpha": 0.4,
+     "say": "Netherlands and Japan in"
+    },
+    {
+     "id": "392",
+     "color": "orange",
+     "alpha": 0.4,
+     "say": "Netherlands and Japan in"
+    }
+   ],
+   "shots": [
+    {
+     "say": "Because of what they",
+     "cam": {
+      "lat": 50,
+      "lon": 30,
+      "alt": 4.6,
+      "tilt": 0
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "One machine",
+   "say": "Second, the machine. In",
+   "cam": {
+    "lat": 52,
+    "lon": 5.4,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "focus": [
+    "Veldhoven"
+   ],
+   "fill": [
+    {
+     "id": "528",
+     "color": "yellow",
+     "alpha": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "text": "Veldhoven",
+     "marker": "Veldhoven",
+     "dx": 30,
+     "dy": 10,
+     "align": "left",
+     "size": 42
+    }
+   ],
+   "headline": [
+    {
+     "text": "ASML",
+     "size": 110,
+     "color": "yellow",
+     "say": "one company called ASML",
+     "flag": "nl"
+    },
+    {
+     "text": "extreme ultraviolet (EUV) machines",
+     "size": 56,
+     "weight": 700,
+     "say": "extreme ultraviolet lithography"
+    }
+   ]
+  },
+  {
+   "say": "These machines print the",
+   "cam": {
+    "lat": 52,
+    "lon": 5.4,
+    "alt": 2.2,
+    "tilt": 4
+   },
+   "card": {
+    "kicker": "Extreme ultraviolet lithography",
+    "text": "The only maker: ASML",
+    "sub": "prints the tiniest patterns on the most advanced chips",
+    "say": "And ASML is the only"
+   }
+  },
+  {
+   "say": "Each one costs around",
+   "cam": {
+    "lat": 52.5,
+    "lon": 5.4,
+    "alt": 1.45,
+    "tilt": 8
+   },
+   "counter": {
+    "value": 250,
+    "prefix": "$",
+    "suffix": "m",
+    "label": "per EUV machine (est.)",
+    "size": 150
+   },
+   "props": [
+    {
+     "icon": "money",
+     "marker": "Veldhoven",
+     "size": 44
+    }
+   ]
+  },
+  {
+   "say": "It's about the size",
+   "cam": {
+    "lat": 52.2,
+    "lon": 5.0,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "headline": [
+    {
+     "text": "~150 tons",
+     "size": 110,
+     "color": "yellow",
+     "say": "one hundred and fifty tons"
+    },
+    {
+     "text": "the size of a school bus",
+     "size": 58,
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "say": "To deliver one, ASML",
+   "cam": {
+    "lat": 48,
+    "lon": -20,
+    "alt": 3.6,
+    "tilt": 3
+   },
+   "headline": [
+    {
+     "text": "~40 containers",
+     "size": 100,
+     "color": "yellow"
+    },
+    {
+     "text": "flown on Boeing 747s",
+     "size": 58,
+     "weight": 700,
+     "say": "Boeing seven forty-sevens"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       51.42,
+       5.4
+      ],
+      [
+       53,
+       -10
+      ],
+      [
+       53,
+       -30
+      ],
+      [
+       48,
+       -50
+      ],
+      [
+       47,
+       -70
+      ],
+      [
+       47,
+       -100
+      ],
+      [
+       45.5,
+       -122.9
+      ]
+     ],
+     "color": "yellow",
+     "icon": "plane",
+     "dur": 2.4,
+     "say": "flies it on"
+    }
+   ]
+  },
+  {
+   "say": "But here's the thing",
+   "cam": {
+    "lat": 50,
+    "lon": 0,
+    "alt": 4.4,
+    "tilt": 0
+   },
+   "counter": {
+    "value": 800,
+    "prefix": "~",
+    "suffix": "",
+    "label": "suppliers",
+    "size": 150
+   },
+   "dots": [
+    "Zeiss",
+    "Trumpf",
+    "San Diego"
+   ]
+  },
+  {
+   "say": "The mirrors come from",
+   "cam": {
+    "lat": 50,
+    "lon": 8,
+    "alt": 1.75,
+    "tilt": 6
+   },
+   "focus": [
+    "Zeiss"
+   ],
+   "fill": [
+    {
+     "id": "276",
+     "color": "sky",
+     "alpha": 0.3
+    }
+   ],
+   "flags": [
+    {
+     "code": "de",
+     "lat": 51.2,
+     "lon": 10.4,
+     "size": 80
+    }
+   ],
+   "labels": [
+    {
+     "text": "Zeiss: mirrors",
+     "marker": "Zeiss",
+     "dx": 30,
+     "dy": 20,
+     "align": "left",
+     "size": 40
+    }
+   ],
+   "arcs": [
+    {
+     "from": "Zeiss",
+     "to": "Veldhoven",
+     "color": "sky"
+    }
+   ],
+   "headline": [
+    {
+     "text": "Mirrors",
+     "size": 100
+    },
+    {
+     "text": "Zeiss, Germany",
+     "size": 58,
+     "weight": 700,
+     "color": "sky"
+    }
+   ]
+  },
+  {
+   "say": "The lasers come from",
+   "cam": {
+    "lat": 50,
+    "lon": 7.5,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "focus": [
+    "Trumpf"
+   ],
+   "labels": [
+    {
+     "text": "Trumpf: lasers",
+     "marker": "Trumpf",
+     "dx": -30,
+     "dy": 20,
+     "align": "right",
+     "size": 40
+    }
+   ],
+   "arcs": [
+    {
+     "from": "Trumpf",
+     "to": "Veldhoven",
+     "color": "sky"
+    }
+   ],
+   "headline": [
+    {
+     "text": "Lasers",
+     "size": 100
+    },
+    {
+     "text": "Trumpf, Germany",
+     "size": 58,
+     "weight": 700,
+     "color": "sky"
+    }
+   ]
+  },
+  {
+   "say": "The light source is",
+   "cam": {
+    "lat": 35,
+    "lon": -117,
+    "alt": 1.8,
+    "tilt": 7
+   },
+   "focus": [
+    "San Diego"
+   ],
+   "fill": [
+    {
+     "id": "840",
+     "color": "sky",
+     "alpha": 0.22
+    }
+   ],
+   "flags": [
+    {
+     "code": "us",
+     "lat": 36.5,
+     "lon": -114,
+     "size": 80
+    }
+   ],
+   "labels": [
+    {
+     "text": "San Diego",
+     "marker": "San Diego",
+     "dx": 30,
+     "dy": 15,
+     "align": "left",
+     "size": 40
+    }
+   ],
+   "headline": [
+    {
+     "text": "Light source",
+     "size": 100
+    },
+    {
+     "text": "San Diego, U.S.",
+     "size": 58,
+     "weight": 700,
+     "color": "sky"
+    }
+   ]
+  },
+  {
+   "say": "So one machine is",
+   "cam": {
+    "lat": 45,
+    "lon": -50,
+    "alt": 4.5,
+    "tilt": 0
+   },
+   "arcs": [
+    {
+     "from": "San Diego",
+     "to": "Veldhoven",
+     "color": "sky"
+    },
+    {
+     "from": "Zeiss",
+     "to": "Veldhoven",
+     "color": "sky"
+    },
+    {
+     "from": "Trumpf",
+     "to": "Veldhoven",
+     "color": "sky"
+    }
+   ],
+   "fill": [
+    {
+     "id": "528",
+     "color": "yellow",
+     "alpha": 0.35
+    },
+    {
+     "id": "276",
+     "color": "sky",
+     "alpha": 0.25
+    },
+    {
+     "id": "840",
+     "color": "sky",
+     "alpha": 0.2
+    }
+   ],
+   "headline": [
+    {
+     "text": "One machine",
+     "size": 100
+    },
+    {
+     "text": "a chain of countries",
+     "size": 60,
+     "weight": 700,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "say": "And China has never",
+   "cam": {
+    "lat": 44,
+    "lon": 63,
+    "alt": 4.0,
+    "tilt": 0
+   },
+   "headline": [
+    {
+     "text": "EUV sales to China",
+     "size": 90
+    },
+    {
+     "text": "blocked",
+     "size": 100,
+     "color": "red",
+     "say": "never been allowed"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       51.42,
+       5.4
+      ],
+      [
+       50,
+       30
+      ],
+      [
+       45,
+       60
+      ],
+      [
+       42,
+       85
+      ],
+      [
+       38,
+       105
+      ],
+      [
+       31.2,
+       121.4
+      ]
+     ],
+     "color": "red",
+     "dashed": true,
+     "icon": "plane",
+     "dur": 2.2
+    }
+   ],
+   "fill": [
+    {
+     "id": "528",
+     "color": "yellow",
+     "alpha": 0.35
+    }
+   ],
+   "props": [
+    {
+     "icon": "warning",
+     "lat": 42,
+     "lon": 85,
+     "size": 44,
+     "say": "US export controls"
+    }
+   ]
+  },
+  {
+   "say": "That's why the new law reaches",
+   "cam": {
+    "lat": 33,
+    "lon": 116,
+    "alt": 2.5,
+    "tilt": 5
+   },
+   "dots": "all",
+   "headline": [
+    {
+     "text": "Now: older DUV machines",
+     "size": 84
+    },
+    {
+     "text": "deep ultraviolet, still used in China",
+     "size": 54,
+     "weight": 700,
+     "color": "yellow",
+     "say": "Chinese factories still use"
+    }
+   ],
+   "props": [
+    {
+     "icon": "factory",
+     "marker": "Shanghai",
+     "size": 42
+    },
+    {
+     "icon": "factory",
+     "marker": "Shenzhen",
+     "size": 42,
+     "say": "Chinese factories"
+    }
+   ]
+  },
+  {
+   "chapter": "The chemicals",
+   "say": "Third, the chemicals. A",
+   "cam": {
+    "lat": 36,
+    "lon": 138,
+    "alt": 3.2,
+    "tilt": 2
+   },
+   "card": {
+    "kicker": "Part 3",
+    "text": "The chemicals",
+    "sub": "photoresist: a light-sensitive coating"
+   }
+  },
+  {
+   "say": "And for the most",
+   "cam": {
+    "lat": 38.5,
+    "lon": 138,
+    "alt": 1.9,
+    "tilt": 7
+   },
+   "focus": [
+    "Tokyo"
+   ],
+   "fill": [
+    {
+     "id": "392",
+     "color": "orange",
+     "alpha": 0.35
+    }
+   ],
+   "flags": [
+    {
+     "code": "jp",
+     "marker": "Tokyo",
+     "size": 90,
+     "dy": -20
+    }
+   ],
+   "headline": [
+    {
+     "text": "Made in Japan",
+     "size": 100,
+     "color": "orange",
+     "say": "mostly comes from Japan"
+    }
+   ]
+  },
+  {
+   "say": "Three Japanese companies, Tokyo",
+   "cam": {
+    "lat": 36,
+    "lon": 139.7,
+    "alt": 3.4,
+    "tilt": 0
+   },
+   "compare": {
+    "title": "EUV photoresist market (2025, est.)",
+    "rows": [
+     {
+      "label": "TOK, JSR, Shin-Etsu",
+      "value": 90,
+      "display": "~90%",
+      "color": "orange",
+      "flag": "jp"
+     },
+     {
+      "label": "Everyone else",
+      "value": 10,
+      "display": "~10%",
+      "color": "white"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And Japan is one of",
+   "cam": {
+    "lat": 40,
+    "lon": 100,
+    "alt": 4.6,
+    "tilt": 0,
+    "drift": 2
+   },
+   "fill": [
+    {
+     "id": "392",
+     "color": "orange",
+     "alpha": 0.4
+    },
+    {
+     "id": "528",
+     "color": "orange",
+     "alpha": 0.4
+    }
+   ],
+   "arcs": [
+    {
+     "from": "Washington",
+     "to": "Tokyo",
+     "color": "yellow"
+    }
+   ],
+   "headline": [
+    {
+     "text": "Allies get a deadline",
+     "size": 96
+    },
+    {
+     "text": "150 days to match",
+     "size": 60,
+     "weight": 700,
+     "color": "yellow",
+     "say": "gives a deadline"
+    }
+   ]
+  },
+  {
+   "chapter": "The factories",
+   "say": "Fourth, the factories. Even",
+   "cam": {
+    "lat": 24,
+    "lon": 121,
+    "alt": 3.0,
+    "tilt": 2
+   },
+   "card": {
+    "kicker": "Part 4",
+    "text": "The factories",
+    "sub": "someone has to run them"
+   }
+  },
+  {
+   "say": "And one company dominates",
+   "cam": {
+    "lat": 26.5,
+    "lon": 121,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "dots": [
+    "Hsinchu"
+   ],
+   "focus": [
+    "Hsinchu"
+   ],
+   "labels": [
+    {
+     "text": "Hsinchu",
+     "marker": "Hsinchu",
+     "dx": 30,
+     "dy": 10,
+     "align": "left",
+     "size": 42
+    }
+   ],
+   "props": [
+    {
+     "icon": "factory",
+     "marker": "Hsinchu",
+     "size": 44,
+     "say": "TSMC, based in Hsinchu"
+    }
+   ],
+   "headline": [
+    {
+     "text": "TSMC",
+     "size": 116,
+     "color": "green",
+     "say": "TSMC, based in Hsinchu"
+    },
+    {
+     "text": "~70% of contract chipmaking (2025)",
+     "size": 56,
+     "weight": 700,
+     "say": "almost seventy percent"
+    }
+   ]
+  },
+  {
+   "say": "By the third quarter",
+   "cam": {
+    "lat": 28,
+    "lon": 123,
+    "alt": 3.4,
+    "tilt": 0
+   },
+   "chart": {
+    "type": "bar",
+    "title": "Contract chipmaking market share, Q3 2026",
+    "unit": "%",
+    "points": [
+     [
+      "TSMC",
+      74,
+      "74%"
+     ],
+     [
+      "Samsung",
+      5.4,
+      "5.4%"
+     ],
+     [
+      "SMIC",
+      5.1,
+      "5.1%"
+     ]
+    ],
+    "suffix": "%",
+    "color": "green",
+    "highlight": 0,
+    "source": "https://www.taipeitimes.com/News/biz/archives/2026/12/14/2003869401",
+    "dur": 2.4
+   }
+  },
+  {
+   "say": "Samsung, in South Korea",
+   "cam": {
+    "lat": 33,
+    "lon": 125,
+    "alt": 2.3,
+    "tilt": 5
+   },
+   "dots": [
+    "Seoul",
+    "Shanghai"
+   ],
+   "fill": [
+    {
+     "id": "410",
+     "color": "white",
+     "alpha": 0.3
+    }
+   ],
+   "flags": [
+    {
+     "code": "kr",
+     "marker": "Seoul",
+     "size": 80,
+     "dy": -10
+    }
+   ],
+   "labels": [
+    {
+     "text": "Samsung ~5%",
+     "marker": "Seoul",
+     "dx": 30,
+     "dy": 20,
+     "align": "left",
+     "size": 40
+    },
+    {
+     "text": "SMIC ~5%",
+     "marker": "Shanghai",
+     "dx": -30,
+     "dy": 20,
+     "align": "right",
+     "size": 40,
+     "say": "China's top chipmaker"
+    }
+   ],
+   "focus": [
+    "Shanghai"
+   ]
+  },
+  {
+   "say": "And SMIC has never",
+   "cam": {
+    "lat": 33.5,
+    "lon": 121.5,
+    "alt": 1.7,
+    "tilt": 7
+   },
+   "headline": [
+    {
+     "text": "SMIC",
+     "size": 110,
+     "color": "red"
+    },
+    {
+     "text": "no EUV machine",
+     "size": 60,
+     "weight": 700,
+     "say": "never been able to buy"
+    }
+   ],
+   "props": [
+    {
+     "icon": "warning",
+     "marker": "Shanghai",
+     "size": 44,
+     "say": "never been able to buy"
+    }
+   ]
+  },
+  {
+   "chapter": "The workaround",
+   "say": "So is China stuck",
+   "cam": {
+    "lat": 30,
+    "lon": 114,
+    "alt": 3.2,
+    "tilt": 2
+   },
+   "card": {
+    "kicker": "Part 5",
+    "text": "Is China stuck?",
+    "sub": "the workaround",
+    "say": "Not exactly"
+   }
+  },
+  {
+   "say": "In twenty twenty-three, Huawei's",
+   "cam": {
+    "lat": 34,
+    "lon": 117,
+    "alt": 2.6,
+    "tilt": 4
+   },
+   "timeline": {
+    "title": "China's chip workaround",
+    "events": [
+     {
+      "year": 2023,
+      "text": "Mate 60 Pro: 7 nm chip by SMIC, made with DUV"
+     },
+     {
+      "year": 2025,
+      "text": "Kirin 9030: SMIC pushes further"
+     },
+     {
+      "year": 2028,
+      "text": "Beijing's goal: chips from its own EUV"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It was made with",
+   "cam": {
+    "lat": 33.5,
+    "lon": 121.5,
+    "alt": 1.5,
+    "tilt": 8
+   },
+   "focus": [
+    "Shanghai"
+   ],
+   "headline": [
+    {
+     "text": "Multi-patterning",
+     "size": 100,
+     "color": "yellow"
+    },
+    {
+     "text": "print the same layer several times",
+     "size": 56,
+     "weight": 700,
+     "say": "printing the same layer"
+    }
+   ],
+   "props": [
+    {
+     "icon": "chip",
+     "marker": "Shanghai",
+     "size": 44
+    }
+   ]
+  },
+  {
+   "say": "In late twenty twenty-five",
+   "cam": {
+    "lat": 32,
+    "lon": 119,
+    "alt": 2.2,
+    "tilt": 5
+   },
+   "card": {
+    "kicker": "TechInsights, Kirin 9030 analysis",
+    "text": "\"significantly less scaled\"",
+    "sub": "than leading 5 nm processes from TSMC and Samsung",
+    "source": "techinsights.com",
+    "say": "But they said it"
+   }
+  },
+  {
+   "say": "And there's one more",
+   "cam": {
+    "lat": 25,
+    "lon": 114,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "focus": [
+    "Shenzhen"
+   ],
+   "labels": [
+    {
+     "text": "Shenzhen",
+     "marker": "Shenzhen",
+     "dx": 30,
+     "dy": 10,
+     "align": "left",
+     "size": 42
+    }
+   ],
+   "headline": [
+    {
+     "text": "A secret prototype",
+     "size": 96
+    },
+    {
+     "text": "EUV machine (Reuters, Dec 2025)",
+     "size": 56,
+     "weight": 700,
+     "color": "yellow",
+     "say": "had built a prototype"
+    }
+   ],
+   "arcs": [
+    {
+     "from": "Veldhoven",
+     "to": "Shenzhen",
+     "color": "orange",
+     "say": "former ASML engineers"
+    }
+   ]
+  },
+  {
+   "say": "It could make extreme",
+   "cam": {
+    "lat": 25.5,
+    "lon": 114.5,
+    "alt": 1.45,
+    "tilt": 8
+   },
+   "headline": [
+    {
+     "text": "EUV light: yes",
+     "size": 96,
+     "color": "green"
+    },
+    {
+     "text": "working chips: not yet",
+     "size": 96,
+     "color": "red",
+     "say": "had not yet made"
+    }
+   ],
+   "props": [
+    {
+     "icon": "chip",
+     "marker": "Shenzhen",
+     "size": 44,
+     "say": "working chips"
+    }
+   ]
+  },
+  {
+   "say": "Beijing's goal is working",
+   "cam": {
+    "lat": 30,
+    "lon": 114,
+    "alt": 3.0,
+    "tilt": 2
+   },
+   "shots": [
+    {
+     "say": "People close to the",
+     "cam": {
+      "lat": 25,
+      "lon": 114,
+      "alt": 2.4,
+      "tilt": 4
+     }
+    }
+   ],
+   "compare": {
+    "title": "Working chips from China's own EUV machine",
+    "rows": [
+     {
+      "label": "Beijing's goal",
+      "value": 2028,
+      "display": "2028",
+      "color": "yellow"
+     },
+     {
+      "label": "More realistic (sources to Reuters)",
+      "value": 2030,
+      "display": "2030",
+      "color": "orange"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Supporters of the new law",
+   "cam": {
+    "lat": 44,
+    "lon": 40,
+    "alt": 4.6,
+    "tilt": 0,
+    "drift": 2
+   },
+   "shots": [
+    {
+     "say": "Critics in Europe",
+     "cam": {
+      "lat": 48,
+      "lon": 0,
+      "alt": 3.6,
+      "tilt": 2
+     }
+    }
+   ],
+   "arcs": [
+    {
+     "from": "Washington",
+     "to": "Shanghai",
+     "color": "yellow"
+    },
+    {
+     "from": "Brussels",
+     "to": "Washington",
+     "color": "orange",
+     "say": "Critics in Europe"
+    }
+   ],
+   "headline": [
+    {
+     "text": "Supporters: slow it down",
+     "size": 84,
+     "color": "yellow"
+    },
+    {
+     "text": "Critics in Europe: too far",
+     "size": 84,
+     "color": "orange",
+     "say": "Critics in Europe"
+    }
+   ]
+  },
+  {
+   "chapter": "The answer",
+   "say": "So, why can't China",
+   "cam": {
+    "lat": 40,
+    "lon": 60,
+    "alt": 4.6,
+    "tilt": 0
+   },
+   "card": {
+    "kicker": "The answer",
+    "text": "Why can't China build its own?"
+   }
+  },
+  {
+   "say": "First, the key machine",
+   "cam": {
+    "lat": 45,
+    "lon": -10,
+    "alt": 4.3,
+    "tilt": 0
+   },
+   "fill": [
+    {
+     "id": "528",
+     "color": "yellow",
+     "alpha": 0.4
+    },
+    {
+     "id": "276",
+     "color": "sky",
+     "alpha": 0.3
+    },
+    {
+     "id": "840",
+     "color": "sky",
+     "alpha": 0.22
+    }
+   ],
+   "arcs": [
+    {
+     "from": "San Diego",
+     "to": "Veldhoven",
+     "color": "sky"
+    },
+    {
+     "from": "Zeiss",
+     "to": "Veldhoven",
+     "color": "sky"
+    }
+   ],
+   "headline": [
+    {
+     "text": "First: the machine",
+     "size": 96,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "say": "Second, the special chemicals",
+   "cam": {
+    "lat": 36,
+    "lon": 132,
+    "alt": 3.4,
+    "tilt": 2
+   },
+   "fill": [
+    {
+     "id": "392",
+     "color": "orange",
+     "alpha": 0.4
+    }
+   ],
+   "headline": [
+    {
+     "text": "Second: the chemicals",
+     "size": 96,
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "say": "Third, most of the",
+   "cam": {
+    "lat": 27,
+    "lon": 121,
+    "alt": 2.4,
+    "tilt": 5
+   },
+   "focus": [
+    "Hsinchu"
+   ],
+   "headline": [
+    {
+     "text": "Third: the factories",
+     "size": 96,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "say": "China is building its",
+   "cam": {
+    "lat": 35,
+    "lon": 75,
+    "alt": 4.6,
+    "tilt": 0,
+    "drift": 2
+   },
+   "net": true,
+   "headline": [
+    {
+     "text": "A chain",
+     "size": 96
+    },
+    {
+     "text": "through several countries",
+     "size": 60,
+     "weight": 700,
+     "color": "yellow",
+     "say": "runs through several countries"
+    }
+   ]
+  },
+  {
+   "say": "If the law takes",
+   "cam": {
+    "lat": 45,
+    "lon": 70,
+    "alt": 4.6,
+    "tilt": 0
+   },
+   "counter": {
+    "value": 150,
+    "suffix": " days",
+    "label": "for allies to decide",
+    "size": 150,
+    "say": "one hundred and fifty days"
+   },
+   "fill": [
+    {
+     "id": "528",
+     "color": "orange",
+     "alpha": 0.4
+    },
+    {
+     "id": "392",
+     "color": "orange",
+     "alpha": 0.4
+    }
+   ]
+  },
+  {
+   "say": "So watch the Netherlands",
+   "cam": {
+    "lat": 48,
+    "lon": 70,
+    "alt": 4.6,
+    "tilt": 0,
+    "drift": 3
+   },
+   "fill": [
+    {
+     "id": "528",
+     "color": "orange",
+     "alpha": 0.45
+    },
+    {
+     "id": "392",
+     "color": "orange",
+     "alpha": 0.45
+    }
+   ],
+   "flags": [
+    {
+     "code": "nl",
+     "marker": "Veldhoven",
+     "size": 80,
+     "dy": -10
+    },
+    {
+     "code": "jp",
+     "marker": "Tokyo",
+     "size": 80,
+     "dy": -10
+    }
+   ],
+   "headline": [
+    {
+     "text": "Watch the Netherlands",
+     "size": 90
+    },
+    {
+     "text": "and Japan",
+     "size": 100,
+     "color": "red",
+     "say": "and Japan. Their"
+    }
+   ]
+  }
+ ],
+ "thumbnail": {
+  "beat": 22,
+  "lines": [
+   {
+    "text": "ONE MACHINE",
+    "color": "yellow",
+    "size": 150
+   },
+   {
+    "text": "CHINA CAN'T BUY",
+    "color": "white",
+    "size": 110
+   }
+  ]
+ },
+ "youtube": {
+  "title": "Why China Can't Just Make Its Own Advanced Chips",
+  "description": "Why can't China just make its own advanced chips? After the US Congress passed a new chip export law in December 2026, we follow the map behind the answer: ASML's EUV machines in the Netherlands, their German and American parts, Japan's photoresist chemicals, and TSMC's factories in Taiwan, then look at China's workaround.\n\nFigures are from the sources below, with dates: import values are 2024 (SCMP); market shares are TrendForce estimates; the EUV price is a Reuters estimate; the photoresist share is an estimate reported by Digital Today. The Shenzhen prototype is as reported by Reuters. As of 23 December 2026 the bill had passed Congress and gone to the President; reactions are given as stated by each side.\n\nSources:\n- https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/\n- https://www.euinsider.eu/news/us-congress-chip-export-law-asml-eu-regrets-2026\n- https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html\n- https://www.scmp.com/tech/tech-trends/article/3294570/chinas-2024-chip-imports-surged-104-us385-billion-amid-tighter-us-tech-sanctions\n- https://www.worldstopexports.com/chinas-top-10-imports/4017\n- https://www.cnbc.com/2022/03/23/inside-asml-the-company-advanced-chipmakers-use-for-euv-lithography.html\n- https://finance.yahoo.com/news/explainer-250-million-asml-printer-050227041.html\n- https://www.nbcwashington.com/news/business/money-report/exclusive-look-at-the-making-of-high-na-asmls-new-400-million-chipmaking-colossus/3919541/\n- https://en.wikipedia.org/wiki/ASML_Holding\n- https://www.digitaltoday.co.kr/en/view/34628/japans-materials-grip-strengthens-in-2-nanometre-era\n- https://japantimes.co.jp/news/2019/10/09/business/japanese-manufacturers-use-decades-experience-dominate-key-chemical-market-cutting-edge-chips\n- https://www.tribuneindia.com/news/business/tsmc-rides-ai-wave-to-net-nearly-70-of-global-foundry-market-in-2025/\n- https://focustaiwan.tw/business/202603130009\n- https://www.taipeitimes.com/News/biz/archives/2026/12/14/2003869401\n- https://www.csis.org/analysis/contextualizing-national-security-concerns-over-chinas-domestically-produced-high-end-chip\n- https://www.techinsights.com/blog/chinas-smic-plays-7-nm-card\n- https://www.techinsights.com/blog/smic-n3-confirmed-kirin-9030-analysis-reveals-how-close-smic-5nm\n- https://e.vnexpress.net/news/tech/tech-news/how-china-built-its-manhattan-project-to-rival-the-west-in-ai-chips-4995515.html\n- https://www.techspot.com/news/110649-china-has-reverse-engineered-euv-machine-marking-major.html\n\nMap imagery: NASA Blue Marble / GIBS. Voice: AI-generated (ElevenLabs).\n\n#geopolitics #semiconductors #china",
+  "tags": [
+   "China chips",
+   "ASML",
+   "EUV lithography",
+   "chip export controls",
+   "MATCH Act",
+   "TSMC",
+   "SMIC",
+   "Netherlands",
+   "Japan photoresist",
+   "semiconductors",
+   "Huawei Kirin",
+   "geopolitics",
+   "US China tech war"
+  ]
+ },
+ "facts": [
+  {
+   "claim": "China imported US$385 billion of chips in 2024; crude oil imports were US$325 billion",
+   "value": "385 325 2024",
+   "source": "https://www.scmp.com/tech/tech-trends/article/3294570/chinas-2024-chip-imports-surged-104-us385-billion-amid-tighter-us-tech-sanctions",
+   "source2": "https://www.worldstopexports.com/chinas-top-10-imports/4017"
+  },
+  {
+   "claim": "In 2025 China's chip imports (US$425bn) still exceeded crude oil (US$295bn)",
+   "value": "2025",
+   "source": "https://www.worldstopexports.com/chinas-top-10-imports/4017"
+  },
+  {
+   "claim": "Export Controls Modernization Act of 2026: Senate passed by unanimous consent on Sunday 20 Dec 2026; House passed 331-0 on 21 Dec",
+   "value": "20 21 331 0 2026",
+   "source": "https://www.euinsider.eu/news/us-congress-chip-export-law-asml-eu-regrets-2026",
+   "source2": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/"
+  },
+  {
+   "claim": "Bill bans sale of the most powerful (top) AI chips to China and other countries of concern",
+   "value": "",
+   "source": "https://www.euinsider.eu/news/us-congress-chip-export-law-asml-eu-regrets-2026",
+   "source2": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/"
+  },
+  {
+   "claim": "MATCH Act: within 90 days Commerce lists equipment China can't make in sufficient volume; allies such as the Netherlands and Japan get 150 days to align; otherwise U.S. claims authority over foreign machines with any American content; servicing installed machines at listed Chinese plants needs a U.S. licence",
+   "value": "90 150",
+   "source": "https://www.euinsider.eu/news/us-congress-chip-export-law-asml-eu-regrets-2026",
+   "source2": "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html"
+  },
+  {
+   "claim": "EU (von der Leyen / Commission) 'regrets' the adoption of the MATCH Act; Dutch government called it unnecessary",
+   "value": "",
+   "source": "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html",
+   "source2": "https://www.euinsider.eu/news/us-congress-chip-export-law-asml-eu-regrets-2026"
+  },
+  {
+   "claim": "China's foreign ministry warned against a 'silicon curtain'; China threatened countermeasures",
+   "value": "",
+   "source": "https://www.euinsider.eu/news/us-congress-chip-export-law-asml-eu-regrets-2026",
+   "source2": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/"
+  },
+  {
+   "claim": "ASML, headquartered in Veldhoven near Eindhoven, is the only (world's only) maker of EUV lithography machines",
+   "value": "",
+   "source": "https://en.wikipedia.org/wiki/ASML_Holding",
+   "source2": "https://www.cnbc.com/2022/03/23/inside-asml-the-company-advanced-chipmakers-use-for-euv-lithography.html"
+  },
+  {
+   "claim": "An EUV machine costs about $250 million each (Reuters, 2026), weighs 150 tons and is the size of a school bus",
+   "value": "250 150",
+   "source": "https://finance.yahoo.com/news/explainer-250-million-asml-printer-050227041.html",
+   "source2": "https://www.nbcwashington.com/news/business/money-report/exclusive-look-at-the-making-of-high-na-asmls-new-400-million-chipmaking-colossus/3919541/"
+  },
+  {
+   "claim": "EUV machines are packed into around 40 containers and flown on Boeing 747 cargo planes",
+   "value": "40 747",
+   "source": "https://finance.yahoo.com/news/explainer-250-million-asml-printer-050227041.html",
+   "source2": "https://www.cnbc.com/2022/03/23/inside-asml-the-company-advanced-chipmakers-use-for-euv-lithography.html"
+  },
+  {
+   "claim": "ASML relies on about 800 suppliers; mirrors from Zeiss (Germany); light source made in San Diego (Cymer)",
+   "value": "800",
+   "source": "https://www.cnbc.com/2022/03/23/inside-asml-the-company-advanced-chipmakers-use-for-euv-lithography.html",
+   "source2": "https://www.nbcwashington.com/news/business/money-report/exclusive-look-at-the-making-of-high-na-asmls-new-400-million-chipmaking-colossus/3919541/"
+  },
+  {
+   "claim": "Droplet lasers made by German firm Trumpf; Zeiss mirrors",
+   "value": "",
+   "source": "https://finance.yahoo.com/news/explainer-250-million-asml-printer-050227041.html"
+  },
+  {
+   "claim": "U.S. export controls prevent ASML selling EUV to China, a ban that started under the first Trump administration",
+   "value": "",
+   "source": "https://www.nbcwashington.com/news/business/money-report/exclusive-look-at-the-making-of-high-na-asmls-new-400-million-chipmaking-colossus/3919541/",
+   "source2": "https://www.csis.org/analysis/contextualizing-national-security-concerns-over-chinas-domestically-produced-high-end-chip"
+  },
+  {
+   "claim": "MATCH Act names immersion deep-ultraviolet (DUV) machines, an ASML product line",
+   "value": "",
+   "source": "https://www.euinsider.eu/news/us-congress-chip-export-law-asml-eu-regrets-2026",
+   "source2": "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html"
+  },
+  {
+   "claim": "Tokyo Ohka Kogyo, JSR and Shin-Etsu hold about 90% of the global EUV photoresist market (2025)",
+   "value": "90 10 2025",
+   "source": "https://www.digitaltoday.co.kr/en/view/34628/japans-materials-grip-strengthens-in-2-nanometre-era",
+   "source2": "https://japantimes.co.jp/news/2019/10/09/business/japanese-manufacturers-use-decades-experience-dominate-key-chemical-market-cutting-edge-chips"
+  },
+  {
+   "claim": "TSMC took 69.9% (almost 70%) of the global foundry market in 2025 (TrendForce)",
+   "value": "70 69.9 2025",
+   "source": "https://www.tribuneindia.com/news/business/tsmc-rides-ai-wave-to-net-nearly-70-of-global-foundry-market-in-2025/",
+   "source2": "https://focustaiwan.tw/business/202603130009"
+  },
+  {
+   "claim": "Q3 2026 foundry share (TrendForce): TSMC record 74%, Samsung 5.4%, SMIC 5.1%",
+   "value": "74 5.4 5.1 5 3 2026",
+   "source": "https://www.taipeitimes.com/News/biz/archives/2026/12/14/2003869401"
+  },
+  {
+   "claim": "SMIC is China's top domestic chipmaker; made the 7 nm Kirin 9000S in the Huawei Mate 60 Pro (2023) using DUV with multi-patterning",
+   "value": "7 60 2023",
+   "source": "https://www.csis.org/analysis/contextualizing-national-security-concerns-over-chinas-domestically-produced-high-end-chip",
+   "source2": "https://www.techinsights.com/blog/chinas-smic-plays-7-nm-card"
+  },
+  {
+   "claim": "TechInsights (Dec 2025): Kirin 9030 uses SMIC N+3; 'significantly less scaled' than leading 5 nm nodes from TSMC and Samsung",
+   "value": "9030 5 2025",
+   "source": "https://www.techinsights.com/blog/smic-n3-confirmed-kirin-9030-analysis-reveals-how-close-smic-5nm"
+  },
+  {
+   "claim": "Reuters (Dec 2025): prototype EUV machine in Shenzhen built with former ASML engineers; generates EUV light but no working chips yet; government goal 2028, sources say 2030 more realistic",
+   "value": "2025 2028 2030",
+   "source": "https://e.vnexpress.net/news/tech/tech-news/how-china-built-its-manhattan-project-to-rival-the-west-in-ai-chips-4995515.html",
+   "source2": "https://www.techspot.com/news/110649-china-has-reverse-engineered-euv-machine-marking-major.html"
+  }
+ ],
+ "sources": [
+  "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/",
+  "https://www.euinsider.eu/news/us-congress-chip-export-law-asml-eu-regrets-2026",
+  "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html",
+  "https://www.scmp.com/tech/tech-trends/article/3294570/chinas-2024-chip-imports-surged-104-us385-billion-amid-tighter-us-tech-sanctions",
+  "https://www.worldstopexports.com/chinas-top-10-imports/4017",
+  "https://www.cnbc.com/2022/03/23/inside-asml-the-company-advanced-chipmakers-use-for-euv-lithography.html",
+  "https://finance.yahoo.com/news/explainer-250-million-asml-printer-050227041.html",
+  "https://www.nbcwashington.com/news/business/money-report/exclusive-look-at-the-making-of-high-na-asmls-new-400-million-chipmaking-colossus/3919541/",
+  "https://en.wikipedia.org/wiki/ASML_Holding",
+  "https://www.digitaltoday.co.kr/en/view/34628/japans-materials-grip-strengthens-in-2-nanometre-era",
+  "https://japantimes.co.jp/news/2019/10/09/business/japanese-manufacturers-use-decades-experience-dominate-key-chemical-market-cutting-edge-chips",
+  "https://www.tribuneindia.com/news/business/tsmc-rides-ai-wave-to-net-nearly-70-of-global-foundry-market-in-2025/",
+  "https://focustaiwan.tw/business/202603130009",
+  "https://www.taipeitimes.com/News/biz/archives/2026/12/14/2003869401",
+  "https://www.csis.org/analysis/contextualizing-national-security-concerns-over-chinas-domestically-produced-high-end-chip",
+  "https://www.techinsights.com/blog/chinas-smic-plays-7-nm-card",
+  "https://www.techinsights.com/blog/smic-n3-confirmed-kirin-9030-analysis-reveals-how-close-smic-5nm",
+  "https://e.vnexpress.net/news/tech/tech-news/how-china-built-its-manhattan-project-to-rival-the-west-in-ai-chips-4995515.html",
+  "https://www.techspot.com/news/110649-china-has-reverse-engineered-euv-machine-marking-major.html"
+ ]
+}
