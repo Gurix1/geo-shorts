@@ -1,0 +1,3400 @@
+{
+ "id": "2026-12-24-long",
+ "title": "Why China can't just make its own chips",
+ "kind": "long",
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Cold open"
+  },
+  {
+   "t": 36.2,
+   "title": "The new law"
+  },
+  {
+   "t": 116.7,
+   "title": "One machine"
+  },
+  {
+   "t": 193.0,
+   "title": "The chemicals"
+  },
+  {
+   "t": 221.4,
+   "title": "The factories"
+  },
+  {
+   "t": 263.5,
+   "title": "The workaround"
+  },
+  {
+   "t": 336.1,
+   "title": "The answer"
+  }
+ ],
+ "duration": 385.77,
+ "bgm": "docu_drone",
+ "markers": [
+  {
+   "name": "Veldhoven",
+   "lat": 51.42,
+   "lon": 5.4,
+   "color": "yellow"
+  },
+  {
+   "name": "Zeiss",
+   "lat": 48.8,
+   "lon": 10.1,
+   "color": "sky"
+  },
+  {
+   "name": "Trumpf",
+   "lat": 48.83,
+   "lon": 9.07,
+   "color": "sky"
+  },
+  {
+   "name": "San Diego",
+   "lat": 32.72,
+   "lon": -117.16,
+   "color": "sky"
+  },
+  {
+   "name": "Washington",
+   "lat": 38.9,
+   "lon": -77.04,
+   "color": "white"
+  },
+  {
+   "name": "Tokyo",
+   "lat": 35.68,
+   "lon": 139.69,
+   "color": "orange"
+  },
+  {
+   "name": "Hsinchu",
+   "lat": 24.8,
+   "lon": 120.97,
+   "color": "green"
+  },
+  {
+   "name": "Shanghai",
+   "lat": 31.23,
+   "lon": 121.47,
+   "color": "red"
+  },
+  {
+   "name": "Shenzhen",
+   "lat": 22.54,
+   "lon": 114.06,
+   "color": "red"
+  },
+  {
+   "name": "Beijing",
+   "lat": 39.9,
+   "lon": 116.4,
+   "color": "red"
+  },
+  {
+   "name": "Seoul",
+   "lat": 37.57,
+   "lon": 126.98,
+   "color": "white"
+  },
+  {
+   "name": "Brussels",
+   "lat": 50.85,
+   "lon": 4.35,
+   "color": "white"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.0,
+   "t1": 7.212,
+   "cam": {
+    "lat": 33,
+    "lon": 118,
+    "alt": 2.4,
+    "tilt": 6,
+    "push": 0.02
+   },
+   "dots": [
+    "Shanghai",
+    "Shenzhen",
+    "Beijing"
+   ],
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "A popular idea",
+     "size": 96,
+     "at": 0.05
+    },
+    {
+     "text": "China makes almost everything",
+     "size": 58,
+     "weight": 700,
+     "color": "yellow",
+     "say": "China makes almost everything",
+     "at": 2.081
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "factory",
+     "marker": "Shenzhen",
+     "size": 40,
+     "at": 0.35
+    },
+    {
+     "icon": "factory",
+     "marker": "Shanghai",
+     "size": 40,
+     "say": "make its own",
+     "at": 5.111
+    }
+   ],
+   "chapter": "Cold open"
+  },
+  {
+   "t0": 7.212,
+   "t1": 21.005,
+   "cam": {
+    "lat": 31,
+    "lon": 121,
+    "alt": 3.4,
+    "tilt": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "compare": {
+    "title": "China's imports, 2024 (US$ billion)",
+    "rows": [
+     {
+      "label": "Computer chips",
+      "value": 385,
+      "display": "$385bn",
+      "color": "yellow",
+      "at": 7.262
+     },
+     {
+      "label": "Crude oil",
+      "value": 325,
+      "display": "$325bn",
+      "color": "sky",
+      "at": 7.562
+     }
+    ]
+   },
+   "props": []
+  },
+  {
+   "t0": 21.005,
+   "t1": 26.264,
+   "cam": {
+    "lat": 36,
+    "lon": -40,
+    "alt": 4.6,
+    "tilt": 0
+   },
+   "dots": [
+    "Washington",
+    "Veldhoven",
+    "Tokyo"
+   ],
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "This week",
+     "size": 104,
+     "color": "yellow",
+     "at": 21.055
+    },
+    {
+     "text": "a new U.S. law",
+     "size": 60,
+     "weight": 700,
+     "at": 21.355
+    }
+   ],
+   "labels": [],
+   "arcs": [
+    {
+     "from": "Washington",
+     "to": "Veldhoven",
+     "color": "yellow",
+     "at": 21.355
+    }
+   ],
+   "props": []
+  },
+  {
+   "t0": 26.264,
+   "t1": 36.214,
+   "cam": {
+    "lat": 35,
+    "lon": 60,
+    "alt": 4.6,
+    "tilt": 0,
+    "drift": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "The big question",
+     "size": 80,
+     "at": 26.314
+    },
+    {
+     "text": "Why can't China build its own?",
+     "size": 96,
+     "color": "yellow",
+     "say": "Why can't China just",
+     "at": 28.436
+    }
+   ],
+   "labels": [],
+   "arcs": [
+    {
+     "from": "Veldhoven",
+     "to": "Tokyo",
+     "color": "sky",
+     "say": "spread across a map",
+     "at": 33.01
+    },
+    {
+     "from": "Tokyo",
+     "to": "Hsinchu",
+     "color": "sky",
+     "say": "spread across a map",
+     "at": 33.01
+    }
+   ],
+   "props": []
+  },
+  {
+   "t0": 36.214,
+   "t1": 38.791,
+   "cam": {
+    "lat": 38.9,
+    "lon": -77,
+    "alt": 3.2,
+    "tilt": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "card": {
+    "kicker": "Part 1",
+    "text": "What just happened",
+    "sub": "a bill in Washington",
+    "at": 36.264
+   },
+   "chapter": "The new law"
+  },
+  {
+   "t0": 38.791,
+   "t1": 49.205,
+   "cam": {
+    "lat": 41,
+    "lon": -77,
+    "alt": 1.8,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [
+    "Washington"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "840",
+     "color": "sky",
+     "alpha": 0.22,
+     "at": 38.841
+    }
+   ],
+   "flags": [
+    {
+     "code": "us",
+     "marker": "Washington",
+     "size": 90,
+     "dy": -20,
+     "at": 39.141
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "timeline": {
+    "title": "December 2026",
+    "events": [
+     {
+      "year": "20 Dec",
+      "text": "Senate: unanimous consent",
+      "at": 38.841
+     },
+     {
+      "year": "21 Dec",
+      "text": "House: 331-0",
+      "say": "The next day",
+      "at": 44.759
+     }
+    ],
+    "at": 38.841
+   }
+  },
+  {
+   "t0": 49.205,
+   "t1": 59.248,
+   "cam": {
+    "lat": 40,
+    "lon": -80,
+    "alt": 2.4,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Export Controls",
+     "size": 96,
+     "at": 49.255
+    },
+    {
+     "text": "Modernization Act",
+     "size": 96,
+     "color": "yellow",
+     "at": 49.555
+    },
+    {
+     "text": "top AI chips banned for China",
+     "size": 56,
+     "weight": 700,
+     "say": "most powerful American AI chips",
+     "at": 54.268
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "chip",
+     "marker": "Washington",
+     "size": 44,
+     "say": "most powerful American",
+     "at": 54.268
+    }
+   ]
+  },
+  {
+   "t0": 59.248,
+   "t1": 64.914,
+   "cam": {
+    "lat": 45,
+    "lon": -35,
+    "alt": 4.4,
+    "tilt": 0
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "The MATCH Act",
+     "size": 104,
+     "color": "yellow",
+     "say": "It's called the MATCH",
+     "at": 62.708
+    }
+   ],
+   "labels": [],
+   "arcs": [
+    {
+     "from": "Washington",
+     "to": "Veldhoven",
+     "color": "yellow",
+     "say": "far beyond America",
+     "at": 60.688
+    },
+    {
+     "from": "Washington",
+     "to": "Tokyo",
+     "color": "yellow",
+     "say": "It's called the MATCH",
+     "at": 62.708
+    }
+   ],
+   "props": []
+  },
+  {
+   "t0": 64.914,
+   "t1": 92.801,
+   "cam": {
+    "lat": 38.9,
+    "lon": -77,
+    "alt": 3.4,
+    "tilt": 0
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "list": {
+    "title": "The MATCH Act",
+    "items": [
+     {
+      "text": "90 days: U.S. lists machines China can't make enough of",
+      "at": 64.964
+     },
+     {
+      "text": "150 days: allies match the rules",
+      "say": "Allies like the Netherlands",
+      "at": 72.878
+     },
+     {
+      "text": "Or: U.S. claims machines with any American content",
+      "say": "If they don't",
+      "at": 79.322
+     },
+     {
+      "text": "Servicing in listed Chinese plants needs a licence",
+      "say": "Even servicing machines",
+      "at": 86.381
+     }
+    ]
+   }
+  },
+  {
+   "t0": 92.801,
+   "t1": 100.731,
+   "cam": {
+    "lat": 51,
+    "lon": 5,
+    "alt": 1.75,
+    "tilt": 6
+   },
+   "dots": [
+    "Brussels"
+   ],
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "528",
+     "color": "orange",
+     "alpha": 0.35,
+     "say": "The Dutch government",
+     "at": 98.084
+    }
+   ],
+   "flags": [
+    {
+     "code": "eu",
+     "marker": "Brussels",
+     "size": 80,
+     "dy": -10,
+     "say": "European Commission",
+     "at": 95.263
+    },
+    {
+     "code": "nl",
+     "marker": "Veldhoven",
+     "size": 80,
+     "dx": 30,
+     "say": "The Dutch government",
+     "at": 98.084
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Europe objects",
+     "size": 100,
+     "at": 92.851
+    },
+    {
+     "text": "\"regrets\" the law",
+     "size": 58,
+     "weight": 700,
+     "color": "yellow",
+     "say": "regrets the law",
+     "at": 96.54
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 100.731,
+   "t1": 107.58,
+   "cam": {
+    "lat": 42,
+    "lon": 116,
+    "alt": 2.4,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [
+    "Beijing"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [
+    {
+     "code": "cn",
+     "marker": "Beijing",
+     "size": 90,
+     "dy": -20,
+     "at": 101.081
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "\"Silicon curtain\"",
+     "size": 100,
+     "color": "yellow",
+     "at": 100.781
+    },
+    {
+     "text": "countermeasures reportedly threatened",
+     "size": 56,
+     "weight": 700,
+     "say": "warned of countermeasures",
+     "at": 105.758
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 107.58,
+   "t1": 116.706,
+   "cam": {
+    "lat": 42,
+    "lon": -40,
+    "alt": 4.4,
+    "tilt": 0,
+    "drift": 1.5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "528",
+     "color": "orange",
+     "alpha": 0.4,
+     "say": "Netherlands and Japan in",
+     "at": 110.982
+    },
+    {
+     "id": "392",
+     "color": "orange",
+     "alpha": 0.4,
+     "say": "Netherlands and Japan in",
+     "at": 110.982
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Why the Netherlands",
+     "size": 90,
+     "at": 107.63
+    },
+    {
+     "text": "and Japan?",
+     "size": 90,
+     "color": "yellow",
+     "say": "Netherlands and Japan in",
+     "at": 110.982
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 116.706,
+   "t1": 129.117,
+   "cam": {
+    "lat": 52,
+    "lon": 5.4,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [
+    "Veldhoven"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "528",
+     "color": "yellow",
+     "alpha": 0.3,
+     "at": 116.756
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "ASML",
+     "size": 110,
+     "color": "yellow",
+     "say": "one company called ASML",
+     "flag": "nl",
+     "at": 122.917
+    },
+    {
+     "text": "extreme ultraviolet (EUV) machines",
+     "size": 56,
+     "weight": 700,
+     "say": "extreme ultraviolet lithography",
+     "at": 125.414
+    }
+   ],
+   "labels": [
+    {
+     "text": "Veldhoven",
+     "marker": "Veldhoven",
+     "dx": 30,
+     "dy": 10,
+     "align": "left",
+     "size": 42,
+     "at": 117.056
+    }
+   ],
+   "arcs": [],
+   "props": [],
+   "chapter": "One machine"
+  },
+  {
+   "t0": 129.117,
+   "t1": 137.406,
+   "cam": {
+    "lat": 52,
+    "lon": 5.4,
+    "alt": 2.2,
+    "tilt": 4
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "card": {
+    "kicker": "Extreme ultraviolet lithography",
+    "text": "The only maker: ASML",
+    "sub": "prints the tiniest patterns on the most advanced chips",
+    "say": "And ASML is the only",
+    "at": 133.645
+   }
+  },
+  {
+   "t0": 137.406,
+   "t1": 141.203,
+   "cam": {
+    "lat": 52.5,
+    "lon": 5.4,
+    "alt": 1.45,
+    "tilt": 8
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "counter": {
+    "value": 250,
+    "prefix": "$",
+    "suffix": "m",
+    "label": "per EUV machine (est.)",
+    "size": 150,
+    "at": 137.456
+   },
+   "props": [
+    {
+     "icon": "money",
+     "marker": "Veldhoven",
+     "size": 44,
+     "at": 137.756
+    }
+   ]
+  },
+  {
+   "t0": 141.203,
+   "t1": 145.742,
+   "cam": {
+    "lat": 52.2,
+    "lon": 5.0,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "~150 tons",
+     "size": 110,
+     "color": "yellow",
+     "say": "one hundred and fifty tons",
+     "at": 143.781
+    },
+    {
+     "text": "the size of a school bus",
+     "size": 58,
+     "weight": 700,
+     "at": 141.553
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 145.742,
+   "t1": 153.057,
+   "cam": {
+    "lat": 48,
+    "lon": -20,
+    "alt": 3.6,
+    "tilt": 3
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       51.42,
+       5.4
+      ],
+      [
+       53,
+       -10
+      ],
+      [
+       53,
+       -30
+      ],
+      [
+       48,
+       -50
+      ],
+      [
+       47,
+       -70
+      ],
+      [
+       47,
+       -100
+      ],
+      [
+       45.5,
+       -122.9
+      ]
+     ],
+     "color": "yellow",
+     "icon": "plane",
+     "dur": 2.4,
+     "say": "flies it on",
+     "at": 150.027,
+     "t1": 153.057
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "~40 containers",
+     "size": 100,
+     "color": "yellow",
+     "at": 145.792
+    },
+    {
+     "text": "flown on Boeing 747s",
+     "size": 58,
+     "weight": 700,
+     "say": "Boeing seven forty-sevens",
+     "at": 150.665
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 153.057,
+   "t1": 159.965,
+   "cam": {
+    "lat": 50,
+    "lon": 0,
+    "alt": 4.4,
+    "tilt": 0
+   },
+   "dots": [
+    "Zeiss",
+    "Trumpf",
+    "San Diego"
+   ],
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "counter": {
+    "value": 800,
+    "prefix": "~",
+    "suffix": "",
+    "label": "suppliers",
+    "size": 150,
+    "at": 153.107
+   },
+   "props": []
+  },
+  {
+   "t0": 159.965,
+   "t1": 162.693,
+   "cam": {
+    "lat": 50,
+    "lon": 8,
+    "alt": 1.75,
+    "tilt": 6
+   },
+   "dots": null,
+   "focus": [
+    "Zeiss"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "276",
+     "color": "sky",
+     "alpha": 0.3,
+     "at": 160.015
+    }
+   ],
+   "flags": [
+    {
+     "code": "de",
+     "lat": 51.2,
+     "lon": 10.4,
+     "size": 80,
+     "at": 160.315
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Mirrors",
+     "size": 100,
+     "at": 160.015
+    },
+    {
+     "text": "Zeiss, Germany",
+     "size": 58,
+     "weight": 700,
+     "color": "sky",
+     "at": 160.315
+    }
+   ],
+   "labels": [
+    {
+     "text": "Zeiss: mirrors",
+     "marker": "Zeiss",
+     "dx": 30,
+     "dy": 20,
+     "align": "left",
+     "size": 40,
+     "at": 160.315
+    }
+   ],
+   "arcs": [
+    {
+     "from": "Zeiss",
+     "to": "Veldhoven",
+     "color": "sky",
+     "at": 160.315
+    }
+   ],
+   "props": []
+  },
+  {
+   "t0": 162.693,
+   "t1": 166.513,
+   "cam": {
+    "lat": 50,
+    "lon": 7.5,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [
+    "Trumpf"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Lasers",
+     "size": 100,
+     "at": 162.743
+    },
+    {
+     "text": "Trumpf, Germany",
+     "size": 58,
+     "weight": 700,
+     "color": "sky",
+     "at": 163.043
+    }
+   ],
+   "labels": [
+    {
+     "text": "Trumpf: lasers",
+     "marker": "Trumpf",
+     "dx": -30,
+     "dy": 20,
+     "align": "right",
+     "size": 40,
+     "at": 163.043
+    }
+   ],
+   "arcs": [
+    {
+     "from": "Trumpf",
+     "to": "Veldhoven",
+     "color": "sky",
+     "at": 163.043
+    }
+   ],
+   "props": []
+  },
+  {
+   "t0": 166.513,
+   "t1": 171.041,
+   "cam": {
+    "lat": 35,
+    "lon": -117,
+    "alt": 1.8,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [
+    "San Diego"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "840",
+     "color": "sky",
+     "alpha": 0.22,
+     "at": 166.563
+    }
+   ],
+   "flags": [
+    {
+     "code": "us",
+     "lat": 36.5,
+     "lon": -114,
+     "size": 80,
+     "at": 166.863
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Light source",
+     "size": 100,
+     "at": 166.563
+    },
+    {
+     "text": "San Diego, U.S.",
+     "size": 58,
+     "weight": 700,
+     "color": "sky",
+     "at": 166.863
+    }
+   ],
+   "labels": [
+    {
+     "text": "San Diego",
+     "marker": "San Diego",
+     "dx": 30,
+     "dy": 15,
+     "align": "left",
+     "size": 40,
+     "at": 166.863
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 171.041,
+   "t1": 173.873,
+   "cam": {
+    "lat": 45,
+    "lon": -50,
+    "alt": 4.5,
+    "tilt": 0
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "528",
+     "color": "yellow",
+     "alpha": 0.35,
+     "at": 171.091
+    },
+    {
+     "id": "276",
+     "color": "sky",
+     "alpha": 0.25,
+     "at": 171.391
+    },
+    {
+     "id": "840",
+     "color": "sky",
+     "alpha": 0.2,
+     "at": 171.691
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "One machine",
+     "size": 100,
+     "at": 171.091
+    },
+    {
+     "text": "a chain of countries",
+     "size": 60,
+     "weight": 700,
+     "color": "yellow",
+     "at": 171.391
+    }
+   ],
+   "labels": [],
+   "arcs": [
+    {
+     "from": "San Diego",
+     "to": "Veldhoven",
+     "color": "sky",
+     "at": 171.391
+    },
+    {
+     "from": "Zeiss",
+     "to": "Veldhoven",
+     "color": "sky",
+     "at": 171.391
+    },
+    {
+     "from": "Trumpf",
+     "to": "Veldhoven",
+     "color": "sky",
+     "at": 171.391
+    }
+   ],
+   "props": []
+  },
+  {
+   "t0": 173.873,
+   "t1": 185.123,
+   "cam": {
+    "lat": 44,
+    "lon": 63,
+    "alt": 4.0,
+    "tilt": 0
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "528",
+     "color": "yellow",
+     "alpha": 0.35,
+     "at": 173.923
+    }
+   ],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       51.42,
+       5.4
+      ],
+      [
+       50,
+       30
+      ],
+      [
+       45,
+       60
+      ],
+      [
+       42,
+       85
+      ],
+      [
+       38,
+       105
+      ],
+      [
+       31.2,
+       121.4
+      ]
+     ],
+     "color": "red",
+     "dashed": true,
+     "icon": "plane",
+     "dur": 2.2,
+     "at": 173.923,
+     "t1": 185.123
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "EUV sales to China",
+     "size": 90,
+     "at": 173.923
+    },
+    {
+     "text": "blocked",
+     "size": 100,
+     "color": "red",
+     "say": "never been allowed",
+     "at": 174.675
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "warning",
+     "lat": 42,
+     "lon": 85,
+     "size": 44,
+     "say": "US export controls",
+     "at": 176.799
+    }
+   ]
+  },
+  {
+   "t0": 185.123,
+   "t1": 193.018,
+   "cam": {
+    "lat": 33,
+    "lon": 116,
+    "alt": 2.5,
+    "tilt": 5
+   },
+   "dots": "all",
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Now: older DUV machines",
+     "size": 84,
+     "at": 185.173
+    },
+    {
+     "text": "deep ultraviolet, still used in China",
+     "size": 54,
+     "weight": 700,
+     "color": "yellow",
+     "say": "Chinese factories still use",
+     "at": 190.731
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "factory",
+     "marker": "Shanghai",
+     "size": 42,
+     "at": 185.473
+    },
+    {
+     "icon": "factory",
+     "marker": "Shenzhen",
+     "size": 42,
+     "say": "Chinese factories",
+     "at": 190.731
+    }
+   ]
+  },
+  {
+   "t0": 193.018,
+   "t1": 200.495,
+   "cam": {
+    "lat": 36,
+    "lon": 138,
+    "alt": 3.2,
+    "tilt": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "card": {
+    "kicker": "Part 3",
+    "text": "The chemicals",
+    "sub": "photoresist: a light-sensitive coating",
+    "at": 193.068
+   },
+   "chapter": "The chemicals"
+  },
+  {
+   "t0": 200.495,
+   "t1": 205.545,
+   "cam": {
+    "lat": 38.5,
+    "lon": 138,
+    "alt": 1.9,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [
+    "Tokyo"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "392",
+     "color": "orange",
+     "alpha": 0.35,
+     "at": 200.545
+    }
+   ],
+   "flags": [
+    {
+     "code": "jp",
+     "marker": "Tokyo",
+     "size": 90,
+     "dy": -20,
+     "at": 200.845
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Made in Japan",
+     "size": 100,
+     "color": "orange",
+     "say": "mostly comes from Japan",
+     "at": 203.433
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 205.545,
+   "t1": 216.714,
+   "cam": {
+    "lat": 36,
+    "lon": 139.7,
+    "alt": 3.4,
+    "tilt": 0
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "compare": {
+    "title": "EUV photoresist market (2025, est.)",
+    "rows": [
+     {
+      "label": "TOK, JSR, Shin-Etsu",
+      "value": 90,
+      "display": "~90%",
+      "color": "orange",
+      "flag": "jp",
+      "at": 205.595
+     },
+     {
+      "label": "Everyone else",
+      "value": 10,
+      "display": "~10%",
+      "color": "white",
+      "at": 205.895
+     }
+    ]
+   },
+   "props": []
+  },
+  {
+   "t0": 216.714,
+   "t1": 221.358,
+   "cam": {
+    "lat": 40,
+    "lon": 100,
+    "alt": 4.6,
+    "tilt": 0,
+    "drift": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "392",
+     "color": "orange",
+     "alpha": 0.4,
+     "at": 216.764
+    },
+    {
+     "id": "528",
+     "color": "orange",
+     "alpha": 0.4,
+     "at": 217.064
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Allies get a deadline",
+     "size": 96,
+     "at": 216.764
+    },
+    {
+     "text": "150 days to match",
+     "size": 60,
+     "weight": 700,
+     "color": "yellow",
+     "say": "gives a deadline",
+     "at": 218.966
+    }
+   ],
+   "labels": [],
+   "arcs": [
+    {
+     "from": "Washington",
+     "to": "Tokyo",
+     "color": "yellow",
+     "at": 217.064
+    }
+   ],
+   "props": []
+  },
+  {
+   "t0": 221.358,
+   "t1": 228.184,
+   "cam": {
+    "lat": 24,
+    "lon": 121,
+    "alt": 3.0,
+    "tilt": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "card": {
+    "kicker": "Part 4",
+    "text": "The factories",
+    "sub": "someone has to run them",
+    "at": 221.408
+   },
+   "chapter": "The factories"
+  },
+  {
+   "t0": 228.184,
+   "t1": 239.922,
+   "cam": {
+    "lat": 26.5,
+    "lon": 121,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "dots": [
+    "Hsinchu"
+   ],
+   "focus": [
+    "Hsinchu"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "TSMC",
+     "size": 116,
+     "color": "green",
+     "say": "TSMC, based in Hsinchu",
+     "at": 230.507
+    },
+    {
+     "text": "~70% of contract chipmaking (2025)",
+     "size": 56,
+     "weight": 700,
+     "say": "almost seventy percent",
+     "at": 234.443
+    }
+   ],
+   "labels": [
+    {
+     "text": "Hsinchu",
+     "marker": "Hsinchu",
+     "dx": 30,
+     "dy": 10,
+     "align": "left",
+     "size": 42,
+     "at": 228.534
+    }
+   ],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "factory",
+     "marker": "Hsinchu",
+     "size": 44,
+     "say": "TSMC, based in Hsinchu",
+     "at": 230.507
+    }
+   ]
+  },
+  {
+   "t0": 239.922,
+   "t1": 248.107,
+   "cam": {
+    "lat": 28,
+    "lon": 123,
+    "alt": 3.4,
+    "tilt": 0
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "chart": {
+    "type": "bar",
+    "title": "Contract chipmaking market share, Q3 2026",
+    "unit": "%",
+    "points": [
+     [
+      "TSMC",
+      74,
+      "74%"
+     ],
+     [
+      "Samsung",
+      5.4,
+      "5.4%"
+     ],
+     [
+      "SMIC",
+      5.1,
+      "5.1%"
+     ]
+    ],
+    "suffix": "%",
+    "color": "green",
+    "highlight": 0,
+    "source": "https://www.taipeitimes.com/News/biz/archives/2026/12/14/2003869401",
+    "dur": 2.4,
+    "at": 239.972
+   }
+  },
+  {
+   "t0": 248.107,
+   "t1": 258.881,
+   "cam": {
+    "lat": 33,
+    "lon": 125,
+    "alt": 2.3,
+    "tilt": 5
+   },
+   "dots": [
+    "Seoul",
+    "Shanghai"
+   ],
+   "focus": [
+    "Shanghai"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "410",
+     "color": "white",
+     "alpha": 0.3,
+     "at": 248.157
+    }
+   ],
+   "flags": [
+    {
+     "code": "kr",
+     "marker": "Seoul",
+     "size": 80,
+     "dy": -10,
+     "at": 248.457
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [
+    {
+     "text": "Samsung ~5%",
+     "marker": "Seoul",
+     "dx": 30,
+     "dy": 20,
+     "align": "left",
+     "size": 40,
+     "at": 248.457
+    },
+    {
+     "text": "SMIC ~5%",
+     "marker": "Shanghai",
+     "dx": -30,
+     "dy": 20,
+     "align": "right",
+     "size": 40,
+     "say": "China's top chipmaker",
+     "at": 252.38
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 258.881,
+   "t1": 263.502,
+   "cam": {
+    "lat": 33.5,
+    "lon": 121.5,
+    "alt": 1.7,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "SMIC",
+     "size": 110,
+     "color": "red",
+     "at": 258.931
+    },
+    {
+     "text": "no EUV machine",
+     "size": 60,
+     "weight": 700,
+     "say": "never been able to buy",
+     "at": 259.984
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "warning",
+     "marker": "Shanghai",
+     "size": 44,
+     "say": "never been able to buy",
+     "at": 259.984
+    }
+   ]
+  },
+  {
+   "t0": 263.502,
+   "t1": 266.95,
+   "cam": {
+    "lat": 30,
+    "lon": 114,
+    "alt": 3.2,
+    "tilt": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "card": {
+    "kicker": "Part 5",
+    "text": "Is China stuck?",
+    "sub": "the workaround",
+    "say": "Not exactly",
+    "at": 265.511
+   },
+   "chapter": "The workaround"
+  },
+  {
+   "t0": 266.95,
+   "t1": 274.31,
+   "cam": {
+    "lat": 34,
+    "lon": 117,
+    "alt": 2.6,
+    "tilt": 4
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "timeline": {
+    "title": "China's chip workaround",
+    "events": [
+     {
+      "year": 2023,
+      "text": "Mate 60 Pro: 7 nm chip by SMIC, made with DUV",
+      "at": 267.0
+     },
+     {
+      "year": 2025,
+      "text": "Kirin 9030: SMIC pushes further",
+      "at": 267.3
+     },
+     {
+      "year": 2028,
+      "text": "Beijing's goal: chips from its own EUV",
+      "at": 267.6
+     }
+    ],
+    "at": 267.0
+   }
+  },
+  {
+   "t0": 274.31,
+   "t1": 282.937,
+   "cam": {
+    "lat": 33.5,
+    "lon": 121.5,
+    "alt": 1.5,
+    "tilt": 8
+   },
+   "dots": null,
+   "focus": [
+    "Shanghai"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Multi-patterning",
+     "size": 100,
+     "color": "yellow",
+     "at": 274.36
+    },
+    {
+     "text": "print the same layer several times",
+     "size": 56,
+     "weight": 700,
+     "say": "printing the same layer",
+     "at": 277.712
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "chip",
+     "marker": "Shanghai",
+     "size": 44,
+     "at": 274.66
+    }
+   ]
+  },
+  {
+   "t0": 282.937,
+   "t1": 298.447,
+   "cam": {
+    "lat": 32,
+    "lon": 119,
+    "alt": 2.2,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "card": {
+    "kicker": "TechInsights, Kirin 9030 analysis",
+    "text": "\"significantly less scaled\"",
+    "sub": "than leading 5 nm processes from TSMC and Samsung",
+    "source": "techinsights.com",
+    "say": "But they said it",
+    "at": 290.843
+   }
+  },
+  {
+   "t0": 298.447,
+   "t1": 312.461,
+   "cam": {
+    "lat": 25,
+    "lon": 114,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [
+    "Shenzhen"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "A secret prototype",
+     "size": 96,
+     "at": 298.497
+    },
+    {
+     "text": "EUV machine (Reuters, Dec 2025)",
+     "size": 56,
+     "weight": 700,
+     "color": "yellow",
+     "say": "had built a prototype",
+     "at": 308.932
+    }
+   ],
+   "labels": [
+    {
+     "text": "Shenzhen",
+     "marker": "Shenzhen",
+     "dx": 30,
+     "dy": 10,
+     "align": "left",
+     "size": 42,
+     "at": 298.797
+    }
+   ],
+   "arcs": [
+    {
+     "from": "Veldhoven",
+     "to": "Shenzhen",
+     "color": "orange",
+     "say": "former ASML engineers",
+     "at": 306.83
+    }
+   ],
+   "props": []
+  },
+  {
+   "t0": 312.461,
+   "t1": 317.952,
+   "cam": {
+    "lat": 25.5,
+    "lon": 114.5,
+    "alt": 1.45,
+    "tilt": 8
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "EUV light: yes",
+     "size": 96,
+     "color": "green",
+     "at": 312.511
+    },
+    {
+     "text": "working chips: not yet",
+     "size": 96,
+     "color": "red",
+     "say": "had not yet made",
+     "at": 315.422
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "chip",
+     "marker": "Shenzhen",
+     "size": 44,
+     "say": "working chips",
+     "at": 316.292
+    }
+   ]
+  },
+  {
+   "t0": 317.952,
+   "t1": 326.578,
+   "cam": {
+    "lat": 30,
+    "lon": 114,
+    "alt": 3.0,
+    "tilt": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "compare": {
+    "title": "Working chips from China's own EUV machine",
+    "rows": [
+     {
+      "label": "Beijing's goal",
+      "value": 2028,
+      "display": "2028",
+      "color": "yellow",
+      "at": 318.002
+     },
+     {
+      "label": "More realistic (sources to Reuters)",
+      "value": 2030,
+      "display": "2030",
+      "color": "orange",
+      "at": 318.302
+     }
+    ]
+   },
+   "props": []
+  },
+  {
+   "t0": 326.578,
+   "t1": 336.134,
+   "cam": {
+    "lat": 44,
+    "lon": 40,
+    "alt": 4.6,
+    "tilt": 0,
+    "drift": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Supporters: slow it down",
+     "size": 84,
+     "color": "yellow",
+     "at": 326.628
+    },
+    {
+     "text": "Critics in Europe: too far",
+     "size": 84,
+     "color": "orange",
+     "say": "Critics in Europe",
+     "at": 332.732
+    }
+   ],
+   "labels": [],
+   "arcs": [
+    {
+     "from": "Washington",
+     "to": "Shanghai",
+     "color": "yellow",
+     "at": 326.928
+    },
+    {
+     "from": "Brussels",
+     "to": "Washington",
+     "color": "orange",
+     "say": "Critics in Europe",
+     "at": 332.732
+    }
+   ],
+   "props": []
+  },
+  {
+   "t0": 336.134,
+   "t1": 341.196,
+   "cam": {
+    "lat": 40,
+    "lon": 60,
+    "alt": 4.6,
+    "tilt": 0
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "card": {
+    "kicker": "The answer",
+    "text": "Why can't China build its own?",
+    "at": 336.184
+   },
+   "chapter": "The answer"
+  },
+  {
+   "t0": 341.196,
+   "t1": 350.124,
+   "cam": {
+    "lat": 45,
+    "lon": -10,
+    "alt": 4.3,
+    "tilt": 0
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "528",
+     "color": "yellow",
+     "alpha": 0.4,
+     "at": 341.246
+    },
+    {
+     "id": "276",
+     "color": "sky",
+     "alpha": 0.3,
+     "at": 341.546
+    },
+    {
+     "id": "840",
+     "color": "sky",
+     "alpha": 0.22,
+     "at": 341.846
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "First: the machine",
+     "size": 96,
+     "color": "yellow",
+     "at": 341.246
+    }
+   ],
+   "labels": [],
+   "arcs": [
+    {
+     "from": "San Diego",
+     "to": "Veldhoven",
+     "color": "sky",
+     "at": 341.546
+    },
+    {
+     "from": "Zeiss",
+     "to": "Veldhoven",
+     "color": "sky",
+     "at": 341.546
+    }
+   ],
+   "props": []
+  },
+  {
+   "t0": 350.124,
+   "t1": 354.535,
+   "cam": {
+    "lat": 36,
+    "lon": 132,
+    "alt": 3.4,
+    "tilt": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "392",
+     "color": "orange",
+     "alpha": 0.4,
+     "at": 350.174
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Second: the chemicals",
+     "size": 96,
+     "color": "orange",
+     "at": 350.174
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 354.535,
+   "t1": 360.677,
+   "cam": {
+    "lat": 27,
+    "lon": 121,
+    "alt": 2.4,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [
+    "Hsinchu"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Third: the factories",
+     "size": 96,
+     "color": "green",
+     "at": 354.585
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 360.677,
+   "t1": 372.531,
+   "cam": {
+    "lat": 35,
+    "lon": 75,
+    "alt": 4.6,
+    "tilt": 0,
+    "drift": 2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "A chain",
+     "size": 96,
+     "at": 360.727
+    },
+    {
+     "text": "through several countries",
+     "size": 60,
+     "weight": 700,
+     "color": "yellow",
+     "say": "runs through several countries",
+     "at": 370.209
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "net": 360.727
+  },
+  {
+   "t0": 372.531,
+   "t1": 379.253,
+   "cam": {
+    "lat": 45,
+    "lon": 70,
+    "alt": 4.6,
+    "tilt": 0
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "528",
+     "color": "orange",
+     "alpha": 0.4,
+     "at": 372.581
+    },
+    {
+     "id": "392",
+     "color": "orange",
+     "alpha": 0.4,
+     "at": 372.881
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "counter": {
+    "value": 150,
+    "suffix": " days",
+    "label": "for allies to decide",
+    "size": 150,
+    "say": "one hundred and fifty days",
+    "at": 375.259
+   },
+   "props": []
+  },
+  {
+   "t0": 379.253,
+   "t1": 385.77,
+   "cam": {
+    "lat": 48,
+    "lon": 70,
+    "alt": 4.6,
+    "tilt": 0,
+    "drift": 3
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "528",
+     "color": "orange",
+     "alpha": 0.45,
+     "at": 379.303
+    },
+    {
+     "id": "392",
+     "color": "orange",
+     "alpha": 0.45,
+     "at": 379.603
+    }
+   ],
+   "flags": [
+    {
+     "code": "nl",
+     "marker": "Veldhoven",
+     "size": 80,
+     "dy": -10,
+     "at": 379.603
+    },
+    {
+     "code": "jp",
+     "marker": "Tokyo",
+     "size": 80,
+     "dy": -10,
+     "at": 379.903
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Watch the Netherlands",
+     "size": 90,
+     "at": 379.303
+    },
+    {
+     "text": "and Japan",
+     "size": 100,
+     "color": "red",
+     "say": "and Japan. Their",
+     "at": 380.6
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  }
+ ],
+ "cams": [
+  {
+   "t0": 0.0,
+   "cam": {
+    "lat": 33,
+    "lon": 118,
+    "alt": 2.4,
+    "tilt": 6,
+    "push": 0.02
+   }
+  },
+  {
+   "t0": 7.212,
+   "cam": {
+    "lat": 31,
+    "lon": 121,
+    "alt": 3.4,
+    "tilt": 2
+   }
+  },
+  {
+   "t0": 15.665,
+   "cam": {
+    "lat": 30,
+    "lon": 100,
+    "alt": 3.8,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 21.005,
+   "cam": {
+    "lat": 36,
+    "lon": -40,
+    "alt": 4.6,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 26.264,
+   "cam": {
+    "lat": 35,
+    "lon": 60,
+    "alt": 4.6,
+    "tilt": 0,
+    "drift": 2
+   }
+  },
+  {
+   "t0": 36.214,
+   "cam": {
+    "lat": 38.9,
+    "lon": -77,
+    "alt": 3.2,
+    "tilt": 2
+   }
+  },
+  {
+   "t0": 38.791,
+   "cam": {
+    "lat": 41,
+    "lon": -77,
+    "alt": 1.8,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 49.205,
+   "cam": {
+    "lat": 40,
+    "lon": -80,
+    "alt": 2.4,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 59.248,
+   "cam": {
+    "lat": 45,
+    "lon": -35,
+    "alt": 4.4,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 64.914,
+   "cam": {
+    "lat": 38.9,
+    "lon": -77,
+    "alt": 3.4,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 72.878,
+   "cam": {
+    "lat": 45,
+    "lon": -40,
+    "alt": 4.0,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 86.381,
+   "cam": {
+    "lat": 35,
+    "lon": 100,
+    "alt": 4.0,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 92.801,
+   "cam": {
+    "lat": 51,
+    "lon": 5,
+    "alt": 1.75,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 100.731,
+   "cam": {
+    "lat": 42,
+    "lon": 116,
+    "alt": 2.4,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 107.58,
+   "cam": {
+    "lat": 42,
+    "lon": -40,
+    "alt": 4.4,
+    "tilt": 0,
+    "drift": 1.5
+   }
+  },
+  {
+   "t0": 114.616,
+   "cam": {
+    "lat": 50,
+    "lon": 30,
+    "alt": 4.6,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 116.706,
+   "cam": {
+    "lat": 52,
+    "lon": 5.4,
+    "alt": 1.6,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 129.117,
+   "cam": {
+    "lat": 52,
+    "lon": 5.4,
+    "alt": 2.2,
+    "tilt": 4
+   }
+  },
+  {
+   "t0": 137.406,
+   "cam": {
+    "lat": 52.5,
+    "lon": 5.4,
+    "alt": 1.45,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 141.203,
+   "cam": {
+    "lat": 52.2,
+    "lon": 5.0,
+    "alt": 1.6,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 145.742,
+   "cam": {
+    "lat": 48,
+    "lon": -20,
+    "alt": 3.6,
+    "tilt": 3
+   }
+  },
+  {
+   "t0": 153.057,
+   "cam": {
+    "lat": 50,
+    "lon": 0,
+    "alt": 4.4,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 159.965,
+   "cam": {
+    "lat": 50,
+    "lon": 8,
+    "alt": 1.75,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 162.693,
+   "cam": {
+    "lat": 50,
+    "lon": 7.5,
+    "alt": 1.6,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 166.513,
+   "cam": {
+    "lat": 35,
+    "lon": -117,
+    "alt": 1.8,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 171.041,
+   "cam": {
+    "lat": 45,
+    "lon": -50,
+    "alt": 4.5,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 173.873,
+   "cam": {
+    "lat": 44,
+    "lon": 63,
+    "alt": 4.0,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 185.123,
+   "cam": {
+    "lat": 33,
+    "lon": 116,
+    "alt": 2.5,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 193.018,
+   "cam": {
+    "lat": 36,
+    "lon": 138,
+    "alt": 3.2,
+    "tilt": 2
+   }
+  },
+  {
+   "t0": 200.495,
+   "cam": {
+    "lat": 38.5,
+    "lon": 138,
+    "alt": 1.9,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 205.545,
+   "cam": {
+    "lat": 36,
+    "lon": 139.7,
+    "alt": 3.4,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 216.714,
+   "cam": {
+    "lat": 40,
+    "lon": 100,
+    "alt": 4.6,
+    "tilt": 0,
+    "drift": 2
+   }
+  },
+  {
+   "t0": 221.358,
+   "cam": {
+    "lat": 24,
+    "lon": 121,
+    "alt": 3.0,
+    "tilt": 2
+   }
+  },
+  {
+   "t0": 228.184,
+   "cam": {
+    "lat": 26.5,
+    "lon": 121,
+    "alt": 1.6,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 239.922,
+   "cam": {
+    "lat": 28,
+    "lon": 123,
+    "alt": 3.4,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 248.107,
+   "cam": {
+    "lat": 33,
+    "lon": 125,
+    "alt": 2.3,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 258.881,
+   "cam": {
+    "lat": 33.5,
+    "lon": 121.5,
+    "alt": 1.7,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 263.502,
+   "cam": {
+    "lat": 30,
+    "lon": 114,
+    "alt": 3.2,
+    "tilt": 2
+   }
+  },
+  {
+   "t0": 266.95,
+   "cam": {
+    "lat": 34,
+    "lon": 117,
+    "alt": 2.6,
+    "tilt": 4
+   }
+  },
+  {
+   "t0": 274.31,
+   "cam": {
+    "lat": 33.5,
+    "lon": 121.5,
+    "alt": 1.5,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 282.937,
+   "cam": {
+    "lat": 32,
+    "lon": 119,
+    "alt": 2.2,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 298.447,
+   "cam": {
+    "lat": 25,
+    "lon": 114,
+    "alt": 1.6,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 312.461,
+   "cam": {
+    "lat": 25.5,
+    "lon": 114.5,
+    "alt": 1.45,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 317.952,
+   "cam": {
+    "lat": 30,
+    "lon": 114,
+    "alt": 3.0,
+    "tilt": 2
+   }
+  },
+  {
+   "t0": 321.749,
+   "cam": {
+    "lat": 25,
+    "lon": 114,
+    "alt": 2.4,
+    "tilt": 4
+   }
+  },
+  {
+   "t0": 326.578,
+   "cam": {
+    "lat": 44,
+    "lon": 40,
+    "alt": 4.6,
+    "tilt": 0,
+    "drift": 2
+   }
+  },
+  {
+   "t0": 332.732,
+   "cam": {
+    "lat": 48,
+    "lon": 0,
+    "alt": 3.6,
+    "tilt": 2
+   }
+  },
+  {
+   "t0": 336.134,
+   "cam": {
+    "lat": 40,
+    "lon": 60,
+    "alt": 4.6,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 341.196,
+   "cam": {
+    "lat": 45,
+    "lon": -10,
+    "alt": 4.3,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 350.124,
+   "cam": {
+    "lat": 36,
+    "lon": 132,
+    "alt": 3.4,
+    "tilt": 2
+   }
+  },
+  {
+   "t0": 354.535,
+   "cam": {
+    "lat": 27,
+    "lon": 121,
+    "alt": 2.4,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 360.677,
+   "cam": {
+    "lat": 35,
+    "lon": 75,
+    "alt": 4.6,
+    "tilt": 0,
+    "drift": 2
+   }
+  },
+  {
+   "t0": 372.531,
+   "cam": {
+    "lat": 45,
+    "lon": 70,
+    "alt": 4.6,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 379.253,
+   "cam": {
+    "lat": 48,
+    "lon": 70,
+    "alt": 4.6,
+    "tilt": 0,
+    "drift": 3
+   }
+  }
+ ],
+ "captions": [],
+ "events": [
+  {
+   "t": 2.08,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 5.11,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 7.11,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 20.9,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 21.36,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 26.16,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 28.44,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 36.11,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 38.69,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 39.14,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 49.1,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 49.55,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 54.27,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 59.15,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 64.81,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 92.7,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 96.54,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 98.08,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 100.63,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 105.76,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 107.48,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 110.98,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 116.61,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 125.41,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 129.02,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 137.31,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 137.76,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 138.86,
+   "sfx": "impact",
+   "gain": 0.3
+  },
+  {
+   "t": 141.1,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 141.55,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 145.64,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 150.66,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 152.96,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 154.51,
+   "sfx": "impact",
+   "gain": 0.3
+  },
+  {
+   "t": 159.87,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 160.31,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 162.59,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 163.04,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 166.41,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 166.86,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 170.94,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 171.39,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 173.77,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 174.68,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 176.8,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 185.02,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 190.73,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 192.92,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 200.4,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 200.84,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 205.44,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 216.61,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 218.97,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 221.26,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 228.08,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 234.44,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 239.82,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 248.01,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 248.46,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 252.38,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 258.78,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 259.98,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 263.4,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 266.85,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 274.21,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 277.71,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 282.84,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 298.35,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 308.93,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 312.36,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 315.42,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 316.29,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 317.85,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 326.48,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 332.73,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 336.03,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 341.1,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 350.02,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 354.44,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 360.58,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 360.73,
+   "sfx": "riser",
+   "gain": 0.16
+  },
+  {
+   "t": 370.21,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 372.43,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 376.66,
+   "sfx": "impact",
+   "gain": 0.3
+  },
+  {
+   "t": 379.15,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 379.35,
+   "sfx": "impact",
+   "gain": 0.4
+  },
+  {
+   "t": 380.6,
+   "sfx": "data_tick",
+   "gain": 0.22
+  }
+ ],
+ "thumbnail": {
+  "lines": [
+   {
+    "text": "ONE MACHINE",
+    "color": "yellow",
+    "size": 150
+   },
+   {
+    "text": "CHINA CAN'T BUY",
+    "color": "white",
+    "size": 110
+   }
+  ],
+  "at": 175.47299999999998
+ },
+ "patches": [
+  {
+   "file": "hires_0.jpg",
+   "lat0": 26.799999999999997,
+   "lat1": 55.2,
+   "lon0": -95.81518450555312,
+   "lon1": -58.18481549444688
+  },
+  {
+   "file": "hires_1.jpg",
+   "lat0": 36.0,
+   "lat1": 68.0,
+   "lon0": -20.588307927723903,
+   "lon1": 31.388307927723908
+  },
+  {
+   "file": "hires_2.jpg",
+   "lat0": 20.799999999999997,
+   "lat1": 49.2,
+   "lon0": -134.33499916041268,
+   "lon1": -99.66500083958732
+  },
+  {
+   "file": "hires_3.jpg",
+   "lat0": 13.599999999999998,
+   "lat1": 54.099999999999994,
+   "lon0": 100.13314554620646,
+   "lon1": 157.93334705677222
+  },
+  {
+   "file": "hires_4.jpg",
+   "lat0": 15.099999999999998,
+   "lat1": 37.900000000000006,
+   "lon0": 108.26163561359648,
+   "lon1": 133.7383643864035
+  }
+ ]
+}
