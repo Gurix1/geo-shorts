@@ -1,0 +1,780 @@
+{
+ "id": "2026-12-24-a",
+ "title": "A gas plant that floats",
+ "kind": "short",
+ "script": "[intrigued] Look at this map. [short pause] About sixty kilometres off Nigeria's coast, a gas plant is coming. And it floats. [confident] Partners just approved two and a half billion dollars. It's Nigeria's first floating LNG plant. Gas will come from the Yoho field. On board, it's chilled into liquid. [building energy] One and a half million tonnes of LNG a year. The main buyer is PetroChina, taking eighty percent. [serious] Why build at sea? Nigeria holds about two hundred and fifteen trillion cubic feet of gas. The plant should unlock offshore gas and cut flaring. [short pause] Nigeria is one of nine countries behind eighty three percent of global gas flaring. [whispers] But the wait is long. First gas is planned for twenty thirty-one.",
+ "markers": [
+  {
+   "name": "Yoho field",
+   "lat": 3.894,
+   "lon": 7.463,
+   "color": "yellow"
+  }
+ ],
+ "beats": [
+  {
+   "cam": {
+    "lat": 8.5,
+    "lon": 6.0,
+    "alt": 2.6,
+    "tilt": 4,
+    "drift": 1.2
+   },
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22
+    }
+   ],
+   "flags": [
+    {
+     "code": "ng",
+     "lat": 10.5,
+     "lon": 8.0,
+     "size": 90
+    }
+   ],
+   "headline": [
+    {
+     "text": "Look at this map",
+     "size": 104
+    },
+    {
+     "text": "Gulf of Guinea",
+     "size": 58,
+     "weight": 700,
+     "color": "sky"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Gulf of Guinea",
+     "lat": 2.0,
+     "lon": 4.0,
+     "color": "sky",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "say": "About sixty kilometres off",
+   "cam": {
+    "lat": 6.6,
+    "lon": 7.4,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22
+    }
+   ],
+   "dots": [
+    "Yoho field"
+   ],
+   "focus": [
+    "Yoho field"
+   ],
+   "headline": [
+    {
+     "text": "~60 km",
+     "size": 116,
+     "color": "yellow"
+    },
+    {
+     "text": "off Nigeria's coast",
+     "size": 58,
+     "weight": 700,
+     "flag": "ng"
+    }
+   ],
+   "areas": [
+    {
+     "lat": 3.894,
+     "lon": 7.463,
+     "radius": 0.15,
+     "to": 0.5,
+     "color": "yellow",
+     "alpha": 0.3,
+     "say": "a gas plant"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Akwa Ibom",
+     "lat": 5.0,
+     "lon": 7.85,
+     "color": "white",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "say": "And it floats",
+   "cam": {
+    "lat": 4.6,
+    "lon": 7.46,
+    "alt": 1.28,
+    "tilt": 8
+   },
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22
+    }
+   ],
+   "headline": [
+    {
+     "text": "And it",
+     "size": 100
+    },
+    {
+     "text": "floats",
+     "size": 112,
+     "color": "sky"
+    }
+   ],
+   "props": [
+    {
+     "icon": "tanker",
+     "lat": 3.6,
+     "lon": 7.2,
+     "to": {
+      "lat": 3.894,
+      "lon": 7.463
+     },
+     "dur": 2.0,
+     "color": "sky",
+     "size": 40,
+     "say": "floats"
+    }
+   ]
+  },
+  {
+   "say": "Partners just approved two",
+   "cam": {
+    "lat": 6.5,
+    "lon": 7.6,
+    "alt": 2.0,
+    "tilt": 6
+   },
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22
+    }
+   ],
+   "headline": [
+    {
+     "text": "$2.5 billion",
+     "size": 112,
+     "color": "yellow"
+    },
+    {
+     "text": "investment decision, Dec 2026",
+     "size": 54,
+     "weight": 700
+    }
+   ],
+   "props": [
+    {
+     "icon": "money",
+     "lat": 3.894,
+     "lon": 7.463,
+     "color": "yellow",
+     "size": 40,
+     "say": "two and a half"
+    }
+   ]
+  },
+  {
+   "say": "It's Nigeria's first floating",
+   "cam": {
+    "lat": 11.0,
+    "lon": 8.0,
+    "alt": 2.7,
+    "tilt": 4
+   },
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.32
+    }
+   ],
+   "flags": [
+    {
+     "code": "ng",
+     "lat": 9.07,
+     "lon": 7.49,
+     "size": 100
+    }
+   ],
+   "headline": [
+    {
+     "text": "Nigeria's first",
+     "size": 108,
+     "color": "yellow"
+    },
+    {
+     "text": "floating LNG plant",
+     "size": 60,
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "say": "Gas will come from",
+   "cam": {
+    "lat": 5.0,
+    "lon": 7.6,
+    "alt": 1.5,
+    "tilt": 7
+   },
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22
+    }
+   ],
+   "focus": [
+    "Yoho field"
+   ],
+   "headline": [
+    {
+     "text": "Yoho field",
+     "size": 108,
+     "color": "yellow"
+    },
+    {
+     "text": "~200m cubic feet of gas a day",
+     "size": 54,
+     "weight": 700
+    }
+   ],
+   "props": [
+    {
+     "icon": "gas",
+     "lat": 3.894,
+     "lon": 7.463,
+     "color": "yellow",
+     "size": 40,
+     "say": "Yoho field"
+    }
+   ]
+  },
+  {
+   "say": "On board, it's chilled",
+   "cam": {
+    "lat": 4.4,
+    "lon": 7.3,
+    "alt": 1.3,
+    "tilt": 9
+   },
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22
+    }
+   ],
+   "headline": [
+    {
+     "text": "Gas in,",
+     "size": 104
+    },
+    {
+     "text": "liquid out",
+     "size": 104,
+     "color": "sky",
+     "say": "into liquid"
+    }
+   ],
+   "props": [
+    {
+     "icon": "tanker",
+     "lat": 3.894,
+     "lon": 7.463,
+     "color": "sky",
+     "size": 46
+    }
+   ]
+  },
+  {
+   "say": "One and a half million",
+   "cam": {
+    "lat": 3.5,
+    "lon": 6.0,
+    "alt": 2.3,
+    "tilt": 5
+   },
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22
+    }
+   ],
+   "headline": [
+    {
+     "text": "1.5 million tonnes",
+     "size": 100,
+     "color": "yellow"
+    },
+    {
+     "text": "of LNG a year",
+     "size": 60,
+     "weight": 700
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       3.894,
+       7.463
+      ],
+      [
+       3.0,
+       6.5
+      ],
+      [
+       1.5,
+       5.0
+      ],
+      [
+       0.0,
+       3.5
+      ]
+     ],
+     "color": "yellow",
+     "icon": "tanker",
+     "dur": 2.2,
+     "dashed": true
+    }
+   ]
+  },
+  {
+   "say": "The main buyer is",
+   "cam": {
+    "lat": 3.5,
+    "lon": 6.0,
+    "alt": 2.6,
+    "tilt": 3
+   },
+   "compare": {
+    "title": "Who takes the LNG (preliminary deal, Dec 2026)",
+    "rows": [
+     {
+      "label": "PetroChina",
+      "value": 80,
+      "display": "80%",
+      "color": "yellow",
+      "flag": "cn"
+     },
+     {
+      "label": "NNPC Trading",
+      "value": 20,
+      "display": "20%",
+      "color": "green",
+      "flag": "ng"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Why build at sea?",
+   "cam": {
+    "lat": 7.5,
+    "lon": 7.2,
+    "alt": 2.1,
+    "tilt": 6
+   },
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22
+    }
+   ],
+   "focus": [
+    "Yoho field"
+   ],
+   "headline": [
+    {
+     "text": "Why build",
+     "size": 104
+    },
+    {
+     "text": "at sea?",
+     "size": 112,
+     "color": "yellow"
+    }
+   ],
+   "shots": [
+    {
+     "say": "Nigeria holds about two",
+     "cam": {
+      "lat": 10.0,
+      "lon": 8.0,
+      "alt": 2.6,
+      "tilt": 4
+     }
+    }
+   ]
+  },
+  {
+   "say": "two hundred and fifteen",
+   "cam": {
+    "lat": 10.0,
+    "lon": 8.0,
+    "alt": 2.6,
+    "tilt": 4,
+    "night": false
+   },
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.3
+    }
+   ],
+   "counter": {
+    "value": 215,
+    "prefix": "~",
+    "suffix": " tcf",
+    "label": "Nigeria's gas reserves, Jan 2026",
+    "say": "two hundred and fifteen",
+    "size": 150
+   }
+  },
+  {
+   "say": "The plant should unlock",
+   "cam": {
+    "lat": 6.8,
+    "lon": 6.6,
+    "alt": 1.8,
+    "tilt": 7
+   },
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22
+    }
+   ],
+   "headline": [
+    {
+     "text": "Unlock offshore gas",
+     "size": 96,
+     "color": "sky"
+    },
+    {
+     "text": "and cut flaring",
+     "size": 96,
+     "color": "orange",
+     "say": "cut flaring"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Niger Delta",
+     "lat": 5.2,
+     "lon": 6.2,
+     "color": "white",
+     "size": 40
+    }
+   ],
+   "props": [
+    {
+     "icon": "warning",
+     "lat": 4.9,
+     "lon": 6.6,
+     "color": "orange",
+     "size": 40,
+     "say": "cut flaring"
+    }
+   ]
+  },
+  {
+   "say": "Nigeria is one of",
+   "cam": {
+    "lat": 22,
+    "lon": -55,
+    "alt": 4.6,
+    "tilt": 0
+   },
+   "headline": [
+    {
+     "text": "9 countries",
+     "size": 108,
+     "color": "yellow"
+    },
+    {
+     "text": "83% of the world's gas flaring",
+     "size": 54,
+     "weight": 700,
+     "say": "eighty three percent"
+    }
+   ],
+   "flags": [
+    {
+     "code": "us",
+     "lat": 40,
+     "lon": -98,
+     "size": 70
+    },
+    {
+     "code": "mx",
+     "lat": 24,
+     "lon": -102,
+     "size": 70
+    },
+    {
+     "code": "ve",
+     "lat": 10,
+     "lon": -66,
+     "size": 70
+    },
+    {
+     "code": "dz",
+     "lat": 29,
+     "lon": 2,
+     "size": 70,
+     "say": "eighty three percent"
+    },
+    {
+     "code": "ly",
+     "lat": 28,
+     "lon": 17,
+     "size": 70,
+     "say": "eighty three percent"
+    },
+    {
+     "code": "ng",
+     "lat": 10,
+     "lon": 8,
+     "size": 80,
+     "say": "eighty three percent"
+    },
+    {
+     "code": "iq",
+     "lat": 33,
+     "lon": 44,
+     "size": 70,
+     "say": "eighty three percent"
+    },
+    {
+     "code": "ir",
+     "lat": 32,
+     "lon": 54,
+     "size": 70,
+     "say": "eighty three percent"
+    },
+    {
+     "code": "ru",
+     "lat": 56,
+     "lon": 45,
+     "size": 70,
+     "say": "eighty three percent"
+    }
+   ],
+   "shots": [
+    {
+     "say": "eighty three percent",
+     "cam": {
+      "lat": 28,
+      "lon": 22,
+      "alt": 4.5,
+      "tilt": 0
+     }
+    }
+   ]
+  },
+  {
+   "say": "But the wait is",
+   "cam": {
+    "lat": 4.6,
+    "lon": 7.3,
+    "alt": 1.35,
+    "tilt": 8
+   },
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22
+    }
+   ],
+   "headline": [
+    {
+     "text": "First gas:",
+     "size": 100
+    },
+    {
+     "text": "2031",
+     "size": 120,
+     "color": "red",
+     "say": "twenty thirty-one"
+    },
+    {
+     "text": "sail-away planned late 2030",
+     "size": 52,
+     "weight": 700
+    }
+   ],
+   "props": [
+    {
+     "icon": "tanker",
+     "lat": 2.6,
+     "lon": 6.6,
+     "to": {
+      "lat": 3.894,
+      "lon": 7.463
+     },
+     "dur": 3.0,
+     "color": "white",
+     "size": 42
+    }
+   ],
+   "shots": [
+    {
+     "say": "twenty thirty-one",
+     "cam": {
+      "lat": 4.4,
+      "lon": 7.4,
+      "alt": 1.25,
+      "tilt": 9
+     }
+    }
+   ]
+  }
+ ],
+ "thumbnail": {
+  "beat": 6,
+  "lines": [
+   {
+    "text": "A GAS PLANT",
+    "color": "white",
+    "size": 150
+   },
+   {
+    "text": "THAT FLOATS",
+    "color": "yellow",
+    "size": 160
+   }
+  ]
+ },
+ "youtube": {
+  "title": "Why Nigeria Is Building a Gas Plant That Floats",
+  "description": "Nigeria is getting its first floating LNG plant: a $2.5 billion project about 60 km off the coast of Akwa Ibom State, where gas from the Yoho field will be chilled into liquid natural gas on a moored vessel. NNPC and its partners took the final investment decision in December 2026; first gas is planned for 2031.\n\nNotes: PetroChina's 80% share comes from a heads of agreement signed in December 2026 (NNPC Trading takes 20%). Reported investment figures vary ($2.5bn at FID; about $3bn reported earlier). The 83% flaring share is for 2025, per the World Bank's 2026 Global Gas Flaring Tracker. The tanker route on the map is illustrative, not a confirmed shipping route.\n\nSources:\n- https://constructionreviewonline.com/utm-flng-project-secures-15-year-petrochina-deal-and-500m-financing/\n- https://gem.wiki/Yoho_Oil_and_Gas_Field_(Nigeria)\n- https://nairametrics.com/2026/04/02/nuprc-declares-37-billion-barrels-oil-215tcf-gas-reserves-as-of-january-2026/\n- https://nairametrics.com/2026/06/23/nigeria-8-others-account-for-83-of-global-gas-flaring-world-bank/\n- https://nairametrics.com/2026/12/23/nnpc-utm-flng-take-fid-on-2-5-billion-floating-lng-project/\n- https://ports.marinelink.com/oilrigs/rig/yoho-2\n- https://splash247.com/nigeria-gives-go-ahead-for-2-5bn-flng-project/\n- https://sweetcrudereports.com/nigeria-declares-215tcf-gas-37bn-barrels-oil-reserves/\n- https://www.premiumtimesng.com/business/business-news/934220-nnpc-utm-reach-2-5bn-fid-on-nigerias-first-floating-lng-project.html\n- https://www.thisdaylive.com/2026/07/08/utm-flng-nnpc-seplat-sign-15-year-gas-sale-deal-for-200mmscf-d/\n- https://www.vanguardngr.com/2026/12/nnpc-utm-take-fid-on-2-5bn-floating-lng-project/\n- https://www.worldbank.org/en/news/press-release/2026/06/23/global-gas-flaring-rises-energy-security\n\nMap imagery: NASA Blue Marble / GIBS. Voice: AI-generated (ElevenLabs).\n\n#Nigeria #LNG #geopolitics",
+  "tags": [
+   "Nigeria floating LNG",
+   "UTM FLNG",
+   "Nigeria LNG",
+   "NNPC",
+   "Yoho field",
+   "Akwa Ibom",
+   "PetroChina LNG",
+   "gas flaring",
+   "Gulf of Guinea",
+   "floating LNG",
+   "Nigeria gas reserves",
+   "LNG explained",
+   "geopolitics",
+   "energy geography"
+  ]
+ },
+ "instagram": {
+  "caption": "Nigeria just approved a $2.5 billion gas plant that floats, 60 km out at sea. First gas: 2031.\n\n#nigeria #lng #energy #geopolitics #maps #geography",
+  "cover_ms": 2200
+ },
+ "facts": [
+  {
+   "claim": "NNPC, UTM FLNG and Delta State took the final investment decision (FID) on the $2.5 billion UTM floating LNG project, announced Tuesday 22 Dec 2026",
+   "value": "2.5, 2026",
+   "source": "https://www.premiumtimesng.com/business/business-news/934220-nnpc-utm-reach-2-5bn-fid-on-nigerias-first-floating-lng-project.html",
+   "source2": "https://nairametrics.com/2026/12/23/nnpc-utm-flng-take-fid-on-2-5-billion-floating-lng-project/"
+  },
+  {
+   "claim": "The FLNG will be located about 60 km offshore Akwa Ibom State, moored in about 60 m of water",
+   "value": "60",
+   "source": "https://splash247.com/nigeria-gives-go-ahead-for-2-5bn-flng-project/",
+   "source2": "https://nairametrics.com/2026/12/23/nnpc-utm-flng-take-fid-on-2-5-billion-floating-lng-project/"
+  },
+  {
+   "claim": "Described as Nigeria's first floating LNG facility (Africa's first indigenous FLNG)",
+   "value": "first",
+   "source": "https://www.premiumtimesng.com/business/business-news/934220-nnpc-utm-reach-2-5bn-fid-on-nigerias-first-floating-lng-project.html",
+   "source2": "https://constructionreviewonline.com/utm-flng-project-secures-15-year-petrochina-deal-and-500m-financing/"
+  },
+  {
+   "claim": "Feed gas: about 200 million standard cubic feet per day of wet gas from the Yoho field (OML 104) under a 15-year agreement",
+   "value": "200",
+   "source": "https://www.thisdaylive.com/2026/07/08/utm-flng-nnpc-seplat-sign-15-year-gas-sale-deal-for-200mmscf-d/",
+   "source2": "https://www.vanguardngr.com/2026/12/nnpc-utm-take-fid-on-2-5bn-floating-lng-project/"
+  },
+  {
+   "claim": "Yoho field location 3.894 N, 7.463 E",
+   "value": "3.894, 7.463",
+   "source": "https://gem.wiki/Yoho_Oil_and_Gas_Field_(Nigeria)",
+   "source2": "https://ports.marinelink.com/oilrigs/rig/yoho-2"
+  },
+  {
+   "claim": "Capacity: 1.5 million tonnes per year of LNG plus 0.3 million tonnes of NGLs (1.8 MTPA total)",
+   "value": "1.5",
+   "source": "https://nairametrics.com/2026/12/23/nnpc-utm-flng-take-fid-on-2-5-billion-floating-lng-project/",
+   "source2": "https://splash247.com/nigeria-gives-go-ahead-for-2-5bn-flng-project/"
+  },
+  {
+   "claim": "Heads of agreement signed 2 Dec 2026: PetroChina International (London) to take 80% of the LNG for 15 years, NNPC Trading 20%",
+   "value": "80, 20, 2026",
+   "source": "https://constructionreviewonline.com/utm-flng-project-secures-15-year-petrochina-deal-and-500m-financing/",
+   "source2": "https://splash247.com/nigeria-gives-go-ahead-for-2-5bn-flng-project/"
+  },
+  {
+   "claim": "NNPC said the facility would help reduce gas flaring and unlock offshore gas resources",
+   "value": "",
+   "source": "https://nairametrics.com/2026/12/23/nnpc-utm-flng-take-fid-on-2-5-billion-floating-lng-project/",
+   "source2": "https://www.vanguardngr.com/2026/12/nnpc-utm-take-fid-on-2-5bn-floating-lng-project/"
+  },
+  {
+   "claim": "Nigeria's gas reserves were 215.19 trillion cubic feet as of 1 January 2026 (NUPRC)",
+   "value": "215, 2026",
+   "source": "https://nairametrics.com/2026/04/02/nuprc-declares-37-billion-barrels-oil-215tcf-gas-reserves-as-of-january-2026/",
+   "source2": "https://sweetcrudereports.com/nigeria-declares-215tcf-gas-37bn-barrels-oil-reserves/"
+  },
+  {
+   "claim": "Nine countries (Russia, Iran, Iraq, Venezuela, Mexico, Libya, Algeria, Nigeria, U.S.) account for 83% of global gas flaring in 2025 (World Bank)",
+   "value": "9, 83",
+   "source": "https://www.worldbank.org/en/news/press-release/2026/06/23/global-gas-flaring-rises-energy-security",
+   "source2": "https://nairametrics.com/2026/06/23/nigeria-8-others-account-for-83-of-global-gas-flaring-world-bank/"
+  },
+  {
+   "claim": "Sail-away to Nigeria planned for Q4 2030, first gas Q2 2031",
+   "value": "2030, 2031",
+   "source": "https://www.premiumtimesng.com/business/business-news/934220-nnpc-utm-reach-2-5bn-fid-on-nigerias-first-floating-lng-project.html",
+   "source2": "https://splash247.com/nigeria-gives-go-ahead-for-2-5bn-flng-project/"
+  }
+ ],
+ "sources": [
+  "https://constructionreviewonline.com/utm-flng-project-secures-15-year-petrochina-deal-and-500m-financing/",
+  "https://gem.wiki/Yoho_Oil_and_Gas_Field_(Nigeria)",
+  "https://nairametrics.com/2026/04/02/nuprc-declares-37-billion-barrels-oil-215tcf-gas-reserves-as-of-january-2026/",
+  "https://nairametrics.com/2026/06/23/nigeria-8-others-account-for-83-of-global-gas-flaring-world-bank/",
+  "https://nairametrics.com/2026/12/23/nnpc-utm-flng-take-fid-on-2-5-billion-floating-lng-project/",
+  "https://ports.marinelink.com/oilrigs/rig/yoho-2",
+  "https://splash247.com/nigeria-gives-go-ahead-for-2-5bn-flng-project/",
+  "https://sweetcrudereports.com/nigeria-declares-215tcf-gas-37bn-barrels-oil-reserves/",
+  "https://www.premiumtimesng.com/business/business-news/934220-nnpc-utm-reach-2-5bn-fid-on-nigerias-first-floating-lng-project.html",
+  "https://www.thisdaylive.com/2026/07/08/utm-flng-nnpc-seplat-sign-15-year-gas-sale-deal-for-200mmscf-d/",
+  "https://www.vanguardngr.com/2026/12/nnpc-utm-take-fid-on-2-5bn-floating-lng-project/",
+  "https://www.worldbank.org/en/news/press-release/2026/06/23/global-gas-flaring-rises-energy-security"
+ ]
+}

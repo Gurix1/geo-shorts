@@ -1,5 +1,5 @@
 # Lessons (read before writing; one line each)
-- The current voice speaks slowly: 136 words came out at 69 s. Aim for 110–125 words for a 55 s Short.
+- The current voice speaks ~2 words/s: 136 words = 69 s, 131 = 69 s (2026-12-23-b), 125 = 58 s. For a 47 s target write ~110–115 words; trim before pushing.
 - Captions sit at about 74% of the height. Keep markers, flags and labels above or well below that band.
 - For routes near the equator, aim the camera south of them (e.g. lat -6) so the line and labels sit above the captions.
 - Draw a route within about 1.3–2.5 s and `hold` it into the next beat, so it is complete while it is being talked about.
@@ -23,3 +23,5 @@
 - A question beat ("Why does it matter right now?") on a wide plain globe with tiny dots looks empty (2026-12-23-a); zoom to alt ~2.2 with a fill or route.
 - Openers on a far wide globe with one small circle (2026-12-22-b "Look at this map") make a weak first frame; open close on the subject with motion.
 - Polar views: the base globe had a dark ring at about 84.5-87.4°S (fixed in kit/assets/earth.jpg on 23 Dec); for Antarctica set cam `lat` -78 to -84 (never -90) so the continent sits mid-frame, not under the captions.
+- Antarctica close-ups still show a dark radial wedge from the pole (2026-12-23-b, most frames): keep polar topics wide or skip polar close-ups until the kit is fixed.
+- A `compare` row with `say` appears after the rows without it, so the small row shows alone first: give rows no `say` (2026-12-24-a preview).
