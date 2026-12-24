@@ -1,0 +1,1886 @@
+{
+ "id": "2026-12-24-a",
+ "title": "A gas plant that floats",
+ "kind": "short",
+ "chapters": [],
+ "duration": 53.79,
+ "bgm": "docu_drone",
+ "markers": [
+  {
+   "name": "Yoho field",
+   "lat": 3.894,
+   "lon": 7.463,
+   "color": "yellow"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.0,
+   "t1": 2.72,
+   "cam": {
+    "lat": 8.5,
+    "lon": 6.0,
+    "alt": 2.6,
+    "tilt": 4,
+    "drift": 1.2
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22,
+     "at": 0.05
+    }
+   ],
+   "flags": [
+    {
+     "code": "ng",
+     "lat": 10.5,
+     "lon": 8.0,
+     "size": 90,
+     "at": 0.35
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Look at this map",
+     "size": 104,
+     "at": 0.05
+    },
+    {
+     "text": "Gulf of Guinea",
+     "size": 58,
+     "weight": 700,
+     "color": "sky",
+     "at": 0.35
+    }
+   ],
+   "labels": [
+    {
+     "text": "Gulf of Guinea",
+     "lat": 2.0,
+     "lon": 4.0,
+     "color": "sky",
+     "size": 40,
+     "at": 0.35
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 2.72,
+   "t1": 6.91,
+   "cam": {
+    "lat": 6.6,
+    "lon": 7.4,
+    "alt": 1.6,
+    "tilt": 7
+   },
+   "dots": [
+    "Yoho field"
+   ],
+   "focus": [
+    "Yoho field"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22,
+     "at": 2.77
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [
+    {
+     "lat": 3.894,
+     "lon": 7.463,
+     "radius": 0.15,
+     "to": 0.5,
+     "color": "yellow",
+     "alpha": 0.3,
+     "say": "a gas plant",
+     "at": 5.48,
+     "t1": 6.91
+    }
+   ],
+   "headline": [
+    {
+     "text": "~60 km",
+     "size": 116,
+     "color": "yellow",
+     "at": 2.77
+    },
+    {
+     "text": "off Nigeria's coast",
+     "size": 58,
+     "weight": 700,
+     "flag": "ng",
+     "at": 3.07
+    }
+   ],
+   "labels": [
+    {
+     "text": "Akwa Ibom",
+     "lat": 5.0,
+     "lon": 7.85,
+     "color": "white",
+     "size": 38,
+     "at": 3.07
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 6.91,
+   "t1": 9.542,
+   "cam": {
+    "lat": 4.6,
+    "lon": 7.46,
+    "alt": 1.28,
+    "tilt": 8
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22,
+     "at": 6.96
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "And it",
+     "size": 100,
+     "at": 6.96
+    },
+    {
+     "text": "floats",
+     "size": 112,
+     "color": "sky",
+     "at": 7.26
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "tanker",
+     "lat": 3.6,
+     "lon": 7.2,
+     "to": {
+      "lat": 3.894,
+      "lon": 7.463
+     },
+     "dur": 2.0,
+     "color": "sky",
+     "size": 40,
+     "say": "floats",
+     "at": 8.131
+    }
+   ]
+  },
+  {
+   "t0": 9.542,
+   "t1": 12.991,
+   "cam": {
+    "lat": 6.5,
+    "lon": 7.6,
+    "alt": 2.0,
+    "tilt": 6
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22,
+     "at": 9.592
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "$2.5 billion",
+     "size": 112,
+     "color": "yellow",
+     "at": 9.592
+    },
+    {
+     "text": "investment decision, Dec 2026",
+     "size": 54,
+     "weight": 700,
+     "at": 9.892
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "money",
+     "lat": 3.894,
+     "lon": 7.463,
+     "color": "yellow",
+     "size": 40,
+     "say": "two and a half",
+     "at": 10.908
+    }
+   ]
+  },
+  {
+   "t0": 12.991,
+   "t1": 16.298,
+   "cam": {
+    "lat": 11.0,
+    "lon": 8.0,
+    "alt": 2.7,
+    "tilt": 4
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.32,
+     "at": 13.041
+    }
+   ],
+   "flags": [
+    {
+     "code": "ng",
+     "lat": 9.07,
+     "lon": 7.49,
+     "size": 100,
+     "at": 13.341
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Nigeria's first",
+     "size": 108,
+     "color": "yellow",
+     "at": 13.041
+    },
+    {
+     "text": "floating LNG plant",
+     "size": 60,
+     "weight": 700,
+     "at": 13.341
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 16.298,
+   "t1": 18.991,
+   "cam": {
+    "lat": 5.0,
+    "lon": 7.6,
+    "alt": 1.5,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [
+    "Yoho field"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22,
+     "at": 16.348
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Yoho field",
+     "size": 108,
+     "color": "yellow",
+     "at": 16.348
+    },
+    {
+     "text": "~200m cubic feet of gas a day",
+     "size": 54,
+     "weight": 700,
+     "at": 16.648
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "gas",
+     "lat": 3.894,
+     "lon": 7.463,
+     "color": "yellow",
+     "size": 40,
+     "say": "Yoho field",
+     "at": 17.968
+    }
+   ]
+  },
+  {
+   "t0": 18.991,
+   "t1": 22.028,
+   "cam": {
+    "lat": 4.4,
+    "lon": 7.3,
+    "alt": 1.3,
+    "tilt": 9
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22,
+     "at": 19.041
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Gas in,",
+     "size": 104,
+     "at": 19.041
+    },
+    {
+     "text": "liquid out",
+     "size": 104,
+     "color": "sky",
+     "say": "into liquid",
+     "at": 20.592
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "tanker",
+     "lat": 3.894,
+     "lon": 7.463,
+     "color": "sky",
+     "size": 46,
+     "at": 19.341
+    }
+   ]
+  },
+  {
+   "t0": 22.028,
+   "t1": 25.158,
+   "cam": {
+    "lat": 3.5,
+    "lon": 6.0,
+    "alt": 2.3,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22,
+     "at": 22.078
+    }
+   ],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       3.894,
+       7.463
+      ],
+      [
+       3.0,
+       6.5
+      ],
+      [
+       1.5,
+       5.0
+      ],
+      [
+       0.0,
+       3.5
+      ]
+     ],
+     "color": "yellow",
+     "icon": "tanker",
+     "dur": 2.2,
+     "dashed": true,
+     "at": 22.078,
+     "t1": 25.158
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "1.5 million tonnes",
+     "size": 100,
+     "color": "yellow",
+     "at": 22.078
+    },
+    {
+     "text": "of LNG a year",
+     "size": 60,
+     "weight": 700,
+     "at": 22.378
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 25.158,
+   "t1": 30.078,
+   "cam": {
+    "lat": 3.5,
+    "lon": 6.0,
+    "alt": 2.6,
+    "tilt": 3
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "compare": {
+    "title": "Who takes the LNG (preliminary deal, Dec 2026)",
+    "rows": [
+     {
+      "label": "PetroChina",
+      "value": 80,
+      "display": "80%",
+      "color": "yellow",
+      "flag": "cn",
+      "at": 25.208
+     },
+     {
+      "label": "NNPC Trading",
+      "value": 20,
+      "display": "20%",
+      "color": "green",
+      "flag": "ng",
+      "at": 25.508
+     }
+    ]
+   },
+   "props": []
+  },
+  {
+   "t0": 30.078,
+   "t1": 32.998,
+   "cam": {
+    "lat": 7.5,
+    "lon": 7.2,
+    "alt": 2.1,
+    "tilt": 6
+   },
+   "dots": null,
+   "focus": [
+    "Yoho field"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22,
+     "at": 30.128
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Why build",
+     "size": 104,
+     "at": 30.128
+    },
+    {
+     "text": "at sea?",
+     "size": 112,
+     "color": "yellow",
+     "at": 30.428
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 32.998,
+   "t1": 36.298,
+   "cam": {
+    "lat": 10.0,
+    "lon": 8.0,
+    "alt": 2.6,
+    "tilt": 4,
+    "night": false
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.3,
+     "at": 33.048
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "counter": {
+    "value": 215,
+    "prefix": "~",
+    "suffix": " tcf",
+    "label": "Nigeria's gas reserves, Jan 2026",
+    "say": "two hundred and fifteen",
+    "size": 150,
+    "at": 33.068
+   },
+   "props": []
+  },
+  {
+   "t0": 36.298,
+   "t1": 41.589,
+   "cam": {
+    "lat": 6.8,
+    "lon": 6.6,
+    "alt": 1.8,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22,
+     "at": 36.348
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Unlock offshore gas",
+     "size": 96,
+     "color": "sky",
+     "at": 36.348
+    },
+    {
+     "text": "and cut flaring",
+     "size": 96,
+     "color": "orange",
+     "say": "cut flaring",
+     "at": 39.748
+    }
+   ],
+   "labels": [
+    {
+     "text": "Niger Delta",
+     "lat": 5.2,
+     "lon": 6.2,
+     "color": "white",
+     "size": 40,
+     "at": 36.648
+    }
+   ],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "warning",
+     "lat": 4.9,
+     "lon": 6.6,
+     "color": "orange",
+     "size": 40,
+     "say": "cut flaring",
+     "at": 39.748
+    }
+   ]
+  },
+  {
+   "t0": 41.589,
+   "t1": 47.809,
+   "cam": {
+    "lat": 22,
+    "lon": -55,
+    "alt": 4.6,
+    "tilt": 0
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [
+    {
+     "code": "us",
+     "lat": 40,
+     "lon": -98,
+     "size": 70,
+     "at": 41.939
+    },
+    {
+     "code": "mx",
+     "lat": 24,
+     "lon": -102,
+     "size": 70,
+     "at": 42.239
+    },
+    {
+     "code": "ve",
+     "lat": 10,
+     "lon": -66,
+     "size": 70,
+     "at": 42.539
+    },
+    {
+     "code": "dz",
+     "lat": 29,
+     "lon": 2,
+     "size": 70,
+     "say": "eighty three percent",
+     "at": 44.185
+    },
+    {
+     "code": "ly",
+     "lat": 28,
+     "lon": 17,
+     "size": 70,
+     "say": "eighty three percent",
+     "at": 44.185
+    },
+    {
+     "code": "ng",
+     "lat": 10,
+     "lon": 8,
+     "size": 80,
+     "say": "eighty three percent",
+     "at": 44.185
+    },
+    {
+     "code": "iq",
+     "lat": 33,
+     "lon": 44,
+     "size": 70,
+     "say": "eighty three percent",
+     "at": 44.185
+    },
+    {
+     "code": "ir",
+     "lat": 32,
+     "lon": 54,
+     "size": 70,
+     "say": "eighty three percent",
+     "at": 44.185
+    },
+    {
+     "code": "ru",
+     "lat": 56,
+     "lon": 45,
+     "size": 70,
+     "say": "eighty three percent",
+     "at": 44.185
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "9 countries",
+     "size": 108,
+     "color": "yellow",
+     "at": 41.639
+    },
+    {
+     "text": "83% of the world's gas flaring",
+     "size": 54,
+     "weight": 700,
+     "say": "eighty three percent",
+     "at": 44.185
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 47.809,
+   "t1": 53.79,
+   "cam": {
+    "lat": 4.6,
+    "lon": 7.3,
+    "alt": 1.35,
+    "tilt": 8
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "566",
+     "color": "green",
+     "alpha": 0.22,
+     "at": 47.859
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "First gas:",
+     "size": 100,
+     "at": 47.859
+    },
+    {
+     "text": "2031",
+     "size": 120,
+     "color": "red",
+     "say": "twenty thirty-one",
+     "at": 51.705
+    },
+    {
+     "text": "sail-away planned late 2030",
+     "size": 52,
+     "weight": 700,
+     "at": 48.459
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "tanker",
+     "lat": 2.6,
+     "lon": 6.6,
+     "to": {
+      "lat": 3.894,
+      "lon": 7.463
+     },
+     "dur": 3.0,
+     "color": "white",
+     "size": 42,
+     "at": 48.159
+    }
+   ]
+  }
+ ],
+ "cams": [
+  {
+   "t0": 0.0,
+   "cam": {
+    "lat": 8.5,
+    "lon": 6.0,
+    "alt": 2.6,
+    "tilt": 4,
+    "drift": 1.2
+   }
+  },
+  {
+   "t0": 2.72,
+   "cam": {
+    "lat": 6.6,
+    "lon": 7.4,
+    "alt": 1.6,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 6.91,
+   "cam": {
+    "lat": 4.6,
+    "lon": 7.46,
+    "alt": 1.28,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 9.542,
+   "cam": {
+    "lat": 6.5,
+    "lon": 7.6,
+    "alt": 2.0,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 12.991,
+   "cam": {
+    "lat": 11.0,
+    "lon": 8.0,
+    "alt": 2.7,
+    "tilt": 4
+   }
+  },
+  {
+   "t0": 16.298,
+   "cam": {
+    "lat": 5.0,
+    "lon": 7.6,
+    "alt": 1.5,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 18.991,
+   "cam": {
+    "lat": 4.4,
+    "lon": 7.3,
+    "alt": 1.3,
+    "tilt": 9
+   }
+  },
+  {
+   "t0": 22.028,
+   "cam": {
+    "lat": 3.5,
+    "lon": 6.0,
+    "alt": 2.3,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 25.158,
+   "cam": {
+    "lat": 3.5,
+    "lon": 6.0,
+    "alt": 2.6,
+    "tilt": 3
+   }
+  },
+  {
+   "t0": 30.078,
+   "cam": {
+    "lat": 7.5,
+    "lon": 7.2,
+    "alt": 2.1,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 31.318,
+   "cam": {
+    "lat": 10.0,
+    "lon": 8.0,
+    "alt": 2.6,
+    "tilt": 4
+   }
+  },
+  {
+   "t0": 32.998,
+   "cam": {
+    "lat": 10.0,
+    "lon": 8.0,
+    "alt": 2.6,
+    "tilt": 4,
+    "night": false
+   }
+  },
+  {
+   "t0": 36.298,
+   "cam": {
+    "lat": 6.8,
+    "lon": 6.6,
+    "alt": 1.8,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 41.589,
+   "cam": {
+    "lat": 22,
+    "lon": -55,
+    "alt": 4.6,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 44.185,
+   "cam": {
+    "lat": 28,
+    "lon": 22,
+    "alt": 4.5,
+    "tilt": 0
+   }
+  },
+  {
+   "t0": 47.809,
+   "cam": {
+    "lat": 4.6,
+    "lon": 7.3,
+    "alt": 1.35,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 51.705,
+   "cam": {
+    "lat": 4.4,
+    "lon": 7.4,
+    "alt": 1.25,
+    "tilt": 9
+   }
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.464,
+   "t1": 2.11,
+   "words": [
+    {
+     "w": "Look",
+     "t": 0.464
+    },
+    {
+     "w": "at",
+     "t": 0.57
+    },
+    {
+     "w": "this",
+     "t": 0.81
+    },
+    {
+     "w": "map",
+     "t": 1.23
+    }
+   ]
+  },
+  {
+   "t0": 2.84,
+   "t1": 3.348,
+   "words": [
+    {
+     "w": "About",
+     "t": 2.84
+    },
+    {
+     "w": "sixty",
+     "t": 2.957
+    }
+   ]
+  },
+  {
+   "t0": 3.348,
+   "t1": 4.24,
+   "words": [
+    {
+     "w": "kilometres",
+     "t": 3.348
+    },
+    {
+     "w": "off",
+     "t": 3.99
+    }
+   ]
+  },
+  {
+   "t0": 4.24,
+   "t1": 5.53,
+   "words": [
+    {
+     "w": "Nigeria's",
+     "t": 4.24
+    },
+    {
+     "w": "coast",
+     "t": 4.89
+    }
+   ]
+  },
+  {
+   "t0": 5.53,
+   "t1": 5.983,
+   "words": [
+    {
+     "w": "a",
+     "t": 5.53
+    },
+    {
+     "w": "gas",
+     "t": 5.69
+    }
+   ]
+  },
+  {
+   "t0": 5.983,
+   "t1": 7.03,
+   "words": [
+    {
+     "w": "plant",
+     "t": 5.983
+    },
+    {
+     "w": "is",
+     "t": 6.277
+    },
+    {
+     "w": "coming",
+     "t": 6.387
+    }
+   ]
+  },
+  {
+   "t0": 7.03,
+   "t1": 9.662,
+   "words": [
+    {
+     "w": "And",
+     "t": 7.03
+    },
+    {
+     "w": "it",
+     "t": 7.823
+    },
+    {
+     "w": "floats",
+     "t": 8.181
+    }
+   ]
+  },
+  {
+   "t0": 9.662,
+   "t1": 10.329,
+   "words": [
+    {
+     "w": "Partners",
+     "t": 9.662
+    },
+    {
+     "w": "just",
+     "t": 10.066
+    }
+   ]
+  },
+  {
+   "t0": 10.329,
+   "t1": 11.178,
+   "words": [
+    {
+     "w": "approved",
+     "t": 10.329
+    },
+    {
+     "w": "two",
+     "t": 10.958
+    }
+   ]
+  },
+  {
+   "t0": 11.178,
+   "t1": 11.778,
+   "words": [
+    {
+     "w": "and",
+     "t": 11.178
+    },
+    {
+     "w": "a",
+     "t": 11.378
+    },
+    {
+     "w": "half",
+     "t": 11.506
+    }
+   ]
+  },
+  {
+   "t0": 11.778,
+   "t1": 13.111,
+   "words": [
+    {
+     "w": "billion",
+     "t": 11.778
+    },
+    {
+     "w": "dollars",
+     "t": 12.398
+    }
+   ]
+  },
+  {
+   "t0": 13.111,
+   "t1": 14.56,
+   "words": [
+    {
+     "w": "It's",
+     "t": 13.111
+    },
+    {
+     "w": "Nigeria's",
+     "t": 13.538
+    },
+    {
+     "w": "first",
+     "t": 14.231
+    }
+   ]
+  },
+  {
+   "t0": 14.56,
+   "t1": 16.418,
+   "words": [
+    {
+     "w": "floating",
+     "t": 14.56
+    },
+    {
+     "w": "LNG",
+     "t": 15.198
+    },
+    {
+     "w": "plant",
+     "t": 15.698
+    }
+   ]
+  },
+  {
+   "t0": 16.418,
+   "t1": 17.65,
+   "words": [
+    {
+     "w": "Gas",
+     "t": 16.418
+    },
+    {
+     "w": "will",
+     "t": 17.17
+    },
+    {
+     "w": "come",
+     "t": 17.362
+    }
+   ]
+  },
+  {
+   "t0": 17.65,
+   "t1": 19.111,
+   "words": [
+    {
+     "w": "from",
+     "t": 17.65
+    },
+    {
+     "w": "the",
+     "t": 17.818
+    },
+    {
+     "w": "Yoho",
+     "t": 18.018
+    },
+    {
+     "w": "field",
+     "t": 18.431
+    }
+   ]
+  },
+  {
+   "t0": 19.111,
+   "t1": 19.991,
+   "words": [
+    {
+     "w": "On",
+     "t": 19.111
+    },
+    {
+     "w": "board",
+     "t": 19.445
+    }
+   ]
+  },
+  {
+   "t0": 19.991,
+   "t1": 20.642,
+   "words": [
+    {
+     "w": "it's",
+     "t": 19.991
+    },
+    {
+     "w": "chilled",
+     "t": 20.228
+    }
+   ]
+  },
+  {
+   "t0": 20.642,
+   "t1": 21.878,
+   "words": [
+    {
+     "w": "into",
+     "t": 20.642
+    },
+    {
+     "w": "liquid",
+     "t": 20.955
+    }
+   ]
+  },
+  {
+   "t0": 22.148,
+   "t1": 22.648,
+   "words": [
+    {
+     "w": "One",
+     "t": 22.148
+    },
+    {
+     "w": "and",
+     "t": 22.238
+    },
+    {
+     "w": "a",
+     "t": 22.498
+    }
+   ]
+  },
+  {
+   "t0": 22.642,
+   "t1": 23.911,
+   "words": [
+    {
+     "w": "half",
+     "t": 22.642
+    },
+    {
+     "w": "million",
+     "t": 22.968
+    },
+    {
+     "w": "tonnes",
+     "t": 23.515
+    }
+   ]
+  },
+  {
+   "t0": 23.911,
+   "t1": 25.278,
+   "words": [
+    {
+     "w": "of",
+     "t": 23.911
+    },
+    {
+     "w": "LNG",
+     "t": 24.158
+    },
+    {
+     "w": "a",
+     "t": 24.618
+    },
+    {
+     "w": "year",
+     "t": 24.738
+    }
+   ]
+  },
+  {
+   "t0": 25.278,
+   "t1": 26.018,
+   "words": [
+    {
+     "w": "The",
+     "t": 25.278
+    },
+    {
+     "w": "main",
+     "t": 25.746
+    }
+   ]
+  },
+  {
+   "t0": 26.018,
+   "t1": 27.904,
+   "words": [
+    {
+     "w": "buyer",
+     "t": 26.018
+    },
+    {
+     "w": "is",
+     "t": 26.525
+    },
+    {
+     "w": "PetroChina",
+     "t": 26.818
+    }
+   ]
+  },
+  {
+   "t0": 27.904,
+   "t1": 28.224,
+   "words": [
+    {
+     "w": "taking",
+     "t": 27.904
+    }
+   ]
+  },
+  {
+   "t0": 28.224,
+   "t1": 29.718,
+   "words": [
+    {
+     "w": "eighty",
+     "t": 28.224
+    },
+    {
+     "w": "percent",
+     "t": 28.568
+    }
+   ]
+  },
+  {
+   "t0": 30.198,
+   "t1": 31.368,
+   "words": [
+    {
+     "w": "Why",
+     "t": 30.198
+    },
+    {
+     "w": "build",
+     "t": 30.311
+    },
+    {
+     "w": "at",
+     "t": 30.631
+    },
+    {
+     "w": "sea?",
+     "t": 30.838
+    }
+   ]
+  },
+  {
+   "t0": 31.368,
+   "t1": 32.791,
+   "words": [
+    {
+     "w": "Nigeria",
+     "t": 31.368
+    },
+    {
+     "w": "holds",
+     "t": 32.471
+    }
+   ]
+  },
+  {
+   "t0": 32.791,
+   "t1": 33.598,
+   "words": [
+    {
+     "w": "about",
+     "t": 32.791
+    },
+    {
+     "w": "two",
+     "t": 33.118
+    },
+    {
+     "w": "hundred",
+     "t": 33.328
+    }
+   ]
+  },
+  {
+   "t0": 33.598,
+   "t1": 34.978,
+   "words": [
+    {
+     "w": "and",
+     "t": 33.598
+    },
+    {
+     "w": "fifteen",
+     "t": 33.828
+    },
+    {
+     "w": "trillion",
+     "t": 34.258
+    }
+   ]
+  },
+  {
+   "t0": 34.978,
+   "t1": 36.418,
+   "words": [
+    {
+     "w": "cubic",
+     "t": 34.978
+    },
+    {
+     "w": "feet",
+     "t": 35.41
+    },
+    {
+     "w": "of",
+     "t": 35.591
+    },
+    {
+     "w": "gas",
+     "t": 35.818
+    }
+   ]
+  },
+  {
+   "t0": 36.418,
+   "t1": 37.607,
+   "words": [
+    {
+     "w": "The",
+     "t": 36.418
+    },
+    {
+     "w": "plant",
+     "t": 36.965
+    },
+    {
+     "w": "should",
+     "t": 37.332
+    }
+   ]
+  },
+  {
+   "t0": 37.607,
+   "t1": 39.278,
+   "words": [
+    {
+     "w": "unlock",
+     "t": 37.607
+    },
+    {
+     "w": "offshore",
+     "t": 38.08
+    },
+    {
+     "w": "gas",
+     "t": 38.718
+    }
+   ]
+  },
+  {
+   "t0": 39.278,
+   "t1": 41.238,
+   "words": [
+    {
+     "w": "and",
+     "t": 39.278
+    },
+    {
+     "w": "cut",
+     "t": 39.798
+    },
+    {
+     "w": "flaring",
+     "t": 40.151
+    }
+   ]
+  },
+  {
+   "t0": 41.709,
+   "t1": 42.699,
+   "words": [
+    {
+     "w": "Nigeria",
+     "t": 41.709
+    },
+    {
+     "w": "is",
+     "t": 42.349
+    },
+    {
+     "w": "one",
+     "t": 42.549
+    }
+   ]
+  },
+  {
+   "t0": 42.696,
+   "t1": 43.846,
+   "words": [
+    {
+     "w": "of",
+     "t": 42.696
+    },
+    {
+     "w": "nine",
+     "t": 42.829
+    },
+    {
+     "w": "countries",
+     "t": 43.213
+    }
+   ]
+  },
+  {
+   "t0": 43.846,
+   "t1": 44.549,
+   "words": [
+    {
+     "w": "behind",
+     "t": 43.846
+    },
+    {
+     "w": "eighty",
+     "t": 44.235
+    }
+   ]
+  },
+  {
+   "t0": 44.549,
+   "t1": 45.618,
+   "words": [
+    {
+     "w": "three",
+     "t": 44.549
+    },
+    {
+     "w": "percent",
+     "t": 44.829
+    },
+    {
+     "w": "of",
+     "t": 45.442
+    }
+   ]
+  },
+  {
+   "t0": 45.618,
+   "t1": 47.489,
+   "words": [
+    {
+     "w": "global",
+     "t": 45.618
+    },
+    {
+     "w": "gas",
+     "t": 46.109
+    },
+    {
+     "w": "flaring",
+     "t": 46.402
+    }
+   ]
+  },
+  {
+   "t0": 47.929,
+   "t1": 48.205,
+   "words": [
+    {
+     "w": "But",
+     "t": 47.929
+    },
+    {
+     "w": "the",
+     "t": 47.989
+    }
+   ]
+  },
+  {
+   "t0": 48.205,
+   "t1": 49.789,
+   "words": [
+    {
+     "w": "wait",
+     "t": 48.205
+    },
+    {
+     "w": "is",
+     "t": 48.722
+    },
+    {
+     "w": "long",
+     "t": 49.101
+    }
+   ]
+  },
+  {
+   "t0": 49.789,
+   "t1": 50.962,
+   "words": [
+    {
+     "w": "First",
+     "t": 49.789
+    },
+    {
+     "w": "gas",
+     "t": 50.669
+    }
+   ]
+  },
+  {
+   "t0": 50.962,
+   "t1": 51.755,
+   "words": [
+    {
+     "w": "is",
+     "t": 50.962
+    },
+    {
+     "w": "planned",
+     "t": 51.129
+    },
+    {
+     "w": "for",
+     "t": 51.589
+    }
+   ]
+  },
+  {
+   "t0": 51.755,
+   "t1": 53.409,
+   "words": [
+    {
+     "w": "twenty",
+     "t": 51.755
+    },
+    {
+     "w": "thirty-one",
+     "t": 52.075
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.35,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 2.62,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 3.07,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 6.81,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 7.26,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 8.13,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 9.44,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 9.89,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 10.91,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 12.89,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 13.34,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 16.2,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 16.65,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 17.97,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 18.89,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 20.59,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 21.93,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 22.38,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 25.06,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 29.98,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 30.43,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 32.9,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 34.47,
+   "sfx": "impact",
+   "gain": 0.3
+  },
+  {
+   "t": 36.2,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 39.75,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 41.49,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 44.19,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 47.71,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 47.91,
+   "sfx": "impact",
+   "gain": 0.4
+  },
+  {
+   "t": 51.7,
+   "sfx": "data_tick",
+   "gain": 0.22
+  }
+ ],
+ "thumbnail": {
+  "lines": [
+   {
+    "text": "A GAS PLANT",
+    "color": "white",
+    "size": 150
+   },
+   {
+    "text": "THAT FLOATS",
+    "color": "yellow",
+    "size": 160
+   }
+  ],
+  "at": 20.591
+ },
+ "patches": [
+  {
+   "file": "hires_0.jpg",
+   "lat0": -12.5,
+   "lat1": 23.5,
+   "lon0": -10.029898992898868,
+   "lon1": 23.70351572318296
+  }
+ ]
+}
