@@ -25,3 +25,7 @@
 - Polar views: the base globe had a dark ring at about 84.5-87.4°S (fixed in kit/assets/earth.jpg on 23 Dec); for Antarctica set cam `lat` -78 to -84 (never -90) so the continent sits mid-frame, not under the captions.
 - Antarctica close-ups still show a dark radial wedge from the pole (2026-12-23-b, most frames): keep polar topics wide or skip polar close-ups until the kit is fixed.
 - A `compare` row with `say` appears after the rows without it, so the small row shows alone first: give rows no `say` (2026-12-24-a preview).
+- `net` stays on screen for every later beat: use it only in the finale, never in the opener (2026-12-24-long preview).
+- STATS (24 Dec): the long video got 6 views vs 550-1270 for "Why <country> …" Shorts; give long videos the same country-actor + fresh-news title.
+- Six beats in a row on one near-identical view (2026-12-24-a, Nigeria) look static: change alt/lat or add a route between consecutive beats on one place.
+- A `card` or `counter` with a late `say` leaves its beat empty until that word: drop the `say` unless the word comes in the first second.
