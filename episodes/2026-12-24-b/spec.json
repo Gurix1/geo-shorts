@@ -1,0 +1,721 @@
+{
+  "id": "2026-12-24-b",
+  "title": "The bank told to leave Seoul",
+  "kind": "short",
+  "style": "investigative",
+  "script": "[storytelling] On Wednesday, South Korea published a list. [short pause] One hundred and seventy-four public bodies, told to leave greater Seoul. Even the central bank. [intrigued] I wanted to know why. Here's what we found. [serious] More than half of all South Koreans live there. The prime minister says other regions have lost their vitality. [short pause] In two thousand and four, a court blocked moving the capital. So Korea built Sejong instead, about a hundred and twenty kilometres south. Forty-four government bodies are already there. Now the Bank of Korea is meant to follow. [confident] But here's the catch. By law, its head office must be in Seoul. Its governor objects. Its union is preparing a strike vote. [whispers] So will the money move south?",
+  "markers": [
+    {
+      "name": "Seoul",
+      "lat": 37.5665,
+      "lon": 126.978,
+      "color": "white"
+    },
+    {
+      "name": "Sejong",
+      "lat": 36.48,
+      "lon": 127.289,
+      "color": "sky"
+    },
+    {
+      "name": "Busan",
+      "lat": 35.1796,
+      "lon": 129.0756,
+      "color": "yellow"
+    },
+    {
+      "name": "Daegu",
+      "lat": 35.8714,
+      "lon": 128.6014,
+      "color": "yellow"
+    },
+    {
+      "name": "Ulsan",
+      "lat": 35.5384,
+      "lon": 129.3114,
+      "color": "yellow"
+    },
+    {
+      "name": "Gangwon",
+      "lat": 37.342,
+      "lon": 127.92,
+      "color": "yellow"
+    },
+    {
+      "name": "North Jeolla",
+      "lat": 35.8242,
+      "lon": 127.148,
+      "color": "yellow"
+    },
+    {
+      "name": "South Jeolla",
+      "lat": 35.016,
+      "lon": 126.711,
+      "color": "yellow"
+    },
+    {
+      "name": "Jeju",
+      "lat": 33.4996,
+      "lon": 126.5312,
+      "color": "yellow"
+    }
+  ],
+  "beats": [
+    {
+      "cam": {
+        "lat": 38.3,
+        "lon": 127.0,
+        "alt": 1.3,
+        "tilt": 8,
+        "push": 0.02
+      },
+      "dots": [
+        "Seoul"
+      ],
+      "focus": [
+        "Seoul"
+      ],
+      "headline": [
+        {
+          "text": "23 December 2026",
+          "size": 104,
+          "color": "sky"
+        },
+        {
+          "text": "A list from Seoul",
+          "size": 60,
+          "weight": 700,
+          "flag": "kr"
+        }
+      ],
+      "areas": [
+        {
+          "lat": 37.45,
+          "lon": 127.0,
+          "radius": 0.3,
+          "to": 0.65,
+          "color": "white",
+          "alpha": 0.22,
+          "hold": 1
+        }
+      ],
+      "labels": [
+        {
+          "text": "Seoul",
+          "marker": "Seoul",
+          "dx": 34,
+          "dy": -18,
+          "align": "left",
+          "size": 44
+        }
+      ]
+    },
+    {
+      "say": "One hundred and seventy-four public",
+      "cam": {
+        "lat": 37.6,
+        "lon": 127.7,
+        "alt": 1.6,
+        "tilt": 5
+      },
+      "dots": [
+        "Sejong",
+        "Busan",
+        "Daegu",
+        "Ulsan",
+        "Gangwon",
+        "North Jeolla",
+        "South Jeolla",
+        "Jeju"
+      ],
+      "counter": {
+        "value": 174,
+        "label": "public bodies leaving greater Seoul",
+        "size": 150
+      },
+      "arcs": [
+        {
+          "from": "Seoul",
+          "to": "Sejong",
+          "color": "yellow"
+        },
+        {
+          "from": "Seoul",
+          "to": "Busan",
+          "color": "yellow"
+        },
+        {
+          "from": "Seoul",
+          "to": "Daegu",
+          "color": "yellow"
+        },
+        {
+          "from": "Seoul",
+          "to": "Ulsan",
+          "color": "yellow"
+        },
+        {
+          "from": "Seoul",
+          "to": "Gangwon",
+          "color": "yellow"
+        },
+        {
+          "from": "Seoul",
+          "to": "North Jeolla",
+          "color": "yellow"
+        },
+        {
+          "from": "Seoul",
+          "to": "South Jeolla",
+          "color": "yellow"
+        },
+        {
+          "from": "Seoul",
+          "to": "Jeju",
+          "color": "yellow"
+        }
+      ],
+      "shots": [
+        {
+          "say": "told to leave greater",
+          "cam": {
+            "lat": 37.3,
+            "lon": 127.9,
+            "alt": 1.52,
+            "tilt": 6
+          }
+        }
+      ]
+    },
+    {
+      "say": "Even the central bank",
+      "cam": {
+        "lat": 38.2,
+        "lon": 127.0,
+        "alt": 1.27,
+        "tilt": 8
+      },
+      "focus": [
+        "Seoul"
+      ],
+      "headline": [
+        {
+          "text": "Even the",
+          "size": 100
+        },
+        {
+          "text": "central bank",
+          "size": 110,
+          "color": "sky"
+        }
+      ],
+      "props": [
+        {
+          "icon": "money",
+          "marker": "Seoul",
+          "color": "yellow",
+          "size": 44
+        }
+      ],
+      "labels": [
+        {
+          "text": "Bank of Korea",
+          "marker": "Seoul",
+          "dx": 40,
+          "dy": 26,
+          "align": "left",
+          "size": 42
+        }
+      ]
+    },
+    {
+      "say": "I wanted to know why",
+      "cam": {
+        "lat": 37.5,
+        "lon": 127.5,
+        "alt": 1.5,
+        "tilt": 5
+      },
+      "headline": [
+        {
+          "text": "Why move",
+          "size": 100
+        },
+        {
+          "text": "a central bank?",
+          "size": 100,
+          "color": "sky"
+        }
+      ],
+      "flags": [
+        {
+          "code": "kr",
+          "lat": 36.9,
+          "lon": 128.2,
+          "size": 90
+        }
+      ],
+      "shots": [
+        {
+          "say": "Here's what we found",
+          "cam": {
+            "lat": 38.0,
+            "lon": 127.2,
+            "alt": 1.38,
+            "tilt": 7
+          }
+        }
+      ]
+    },
+    {
+      "say": "More than half of",
+      "cam": {
+        "lat": 38.3,
+        "lon": 127.0,
+        "alt": 1.3,
+        "tilt": 7
+      },
+      "headline": [
+        {
+          "text": "More than 50%",
+          "size": 110,
+          "color": "yellow"
+        },
+        {
+          "text": "of South Koreans: greater Seoul",
+          "size": 56,
+          "weight": 700
+        }
+      ],
+      "areas": [
+        {
+          "lat": 37.45,
+          "lon": 127.0,
+          "radius": 0.45,
+          "to": 0.75,
+          "color": "yellow",
+          "alpha": 0.25,
+          "hold": 1
+        }
+      ],
+      "labels": [
+        {
+          "text": "Seoul, Incheon, Gyeonggi",
+          "lat": 37.05,
+          "lon": 127.0,
+          "size": 38
+        }
+      ]
+    },
+    {
+      "say": "The prime minister says",
+      "cam": {
+        "lat": 37.6,
+        "lon": 127.4,
+        "alt": 1.45,
+        "tilt": 4
+      },
+      "card": {
+        "kicker": "PM Han Seong-sook, 23 Dec",
+        "text": "\"Other parts of the country have lost their vitality\"",
+        "source": "The Korea Times"
+      },
+      "shots": [
+        {
+          "say": "have lost their vitality",
+          "cam": {
+            "lat": 37.2,
+            "lon": 127.7,
+            "alt": 1.55,
+            "tilt": 3
+          }
+        }
+      ]
+    },
+    {
+      "say": "In two thousand and four",
+      "cam": {
+        "lat": 38.3,
+        "lon": 126.9,
+        "alt": 1.28,
+        "tilt": 8
+      },
+      "headline": [
+        {
+          "text": "2004",
+          "size": 120,
+          "color": "yellow"
+        },
+        {
+          "text": "Court blocks moving the capital",
+          "size": 56,
+          "weight": 700
+        }
+      ],
+      "props": [
+        {
+          "icon": "warning",
+          "lat": 37.62,
+          "lon": 126.98,
+          "color": "red",
+          "size": 44,
+          "say": "a court blocked"
+        }
+      ]
+    },
+    {
+      "say": "So Korea built Sejong",
+      "cam": {
+        "lat": 37.8,
+        "lon": 127.2,
+        "alt": 1.35,
+        "tilt": 7
+      },
+      "focus": [
+        "Sejong"
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              37.5665,
+              126.978
+            ],
+            [
+              37.0,
+              127.1
+            ],
+            [
+              36.48,
+              127.289
+            ]
+          ],
+          "color": "sky",
+          "icon": "pin",
+          "dur": 1.8,
+          "dashed": true,
+          "hold": 1,
+          "say": "built Sejong"
+        }
+      ],
+      "headline": [
+        {
+          "text": "Sejong",
+          "size": 110,
+          "color": "sky"
+        },
+        {
+          "text": "~120 km south of Seoul",
+          "size": 58,
+          "weight": 700,
+          "say": "a hundred and twenty"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Sejong",
+          "marker": "Sejong",
+          "dx": 36,
+          "dy": 20,
+          "align": "left",
+          "size": 44
+        }
+      ],
+      "shots": [
+        {
+          "say": "a hundred and twenty",
+          "cam": {
+            "lat": 37.6,
+            "lon": 127.3,
+            "alt": 1.3,
+            "tilt": 8
+          }
+        }
+      ]
+    },
+    {
+      "say": "Forty-four government bodies are",
+      "cam": {
+        "lat": 37.2,
+        "lon": 127.3,
+        "alt": 1.25,
+        "tilt": 8
+      },
+      "focus": [
+        "Sejong"
+      ],
+      "counter": {
+        "value": 44,
+        "label": "central government bodies in Sejong",
+        "size": 150
+      },
+      "props": [
+        {
+          "icon": "factory",
+          "lat": 36.5,
+          "lon": 127.3,
+          "color": "sky",
+          "size": 40
+        }
+      ]
+    },
+    {
+      "say": "Now the Bank of",
+      "cam": {
+        "lat": 37.8,
+        "lon": 127.15,
+        "alt": 1.36,
+        "tilt": 7
+      },
+      "headline": [
+        {
+          "text": "Bank of Korea",
+          "size": 104
+        },
+        {
+          "text": "next stop: Sejong",
+          "size": 60,
+          "weight": 700,
+          "color": "sky"
+        }
+      ],
+      "props": [
+        {
+          "icon": "money",
+          "lat": 37.5665,
+          "lon": 126.978,
+          "to": {
+            "lat": 36.48,
+            "lon": 127.289
+          },
+          "dur": 2.2,
+          "color": "yellow",
+          "size": 42
+        }
+      ]
+    },
+    {
+      "say": "By law, its head",
+      "cam": {
+        "lat": 38.3,
+        "lon": 126.95,
+        "alt": 1.28,
+        "tilt": 8
+      },
+      "focus": [
+        "Seoul"
+      ],
+      "headline": [
+        {
+          "text": "The law says",
+          "size": 100
+        },
+        {
+          "text": "head office: Seoul",
+          "size": 64,
+          "weight": 700,
+          "color": "yellow"
+        }
+      ],
+      "props": [
+        {
+          "icon": "pin",
+          "marker": "Seoul",
+          "color": "yellow",
+          "size": 44
+        }
+      ],
+      "shots": [
+        {
+          "say": "must be in Seoul",
+          "cam": {
+            "lat": 38.1,
+            "lon": 127.0,
+            "alt": 1.23,
+            "tilt": 9
+          }
+        }
+      ]
+    },
+    {
+      "say": "Its governor objects",
+      "cam": {
+        "lat": 37.6,
+        "lon": 127.3,
+        "alt": 1.45,
+        "tilt": 5
+      },
+      "list": {
+        "title": "Inside the Bank of Korea",
+        "items": [
+          {
+            "text": "Governor: against the move"
+          },
+          {
+            "text": "Union: preparing a strike vote",
+            "say": "strike vote"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "say": "preparing a strike vote",
+          "cam": {
+            "lat": 37.3,
+            "lon": 127.5,
+            "alt": 1.52,
+            "tilt": 4
+          }
+        }
+      ]
+    },
+    {
+      "say": "So will the money",
+      "cam": {
+        "lat": 37.0,
+        "lon": 127.8,
+        "alt": 1.62,
+        "tilt": 4
+      },
+      "net": true,
+      "headline": [
+        {
+          "text": "Will the money",
+          "size": 100
+        },
+        {
+          "text": "move south?",
+          "size": 110,
+          "color": "red"
+        }
+      ],
+      "props": [
+        {
+          "icon": "money",
+          "lat": 37.5665,
+          "lon": 126.978,
+          "to": {
+            "lat": 35.1796,
+            "lon": 129.0756
+          },
+          "dur": 2.5,
+          "color": "yellow",
+          "size": 40
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "beat": 1,
+    "lines": [
+      {
+        "text": "174 AGENCIES",
+        "color": "yellow",
+        "size": 160
+      },
+      {
+        "text": "LEAVING SEOUL",
+        "color": "white",
+        "size": 130
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Why South Korea Is Moving Its Central Bank Out of Seoul",
+    "description": "South Korea will move 174 public institutions out of greater Seoul, and the Bank of Korea is on the list, bound for Sejong, the planned government city about 120 km south of the capital. The government says the move is about balanced regional development, since more than half of South Koreans live in the Seoul region. The central bank's governor and union oppose it.\n\nNotes: the plan was announced on 23 Dec 2026; relocations are set to begin in the second half of 2027, and the timing of the Bank of Korea's move and any change to the Bank of Korea Act are still to be agreed with the bank. Distance estimates for Sejong vary (110-121 km). Lines on the map show destination regions in general, not exact sites.\n\nSources:\n- The Korea Times (23 Dec 2026): https://www.koreatimes.co.kr/economy/20261223/govt-to-relocate-bok-to-sejong-under-regional-development-plan\n- Korea JoongAng Daily (23 Dec 2026): https://www.koreajoongangdaily.com/korea/bok-bound-for-sejong-kotra-for-busan-as-174-public-institutions-leave-greater-seoul/13036868\n- Seoul Economic Daily (23 Dec 2026): https://en.sedaily.com/politics/2026/12/23/bank-of-korea-to-move-to-sejong-kdb-eximbank-stay-in-seoul\n- Yonhap via K-VIBE (23 Dec 2026): https://korean-vibe.com/article/179545643649531\n- The Korea Herald: https://www.koreaherald.com/article/10846727\n- The Star / Korea Herald (Sept 2026): https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/04/govt-speeds-up-efforts-to-move-institutions-from-seoul-to-sejong\n- The Korea Times (Oct 2026): https://www.koreatimes.co.kr/southkorea/20261013/foreign-unification-defense-ministries-to-relocate-to-sejong-by-2031\n- Korea JoongAng Daily (16 Dec 2026): https://www.koreajoongangdaily.com/business/bok-governor-speaks-out-against-relocating-central-bank-to-sejong/13026654\n- Asia Business Daily (17 Dec 2026): https://view.asiae.co.kr/en/article/2026121709481645000\n- The Standard (Sept 2026): https://www.thestandard.com.hk/world/article/342741/South-Korea-renews-Sejong-City-push-amid-Seouls-overpopulation-North-Korea-fears\n- Wikipedia, Sejong City: https://en.wikipedia.org/wiki/Sejong_City\n\nMap imagery: NASA Blue Marble / GIBS. Voice: AI-generated (ElevenLabs).\n\n#southkorea #seoul #geopolitics",
+    "tags": [
+      "South Korea",
+      "Bank of Korea",
+      "Sejong City",
+      "Seoul",
+      "Korea relocation plan",
+      "public institutions relocation",
+      "Seoul capital region",
+      "balanced regional development",
+      "Korea administrative capital",
+      "Busan",
+      "Korea news",
+      "geopolitics",
+      "geography",
+      "maps explained"
+    ]
+  },
+  "instagram": {
+    "caption": "South Korea is moving 174 public bodies out of greater Seoul, even its central bank. Here's why, and why the bank is pushing back.\n\n#southkorea #seoul #sejong #geopolitics #maps #geography",
+    "cover_ms": 2200
+  },
+  "facts": [
+    {
+      "claim": "On Wednesday 23 Dec 2026 the government announced that 174 public institutions will leave the greater Seoul area",
+      "value": "174",
+      "source": "https://www.koreatimes.co.kr/economy/20261223/govt-to-relocate-bok-to-sejong-under-regional-development-plan",
+      "source2": "https://www.koreajoongangdaily.com/korea/bok-bound-for-sejong-kotra-for-busan-as-174-public-institutions-leave-greater-seoul/13036868"
+    },
+    {
+      "claim": "The Bank of Korea is to relocate to Sejong (timing and any Bank of Korea Act revision to be set in consultation with the bank)",
+      "value": "",
+      "source": "https://en.sedaily.com/politics/2026/12/23/bank-of-korea-to-move-to-sejong-kdb-eximbank-stay-in-seoul",
+      "source2": "https://korean-vibe.com/article/179545643649531"
+    },
+    {
+      "claim": "Greater Seoul (Seoul, Incheon, Gyeonggi) holds more than half of South Korea's population (~51%)",
+      "value": "50",
+      "source": "https://www.koreaherald.com/article/10846727",
+      "source2": "https://korean-vibe.com/article/179545643649531"
+    },
+    {
+      "claim": "PM Han Seong-sook: other parts of the country have lost their vitality as people and jobs concentrate in the capital region",
+      "value": "",
+      "source": "https://www.koreatimes.co.kr/economy/20261223/govt-to-relocate-bok-to-sejong-under-regional-development-plan"
+    },
+    {
+      "claim": "In October 2004 the Constitutional Court ruled that moving the capital out of Seoul was unconstitutional",
+      "value": "2004",
+      "source": "https://en.wikipedia.org/wiki/Sejong_City",
+      "source2": "https://www.thestandard.com.hk/world/article/342741/South-Korea-renews-Sejong-City-push-amid-Seouls-overpopulation-North-Korea-fears"
+    },
+    {
+      "claim": "Sejong is about 120 km south of Seoul (Wikipedia: 121 km; Korea Times gives about 110 km)",
+      "value": "120",
+      "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/04/govt-speeds-up-efforts-to-move-institutions-from-seoul-to-sejong",
+      "source2": "https://en.wikipedia.org/wiki/Sejong_City"
+    },
+    {
+      "claim": "44 central government bodies have relocated to Sejong since 2012",
+      "value": "44",
+      "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/04/govt-speeds-up-efforts-to-move-institutions-from-seoul-to-sejong",
+      "source2": "https://www.koreatimes.co.kr/southkorea/20261013/foreign-unification-defense-ministries-to-relocate-to-sejong-by-2031"
+    },
+    {
+      "claim": "The law currently requires the Bank of Korea's main office to be in Seoul",
+      "value": "",
+      "source": "https://www.koreajoongangdaily.com/korea/bok-bound-for-sejong-kotra-for-busan-as-174-public-institutions-leave-greater-seoul/13036868",
+      "source2": "https://en.sedaily.com/politics/2026/12/23/bank-of-korea-to-move-to-sejong-kdb-eximbank-stay-in-seoul"
+    },
+    {
+      "claim": "BOK Governor Shin Hyun-song publicly opposes relocating the headquarters",
+      "value": "",
+      "source": "https://www.koreajoongangdaily.com/business/bok-governor-speaks-out-against-relocating-central-bank-to-sejong/13026654",
+      "source2": "https://www.koreajoongangdaily.com/korea/bok-bound-for-sejong-kotra-for-busan-as-174-public-institutions-leave-greater-seoul/13036868"
+    },
+    {
+      "claim": "The BOK union has begun procedures for a general strike, including a member vote",
+      "value": "",
+      "source": "https://www.koreatimes.co.kr/economy/20261223/govt-to-relocate-bok-to-sejong-under-regional-development-plan",
+      "source2": "https://view.asiae.co.kr/en/article/2026121709481645000"
+    }
+  ],
+  "sources": [
+    "https://www.koreatimes.co.kr/economy/20261223/govt-to-relocate-bok-to-sejong-under-regional-development-plan",
+    "https://www.koreajoongangdaily.com/korea/bok-bound-for-sejong-kotra-for-busan-as-174-public-institutions-leave-greater-seoul/13036868",
+    "https://en.sedaily.com/politics/2026/12/23/bank-of-korea-to-move-to-sejong-kdb-eximbank-stay-in-seoul",
+    "https://korean-vibe.com/article/179545643649531",
+    "https://www.koreaherald.com/article/10846727",
+    "https://en.wikipedia.org/wiki/Sejong_City",
+    "https://www.thestandard.com.hk/world/article/342741/South-Korea-renews-Sejong-City-push-amid-Seouls-overpopulation-North-Korea-fears",
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/04/govt-speeds-up-efforts-to-move-institutions-from-seoul-to-sejong",
+    "https://www.koreatimes.co.kr/southkorea/20261013/foreign-unification-defense-ministries-to-relocate-to-sejong-by-2031",
+    "https://www.koreajoongangdaily.com/business/bok-governor-speaks-out-against-relocating-central-bank-to-sejong/13026654",
+    "https://view.asiae.co.kr/en/article/2026121709481645000"
+  ]
+}

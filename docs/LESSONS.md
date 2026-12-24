@@ -29,3 +29,5 @@
 - STATS (24 Dec): the long video got 6 views vs 550-1270 for "Why <country> …" Shorts; give long videos the same country-actor + fresh-news title.
 - Six beats in a row on one near-identical view (2026-12-24-a, Nigeria) look static: change alt/lat or add a route between consecutive beats on one place.
 - A `card` or `counter` with a late `say` leaves its beat empty until that word: drop the `say` unless the word comes in the first second.
+- Country-sized subjects (Korea): region view alt ~1.6, close-ups alt 1.25-1.35 with cam `lat` ~0.7° north; at alt 2.2 the country looks tiny (2026-12-24-b preview).
+- 9:16 card kickers over ~28 characters get cut off at both edges: keep kickers short ("PM Han, 23 Dec").
