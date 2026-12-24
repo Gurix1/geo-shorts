@@ -1,0 +1,1823 @@
+{
+ "id": "2026-12-24-b",
+ "title": "The bank told to leave Seoul",
+ "kind": "short",
+ "chapters": [],
+ "duration": 57.55,
+ "bgm": "docu_drone",
+ "markers": [
+  {
+   "name": "Seoul",
+   "lat": 37.5665,
+   "lon": 126.978,
+   "color": "white"
+  },
+  {
+   "name": "Sejong",
+   "lat": 36.48,
+   "lon": 127.289,
+   "color": "sky"
+  },
+  {
+   "name": "Busan",
+   "lat": 35.1796,
+   "lon": 129.0756,
+   "color": "yellow"
+  },
+  {
+   "name": "Daegu",
+   "lat": 35.8714,
+   "lon": 128.6014,
+   "color": "yellow"
+  },
+  {
+   "name": "Ulsan",
+   "lat": 35.5384,
+   "lon": 129.3114,
+   "color": "yellow"
+  },
+  {
+   "name": "Gangwon",
+   "lat": 37.342,
+   "lon": 127.92,
+   "color": "yellow"
+  },
+  {
+   "name": "North Jeolla",
+   "lat": 35.8242,
+   "lon": 127.148,
+   "color": "yellow"
+  },
+  {
+   "name": "South Jeolla",
+   "lat": 35.016,
+   "lon": 126.711,
+   "color": "yellow"
+  },
+  {
+   "name": "Jeju",
+   "lat": 33.4996,
+   "lon": 126.5312,
+   "color": "yellow"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.0,
+   "t1": 5.22,
+   "cam": {
+    "lat": 38.3,
+    "lon": 127.0,
+    "alt": 1.3,
+    "tilt": 8,
+    "push": 0.02
+   },
+   "dots": [
+    "Seoul"
+   ],
+   "focus": [
+    "Seoul"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [
+    {
+     "lat": 37.45,
+     "lon": 127.0,
+     "radius": 0.3,
+     "to": 0.65,
+     "color": "white",
+     "alpha": 0.22,
+     "hold": 1,
+     "at": 0.05,
+     "t1": 9.98
+    }
+   ],
+   "headline": [
+    {
+     "text": "23 December 2026",
+     "size": 104,
+     "color": "sky",
+     "at": 0.05
+    },
+    {
+     "text": "A list from Seoul",
+     "size": 60,
+     "weight": 700,
+     "flag": "kr",
+     "at": 0.35
+    }
+   ],
+   "labels": [
+    {
+     "text": "Seoul",
+     "marker": "Seoul",
+     "dx": 34,
+     "dy": -18,
+     "align": "left",
+     "size": 44,
+     "at": 0.35
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 5.22,
+   "t1": 9.98,
+   "cam": {
+    "lat": 37.6,
+    "lon": 127.7,
+    "alt": 1.6,
+    "tilt": 5
+   },
+   "dots": [
+    "Sejong",
+    "Busan",
+    "Daegu",
+    "Ulsan",
+    "Gangwon",
+    "North Jeolla",
+    "South Jeolla",
+    "Jeju"
+   ],
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [
+    {
+     "from": "Seoul",
+     "to": "Sejong",
+     "color": "yellow",
+     "at": 5.57
+    },
+    {
+     "from": "Seoul",
+     "to": "Busan",
+     "color": "yellow",
+     "at": 5.57
+    },
+    {
+     "from": "Seoul",
+     "to": "Daegu",
+     "color": "yellow",
+     "at": 5.57
+    },
+    {
+     "from": "Seoul",
+     "to": "Ulsan",
+     "color": "yellow",
+     "at": 5.57
+    },
+    {
+     "from": "Seoul",
+     "to": "Gangwon",
+     "color": "yellow",
+     "at": 5.57
+    },
+    {
+     "from": "Seoul",
+     "to": "North Jeolla",
+     "color": "yellow",
+     "at": 5.57
+    },
+    {
+     "from": "Seoul",
+     "to": "South Jeolla",
+     "color": "yellow",
+     "at": 5.57
+    },
+    {
+     "from": "Seoul",
+     "to": "Jeju",
+     "color": "yellow",
+     "at": 5.57
+    }
+   ],
+   "counter": {
+    "value": 174,
+    "label": "public bodies leaving greater Seoul",
+    "size": 150,
+    "at": 5.27
+   },
+   "props": []
+  },
+  {
+   "t0": 9.98,
+   "t1": 12.932,
+   "cam": {
+    "lat": 38.2,
+    "lon": 127.0,
+    "alt": 1.27,
+    "tilt": 8
+   },
+   "dots": null,
+   "focus": [
+    "Seoul"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Even the",
+     "size": 100,
+     "at": 10.03
+    },
+    {
+     "text": "central bank",
+     "size": 110,
+     "color": "sky",
+     "at": 10.33
+    }
+   ],
+   "labels": [
+    {
+     "text": "Bank of Korea",
+     "marker": "Seoul",
+     "dx": 40,
+     "dy": 26,
+     "align": "left",
+     "size": 42,
+     "at": 10.33
+    }
+   ],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "money",
+     "marker": "Seoul",
+     "color": "yellow",
+     "size": 44,
+     "at": 10.33
+    }
+   ]
+  },
+  {
+   "t0": 12.932,
+   "t1": 17.537,
+   "cam": {
+    "lat": 37.5,
+    "lon": 127.5,
+    "alt": 1.5,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [
+    {
+     "code": "kr",
+     "lat": 36.9,
+     "lon": 128.2,
+     "size": 90,
+     "at": 13.282
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Why move",
+     "size": 100,
+     "at": 12.982
+    },
+    {
+     "text": "a central bank?",
+     "size": 100,
+     "color": "sky",
+     "at": 13.282
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 17.537,
+   "t1": 20.22,
+   "cam": {
+    "lat": 38.3,
+    "lon": 127.0,
+    "alt": 1.3,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [
+    {
+     "lat": 37.45,
+     "lon": 127.0,
+     "radius": 0.45,
+     "to": 0.75,
+     "color": "yellow",
+     "alpha": 0.25,
+     "hold": 1,
+     "at": 17.587,
+     "t1": 25.402
+    }
+   ],
+   "headline": [
+    {
+     "text": "More than 50%",
+     "size": 110,
+     "color": "yellow",
+     "at": 17.587
+    },
+    {
+     "text": "of South Koreans: greater Seoul",
+     "size": 56,
+     "weight": 700,
+     "at": 17.887
+    }
+   ],
+   "labels": [
+    {
+     "text": "Seoul, Incheon, Gyeonggi",
+     "lat": 37.05,
+     "lon": 127.0,
+     "size": 38,
+     "at": 17.887
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 20.22,
+   "t1": 25.402,
+   "cam": {
+    "lat": 37.6,
+    "lon": 127.4,
+    "alt": 1.45,
+    "tilt": 4
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "card": {
+    "kicker": "PM Han Seong-sook, 23 Dec",
+    "text": "\"Other parts of the country have lost their vitality\"",
+    "source": "The Korea Times",
+    "at": 20.27
+   }
+  },
+  {
+   "t0": 25.402,
+   "t1": 29.056,
+   "cam": {
+    "lat": 38.3,
+    "lon": 126.9,
+    "alt": 1.28,
+    "tilt": 8
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "2004",
+     "size": 120,
+     "color": "yellow",
+     "at": 25.452
+    },
+    {
+     "text": "Court blocks moving the capital",
+     "size": 56,
+     "weight": 700,
+     "at": 25.752
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "warning",
+     "lat": 37.62,
+     "lon": 126.98,
+     "color": "red",
+     "size": 44,
+     "say": "a court blocked",
+     "at": 26.819
+    }
+   ]
+  },
+  {
+   "t0": 29.056,
+   "t1": 34.696,
+   "cam": {
+    "lat": 37.8,
+    "lon": 127.2,
+    "alt": 1.35,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [
+    "Sejong"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       37.5665,
+       126.978
+      ],
+      [
+       37.0,
+       127.1
+      ],
+      [
+       36.48,
+       127.289
+      ]
+     ],
+     "color": "sky",
+     "icon": "pin",
+     "dur": 1.8,
+     "dashed": true,
+     "hold": 1,
+     "say": "built Sejong",
+     "at": 30.286,
+     "t1": 38.229
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Sejong",
+     "size": 110,
+     "color": "sky",
+     "at": 29.106
+    },
+    {
+     "text": "~120 km south of Seoul",
+     "size": 58,
+     "weight": 700,
+     "say": "a hundred and twenty",
+     "at": 32.699
+    }
+   ],
+   "labels": [
+    {
+     "text": "Sejong",
+     "marker": "Sejong",
+     "dx": 36,
+     "dy": 20,
+     "align": "left",
+     "size": 44,
+     "at": 29.406
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 34.696,
+   "t1": 38.229,
+   "cam": {
+    "lat": 37.2,
+    "lon": 127.3,
+    "alt": 1.25,
+    "tilt": 8
+   },
+   "dots": null,
+   "focus": [
+    "Sejong"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "counter": {
+    "value": 44,
+    "label": "central government bodies in Sejong",
+    "size": 150,
+    "at": 34.746
+   },
+   "props": [
+    {
+     "icon": "factory",
+     "lat": 36.5,
+     "lon": 127.3,
+     "color": "sky",
+     "size": 40,
+     "at": 35.046
+    }
+   ]
+  },
+  {
+   "t0": 38.229,
+   "t1": 44.176,
+   "cam": {
+    "lat": 37.8,
+    "lon": 127.15,
+    "alt": 1.36,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Bank of Korea",
+     "size": 104,
+     "at": 38.279
+    },
+    {
+     "text": "next stop: Sejong",
+     "size": 60,
+     "weight": 700,
+     "color": "sky",
+     "at": 38.579
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "money",
+     "lat": 37.5665,
+     "lon": 126.978,
+     "to": {
+      "lat": 36.48,
+      "lon": 127.289
+     },
+     "dur": 2.2,
+     "color": "yellow",
+     "size": 42,
+     "at": 38.579
+    }
+   ]
+  },
+  {
+   "t0": 44.176,
+   "t1": 48.009,
+   "cam": {
+    "lat": 38.3,
+    "lon": 126.95,
+    "alt": 1.28,
+    "tilt": 8
+   },
+   "dots": null,
+   "focus": [
+    "Seoul"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "The law says",
+     "size": 100,
+     "at": 44.226
+    },
+    {
+     "text": "head office: Seoul",
+     "size": 64,
+     "weight": 700,
+     "color": "yellow",
+     "at": 44.526
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "pin",
+     "marker": "Seoul",
+     "color": "yellow",
+     "size": 44,
+     "at": 44.526
+    }
+   ]
+  },
+  {
+   "t0": 48.009,
+   "t1": 54.509,
+   "cam": {
+    "lat": 37.6,
+    "lon": 127.3,
+    "alt": 1.45,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "list": {
+    "title": "Inside the Bank of Korea",
+    "items": [
+     {
+      "text": "Governor: against the move",
+      "at": 48.059
+     },
+     {
+      "text": "Union: preparing a strike vote",
+      "say": "strike vote",
+      "at": 52.688
+     }
+    ]
+   }
+  },
+  {
+   "t0": 54.509,
+   "t1": 57.55,
+   "cam": {
+    "lat": 37.0,
+    "lon": 127.8,
+    "alt": 1.62,
+    "tilt": 4
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Will the money",
+     "size": 100,
+     "at": 54.559
+    },
+    {
+     "text": "move south?",
+     "size": 110,
+     "color": "red",
+     "at": 54.859
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "money",
+     "lat": 37.5665,
+     "lon": 126.978,
+     "to": {
+      "lat": 35.1796,
+      "lon": 129.0756
+     },
+     "dur": 2.5,
+     "color": "yellow",
+     "size": 40,
+     "at": 54.859
+    }
+   ],
+   "net": 54.559
+  }
+ ],
+ "cams": [
+  {
+   "t0": 0.0,
+   "cam": {
+    "lat": 38.3,
+    "lon": 127.0,
+    "alt": 1.3,
+    "tilt": 8,
+    "push": 0.02
+   }
+  },
+  {
+   "t0": 5.22,
+   "cam": {
+    "lat": 37.6,
+    "lon": 127.7,
+    "alt": 1.6,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 8.114,
+   "cam": {
+    "lat": 37.3,
+    "lon": 127.9,
+    "alt": 1.52,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 9.98,
+   "cam": {
+    "lat": 38.2,
+    "lon": 127.0,
+    "alt": 1.27,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 12.932,
+   "cam": {
+    "lat": 37.5,
+    "lon": 127.5,
+    "alt": 1.5,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 15.138,
+   "cam": {
+    "lat": 38.0,
+    "lon": 127.2,
+    "alt": 1.38,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 17.537,
+   "cam": {
+    "lat": 38.3,
+    "lon": 127.0,
+    "alt": 1.3,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 20.22,
+   "cam": {
+    "lat": 37.6,
+    "lon": 127.4,
+    "alt": 1.45,
+    "tilt": 4
+   }
+  },
+  {
+   "t0": 22.498,
+   "cam": {
+    "lat": 37.2,
+    "lon": 127.7,
+    "alt": 1.55,
+    "tilt": 3
+   }
+  },
+  {
+   "t0": 25.402,
+   "cam": {
+    "lat": 38.3,
+    "lon": 126.9,
+    "alt": 1.28,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 29.056,
+   "cam": {
+    "lat": 37.8,
+    "lon": 127.2,
+    "alt": 1.35,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 32.699,
+   "cam": {
+    "lat": 37.6,
+    "lon": 127.3,
+    "alt": 1.3,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 34.696,
+   "cam": {
+    "lat": 37.2,
+    "lon": 127.3,
+    "alt": 1.25,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 38.229,
+   "cam": {
+    "lat": 37.8,
+    "lon": 127.15,
+    "alt": 1.36,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 44.176,
+   "cam": {
+    "lat": 38.3,
+    "lon": 126.95,
+    "alt": 1.28,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 46.219,
+   "cam": {
+    "lat": 38.1,
+    "lon": 127.0,
+    "alt": 1.23,
+    "tilt": 9
+   }
+  },
+  {
+   "t0": 48.009,
+   "cam": {
+    "lat": 37.6,
+    "lon": 127.3,
+    "alt": 1.45,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 52.107,
+   "cam": {
+    "lat": 37.3,
+    "lon": 127.5,
+    "alt": 1.52,
+    "tilt": 4
+   }
+  },
+  {
+   "t0": 54.509,
+   "cam": {
+    "lat": 37.0,
+    "lon": 127.8,
+    "alt": 1.62,
+    "tilt": 4
+   }
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.863,
+   "t1": 1.823,
+   "words": [
+    {
+     "w": "On",
+     "t": 0.863
+    },
+    {
+     "w": "Wednesday",
+     "t": 1.026
+    }
+   ]
+  },
+  {
+   "t0": 1.823,
+   "t1": 2.546,
+   "words": [
+    {
+     "w": "South",
+     "t": 1.823
+    },
+    {
+     "w": "Korea",
+     "t": 2.157
+    }
+   ]
+  },
+  {
+   "t0": 2.546,
+   "t1": 4.99,
+   "words": [
+    {
+     "w": "published",
+     "t": 2.546
+    },
+    {
+     "w": "a",
+     "t": 3.13
+    },
+    {
+     "w": "list",
+     "t": 3.306
+    }
+   ]
+  },
+  {
+   "t0": 5.34,
+   "t1": 5.94,
+   "words": [
+    {
+     "w": "One",
+     "t": 5.34
+    },
+    {
+     "w": "hundred",
+     "t": 5.51
+    }
+   ]
+  },
+  {
+   "t0": 5.94,
+   "t1": 6.877,
+   "words": [
+    {
+     "w": "and",
+     "t": 5.94
+    },
+    {
+     "w": "seventy-four",
+     "t": 6.22
+    }
+   ]
+  },
+  {
+   "t0": 6.877,
+   "t1": 8.164,
+   "words": [
+    {
+     "w": "public",
+     "t": 6.877
+    },
+    {
+     "w": "bodies",
+     "t": 7.3
+    }
+   ]
+  },
+  {
+   "t0": 8.164,
+   "t1": 8.647,
+   "words": [
+    {
+     "w": "told",
+     "t": 8.164
+    },
+    {
+     "w": "to",
+     "t": 8.473
+    }
+   ]
+  },
+  {
+   "t0": 8.647,
+   "t1": 10.1,
+   "words": [
+    {
+     "w": "leave",
+     "t": 8.647
+    },
+    {
+     "w": "greater",
+     "t": 9.03
+    },
+    {
+     "w": "Seoul",
+     "t": 9.46
+    }
+   ]
+  },
+  {
+   "t0": 10.1,
+   "t1": 10.95,
+   "words": [
+    {
+     "w": "Even",
+     "t": 10.1
+    },
+    {
+     "w": "the",
+     "t": 10.78
+    }
+   ]
+  },
+  {
+   "t0": 10.95,
+   "t1": 12.84,
+   "words": [
+    {
+     "w": "central",
+     "t": 10.95
+    },
+    {
+     "w": "bank",
+     "t": 11.38
+    }
+   ]
+  },
+  {
+   "t0": 13.052,
+   "t1": 13.487,
+   "words": [
+    {
+     "w": "I",
+     "t": 13.052
+    },
+    {
+     "w": "wanted",
+     "t": 13.117
+    }
+   ]
+  },
+  {
+   "t0": 13.487,
+   "t1": 15.188,
+   "words": [
+    {
+     "w": "to",
+     "t": 13.487
+    },
+    {
+     "w": "know",
+     "t": 13.588
+    },
+    {
+     "w": "why",
+     "t": 13.94
+    }
+   ]
+  },
+  {
+   "t0": 15.188,
+   "t1": 15.946,
+   "words": [
+    {
+     "w": "Here's",
+     "t": 15.188
+    },
+    {
+     "w": "what",
+     "t": 15.796
+    }
+   ]
+  },
+  {
+   "t0": 15.94,
+   "t1": 17.08,
+   "words": [
+    {
+     "w": "we",
+     "t": 15.94
+    },
+    {
+     "w": "found",
+     "t": 16.167
+    }
+   ]
+  },
+  {
+   "t0": 17.657,
+   "t1": 18.393,
+   "words": [
+    {
+     "w": "More",
+     "t": 17.657
+    },
+    {
+     "w": "than",
+     "t": 17.748
+    },
+    {
+     "w": "half",
+     "t": 18.02
+    }
+   ]
+  },
+  {
+   "t0": 18.393,
+   "t1": 19.12,
+   "words": [
+    {
+     "w": "of",
+     "t": 18.393
+    },
+    {
+     "w": "all",
+     "t": 18.56
+    },
+    {
+     "w": "South",
+     "t": 18.793
+    }
+   ]
+  },
+  {
+   "t0": 19.12,
+   "t1": 20.34,
+   "words": [
+    {
+     "w": "Koreans",
+     "t": 19.12
+    },
+    {
+     "w": "live",
+     "t": 19.588
+    },
+    {
+     "w": "there",
+     "t": 19.847
+    }
+   ]
+  },
+  {
+   "t0": 20.34,
+   "t1": 20.873,
+   "words": [
+    {
+     "w": "The",
+     "t": 20.34
+    },
+    {
+     "w": "prime",
+     "t": 20.62
+    }
+   ]
+  },
+  {
+   "t0": 20.873,
+   "t1": 21.673,
+   "words": [
+    {
+     "w": "minister",
+     "t": 20.873
+    },
+    {
+     "w": "says",
+     "t": 21.364
+    }
+   ]
+  },
+  {
+   "t0": 21.673,
+   "t1": 22.82,
+   "words": [
+    {
+     "w": "other",
+     "t": 21.673
+    },
+    {
+     "w": "regions",
+     "t": 22.01
+    },
+    {
+     "w": "have",
+     "t": 22.548
+    }
+   ]
+  },
+  {
+   "t0": 22.82,
+   "t1": 24.76,
+   "words": [
+    {
+     "w": "lost",
+     "t": 22.82
+    },
+    {
+     "w": "their",
+     "t": 23.18
+    },
+    {
+     "w": "vitality",
+     "t": 23.469
+    }
+   ]
+  },
+  {
+   "t0": 25.522,
+   "t1": 25.833,
+   "words": [
+    {
+     "w": "In",
+     "t": 25.522
+    },
+    {
+     "w": "two",
+     "t": 25.609
+    }
+   ]
+  },
+  {
+   "t0": 25.833,
+   "t1": 26.869,
+   "words": [
+    {
+     "w": "thousand",
+     "t": 25.833
+    },
+    {
+     "w": "and",
+     "t": 26.209
+    },
+    {
+     "w": "four",
+     "t": 26.333
+    }
+   ]
+  },
+  {
+   "t0": 26.869,
+   "t1": 27.926,
+   "words": [
+    {
+     "w": "a",
+     "t": 26.869
+    },
+    {
+     "w": "court",
+     "t": 27.002
+    },
+    {
+     "w": "blocked",
+     "t": 27.519
+    }
+   ]
+  },
+  {
+   "t0": 27.926,
+   "t1": 29.176,
+   "words": [
+    {
+     "w": "moving",
+     "t": 27.926
+    },
+    {
+     "w": "the",
+     "t": 28.289
+    },
+    {
+     "w": "capital",
+     "t": 28.409
+    }
+   ]
+  },
+  {
+   "t0": 29.176,
+   "t1": 30.776,
+   "words": [
+    {
+     "w": "So",
+     "t": 29.176
+    },
+    {
+     "w": "Korea",
+     "t": 29.802
+    },
+    {
+     "w": "built",
+     "t": 30.336
+    }
+   ]
+  },
+  {
+   "t0": 30.776,
+   "t1": 32.402,
+   "words": [
+    {
+     "w": "Sejong",
+     "t": 30.776
+    },
+    {
+     "w": "instead",
+     "t": 31.379
+    }
+   ]
+  },
+  {
+   "t0": 32.402,
+   "t1": 32.899,
+   "words": [
+    {
+     "w": "about",
+     "t": 32.402
+    },
+    {
+     "w": "a",
+     "t": 32.749
+    }
+   ]
+  },
+  {
+   "t0": 32.859,
+   "t1": 33.527,
+   "words": [
+    {
+     "w": "hundred",
+     "t": 32.859
+    },
+    {
+     "w": "and",
+     "t": 33.109
+    },
+    {
+     "w": "twenty",
+     "t": 33.263
+    }
+   ]
+  },
+  {
+   "t0": 33.527,
+   "t1": 34.816,
+   "words": [
+    {
+     "w": "kilometres",
+     "t": 33.527
+    },
+    {
+     "w": "south",
+     "t": 34.189
+    }
+   ]
+  },
+  {
+   "t0": 34.816,
+   "t1": 35.913,
+   "words": [
+    {
+     "w": "Forty-four",
+     "t": 34.816
+    }
+   ]
+  },
+  {
+   "t0": 35.913,
+   "t1": 36.969,
+   "words": [
+    {
+     "w": "government",
+     "t": 35.913
+    },
+    {
+     "w": "bodies",
+     "t": 36.429
+    }
+   ]
+  },
+  {
+   "t0": 36.969,
+   "t1": 38.349,
+   "words": [
+    {
+     "w": "are",
+     "t": 36.969
+    },
+    {
+     "w": "already",
+     "t": 37.209
+    },
+    {
+     "w": "there",
+     "t": 37.696
+    }
+   ]
+  },
+  {
+   "t0": 38.349,
+   "t1": 39.656,
+   "words": [
+    {
+     "w": "Now",
+     "t": 38.349
+    },
+    {
+     "w": "the",
+     "t": 39.129
+    },
+    {
+     "w": "Bank",
+     "t": 39.373
+    }
+   ]
+  },
+  {
+   "t0": 39.656,
+   "t1": 40.629,
+   "words": [
+    {
+     "w": "of",
+     "t": 39.656
+    },
+    {
+     "w": "Korea",
+     "t": 39.802
+    },
+    {
+     "w": "is",
+     "t": 40.376
+    }
+   ]
+  },
+  {
+   "t0": 40.629,
+   "t1": 41.969,
+   "words": [
+    {
+     "w": "meant",
+     "t": 40.629
+    },
+    {
+     "w": "to",
+     "t": 40.856
+    },
+    {
+     "w": "follow",
+     "t": 40.978
+    }
+   ]
+  },
+  {
+   "t0": 42.494,
+   "t1": 43.109,
+   "words": [
+    {
+     "w": "But",
+     "t": 42.494
+    },
+    {
+     "w": "here's",
+     "t": 42.605
+    }
+   ]
+  },
+  {
+   "t0": 43.109,
+   "t1": 44.296,
+   "words": [
+    {
+     "w": "the",
+     "t": 43.109
+    },
+    {
+     "w": "catch",
+     "t": 43.309
+    }
+   ]
+  },
+  {
+   "t0": 44.296,
+   "t1": 45.289,
+   "words": [
+    {
+     "w": "By",
+     "t": 44.296
+    },
+    {
+     "w": "law",
+     "t": 44.689
+    }
+   ]
+  },
+  {
+   "t0": 45.289,
+   "t1": 46.269,
+   "words": [
+    {
+     "w": "its",
+     "t": 45.289
+    },
+    {
+     "w": "head",
+     "t": 45.517
+    },
+    {
+     "w": "office",
+     "t": 45.778
+    }
+   ]
+  },
+  {
+   "t0": 46.269,
+   "t1": 48.129,
+   "words": [
+    {
+     "w": "must",
+     "t": 46.269
+    },
+    {
+     "w": "be",
+     "t": 46.722
+    },
+    {
+     "w": "in",
+     "t": 47.069
+    },
+    {
+     "w": "Seoul",
+     "t": 47.309
+    }
+   ]
+  },
+  {
+   "t0": 48.129,
+   "t1": 49.211,
+   "words": [
+    {
+     "w": "Its",
+     "t": 48.129
+    }
+   ]
+  },
+  {
+   "t0": 49.211,
+   "t1": 50.729,
+   "words": [
+    {
+     "w": "governor",
+     "t": 49.211
+    },
+    {
+     "w": "objects",
+     "t": 49.809
+    }
+   ]
+  },
+  {
+   "t0": 50.729,
+   "t1": 51.949,
+   "words": [
+    {
+     "w": "Its",
+     "t": 50.729
+    },
+    {
+     "w": "union",
+     "t": 51.469
+    }
+   ]
+  },
+  {
+   "t0": 51.949,
+   "t1": 52.629,
+   "words": [
+    {
+     "w": "is",
+     "t": 51.949
+    },
+    {
+     "w": "preparing",
+     "t": 52.157
+    }
+   ]
+  },
+  {
+   "t0": 52.629,
+   "t1": 54.449,
+   "words": [
+    {
+     "w": "a",
+     "t": 52.629
+    },
+    {
+     "w": "strike",
+     "t": 52.738
+    },
+    {
+     "w": "vote",
+     "t": 53.213
+    }
+   ]
+  },
+  {
+   "t0": 54.629,
+   "t1": 55.362,
+   "words": [
+    {
+     "w": "So",
+     "t": 54.629
+    },
+    {
+     "w": "will",
+     "t": 54.765
+    },
+    {
+     "w": "the",
+     "t": 55.189
+    }
+   ]
+  },
+  {
+   "t0": 55.362,
+   "t1": 57.169,
+   "words": [
+    {
+     "w": "money",
+     "t": 55.362
+    },
+    {
+     "w": "move",
+     "t": 55.709
+    },
+    {
+     "w": "south?",
+     "t": 56.122
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.35,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 5.12,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 6.67,
+   "sfx": "impact",
+   "gain": 0.3
+  },
+  {
+   "t": 9.88,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 10.33,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 12.83,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 13.28,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 17.44,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 17.89,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 20.12,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 25.3,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 25.75,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 26.82,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 28.96,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 32.7,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 34.6,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 35.05,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 36.15,
+   "sfx": "impact",
+   "gain": 0.3
+  },
+  {
+   "t": 38.13,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 38.58,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 44.08,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 44.53,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 47.91,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 54.41,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 54.56,
+   "sfx": "riser",
+   "gain": 0.16
+  },
+  {
+   "t": 54.61,
+   "sfx": "impact",
+   "gain": 0.4
+  },
+  {
+   "t": 54.86,
+   "sfx": "data_tick",
+   "gain": 0.22
+  }
+ ],
+ "thumbnail": {
+  "lines": [
+   {
+    "text": "174 AGENCIES",
+    "color": "yellow",
+    "size": 160
+   },
+   {
+    "text": "LEAVING SEOUL",
+    "color": "white",
+    "size": 130
+   }
+  ],
+  "at": 6.82
+ },
+ "patches": [
+  {
+   "file": "hires_0.jpg",
+   "lat0": 25.32,
+   "lat1": 49.0,
+   "lon0": 113.17505551273528,
+   "lon1": 142.42494448726472
+  }
+ ]
+}
