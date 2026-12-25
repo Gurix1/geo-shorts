@@ -1,0 +1,1873 @@
+{
+ "id": "2026-12-25-a",
+ "title": "Can bases pay Greenland's bills?",
+ "kind": "short",
+ "chapters": [],
+ "duration": 62.19,
+ "bgm": "docu_drone",
+ "markers": [
+  {
+   "name": "Nuuk",
+   "lat": 64.18,
+   "lon": -51.72,
+   "color": "white"
+  },
+  {
+   "name": "Pituffik",
+   "lat": 76.533,
+   "lon": -68.75,
+   "color": "sky"
+  },
+  {
+   "name": "Narsarsuaq",
+   "lat": 61.16,
+   "lon": -45.43,
+   "color": "yellow"
+  },
+  {
+   "name": "Mestersvig",
+   "lat": 72.233,
+   "lon": -23.917,
+   "color": "yellow"
+  },
+  {
+   "name": "Copenhagen",
+   "lat": 55.68,
+   "lon": 12.57,
+   "color": "white"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.0,
+   "t1": 4.869,
+   "cam": {
+    "lat": 76,
+    "lon": -44,
+    "alt": 1.75,
+    "tilt": 8,
+    "push": 0.03
+   },
+   "dots": [
+    "Pituffik"
+   ],
+   "focus": [
+    "Pituffik"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "304",
+     "color": "white",
+     "alpha": 0.18,
+     "at": 0.05
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Bases:",
+     "size": 104,
+     "at": 0.05
+    },
+    {
+     "text": "just for defence?",
+     "size": 100,
+     "color": "sky",
+     "at": 0.35
+    }
+   ],
+   "labels": [
+    {
+     "text": "Pituffik",
+     "marker": "Pituffik",
+     "dx": 36,
+     "dy": 20,
+     "align": "left",
+     "size": 42,
+     "at": 0.35
+    }
+   ],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "plane",
+     "lat": 72.5,
+     "lon": -58,
+     "to": {
+      "lat": 76.4,
+      "lon": -68.4
+     },
+     "dur": 2.4,
+     "color": "white",
+     "size": 40,
+     "at": 0.35
+    }
+   ]
+  },
+  {
+   "t0": 4.869,
+   "t1": 7.853,
+   "cam": {
+    "lat": 65.3,
+    "lon": -49,
+    "alt": 1.55,
+    "tilt": 7
+   },
+   "dots": [
+    "Nuuk"
+   ],
+   "focus": [
+    "Nuuk"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Greenland",
+     "size": 110,
+     "flag": "gl",
+     "at": 4.919
+    },
+    {
+     "text": "wants bases to pay",
+     "size": 60,
+     "weight": 700,
+     "color": "yellow",
+     "say": "pay the bills",
+     "at": 5.763
+    }
+   ],
+   "labels": [
+    {
+     "text": "Nuuk",
+     "marker": "Nuuk",
+     "dx": -36,
+     "dy": 20,
+     "align": "right",
+     "size": 42,
+     "at": 5.219
+    }
+   ],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "money",
+     "marker": "Nuuk",
+     "color": "yellow",
+     "size": 44,
+     "say": "pay the bills",
+     "at": 5.763
+    }
+   ]
+  },
+  {
+   "t0": 7.853,
+   "t1": 11.34,
+   "cam": {
+    "lat": 65.4,
+    "lon": -51,
+    "alt": 1.3,
+    "tilt": 9
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Soldiers as",
+     "size": 100,
+     "at": 7.903
+    },
+    {
+     "text": "an industry?",
+     "size": 110,
+     "color": "yellow",
+     "at": 8.203
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "troops",
+     "lat": 64.4,
+     "lon": -51.2,
+     "color": "white",
+     "size": 46,
+     "at": 8.203
+    }
+   ]
+  },
+  {
+   "t0": 11.34,
+   "t1": 16.005,
+   "cam": {
+    "lat": 75,
+    "lon": -42,
+    "alt": 2.1,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "304",
+     "color": "sky",
+     "alpha": 0.28,
+     "hold": 1,
+     "at": 11.39
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Problem: size",
+     "size": 96,
+     "at": 11.39
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "counter": {
+    "value": 57000,
+    "prefix": "~",
+    "label": "people in all of Greenland",
+    "say": "fifty-seven thousand",
+    "size": 140,
+    "at": 13.696
+   },
+   "props": []
+  },
+  {
+   "t0": 16.005,
+   "t1": 19.219,
+   "cam": {
+    "lat": 67.5,
+    "lon": -54,
+    "alt": 1.5,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       61.0,
+       -50.5
+      ],
+      [
+       63.2,
+       -53.8
+      ],
+      [
+       65.5,
+       -55.6
+      ],
+      [
+       67.8,
+       -56.5
+      ]
+     ],
+     "color": "sky",
+     "icon": "ship",
+     "dur": 2.2,
+     "hold": 0,
+     "at": 16.055,
+     "t1": 19.219
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "~90%",
+     "size": 120,
+     "color": "yellow",
+     "at": 16.055
+    },
+    {
+     "text": "of exports: fish",
+     "size": 60,
+     "weight": 700,
+     "at": 16.355
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 19.219,
+   "t1": 23.96,
+   "cam": {
+    "lat": 65,
+    "lon": -16,
+    "alt": 2.9,
+    "tilt": 5
+   },
+   "dots": [
+    "Copenhagen"
+   ],
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [
+    {
+     "code": "dk",
+     "marker": "Copenhagen",
+     "size": 80,
+     "at": 19.569
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       55.68,
+       12.57
+      ],
+      [
+       60,
+       -5
+      ],
+      [
+       63,
+       -28
+      ],
+      [
+       64.18,
+       -51.72
+      ]
+     ],
+     "color": "yellow",
+     "icon": "money",
+     "dur": 2.0,
+     "dashed": true,
+     "at": 19.269,
+     "t1": 23.96
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "~Half",
+     "size": 116,
+     "color": "yellow",
+     "at": 19.269
+    },
+    {
+     "text": "of public spending: Danish grants",
+     "size": 54,
+     "weight": 700,
+     "at": 19.569
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 23.96,
+   "t1": 30.123,
+   "cam": {
+    "lat": 68,
+    "lon": -26,
+    "alt": 3.0,
+    "tilt": 4,
+    "push": 0.03
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "208",
+     "color": "red",
+     "alpha": 0.3,
+     "at": 24.01
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "The money",
+     "size": 96,
+     "at": 24.01
+    },
+    {
+     "text": "Denmark: $6 billion",
+     "size": 64,
+     "weight": 700,
+     "color": "yellow",
+     "say": "six billion",
+     "at": 27.433
+    }
+   ],
+   "labels": [],
+   "arcs": [
+    {
+     "from": "Copenhagen",
+     "to": "Nuuk",
+     "color": "yellow",
+     "say": "six billion",
+     "at": 27.433
+    },
+    {
+     "from": "Copenhagen",
+     "to": "Pituffik",
+     "color": "yellow",
+     "say": "Arctic defence",
+     "at": 29.07
+    }
+   ],
+   "props": []
+  },
+  {
+   "t0": 30.123,
+   "t1": 34.543,
+   "cam": {
+    "lat": 77.3,
+    "lon": -67,
+    "alt": 1.3,
+    "tilt": 8
+   },
+   "dots": null,
+   "focus": [
+    "Pituffik"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Pituffik",
+     "size": 110,
+     "color": "sky",
+     "flag": "us",
+     "at": 30.173
+    },
+    {
+     "text": "up to $500m expansion",
+     "size": 60,
+     "weight": 700,
+     "at": 30.473
+    }
+   ],
+   "labels": [
+    {
+     "text": "Pituffik Space Base",
+     "marker": "Pituffik",
+     "dx": 36,
+     "dy": 22,
+     "align": "left",
+     "size": 40,
+     "at": 30.473
+    }
+   ],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "plane",
+     "lat": 74.8,
+     "lon": -62,
+     "to": {
+      "lat": 76.5,
+      "lon": -68.6
+     },
+     "dur": 2,
+     "color": "white",
+     "size": 40,
+     "at": 30.473
+    }
+   ]
+  },
+  {
+   "t0": 34.543,
+   "t1": 39.168,
+   "cam": {
+    "lat": 68.8,
+    "lon": -42,
+    "alt": 2.6,
+    "tilt": 5
+   },
+   "dots": [
+    "Narsarsuaq",
+    "Mestersvig"
+   ],
+   "focus": [
+    "Narsarsuaq",
+    "Mestersvig"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "304",
+     "color": "yellow",
+     "alpha": 0.22,
+     "at": 34.593
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "2 new U.S. bases",
+     "size": 104,
+     "color": "yellow",
+     "at": 34.593
+    },
+    {
+     "text": "deal signed Sept 2026",
+     "size": 56,
+     "weight": 700,
+     "at": 34.893
+    }
+   ],
+   "labels": [
+    {
+     "text": "Narsarsuaq",
+     "marker": "Narsarsuaq",
+     "dx": 36,
+     "dy": 20,
+     "align": "left",
+     "size": 40,
+     "say": "Narsarsuaq",
+     "at": 36.053
+    },
+    {
+     "text": "Mestersvig",
+     "marker": "Mestersvig",
+     "dx": 36,
+     "dy": 20,
+     "align": "left",
+     "size": 40,
+     "say": "Mestersvig",
+     "at": 37.373
+    }
+   ],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "pin",
+     "marker": "Narsarsuaq",
+     "color": "yellow",
+     "size": 40,
+     "say": "Narsarsuaq",
+     "at": 36.053
+    },
+    {
+     "icon": "pin",
+     "marker": "Mestersvig",
+     "color": "yellow",
+     "size": 40,
+     "say": "Mestersvig",
+     "at": 37.373
+    }
+   ]
+  },
+  {
+   "t0": 39.168,
+   "t1": 44.046,
+   "cam": {
+    "lat": 66,
+    "lon": -46,
+    "alt": 1.8,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "card": {
+    "kicker": "U.S. deal, Sept 2026",
+    "text": "\"to the maximum possible extent\"",
+    "sub": "military contracts for Greenlandic firms",
+    "source": "Reuters",
+    "at": 39.218
+   }
+  },
+  {
+   "t0": 44.046,
+   "t1": 49.839,
+   "cam": {
+    "lat": 65.2,
+    "lon": -51.7,
+    "alt": 1.27,
+    "tilt": 9
+   },
+   "dots": null,
+   "focus": [
+    "Nuuk"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "list": {
+    "title": "The catch",
+    "items": [
+     {
+      "text": "Few big companies",
+      "say": "few big companies",
+      "at": 46.636
+     },
+     {
+      "text": "Short on housing",
+      "say": "short on housing",
+      "at": 48.603
+     }
+    ]
+   }
+  },
+  {
+   "t0": 49.839,
+   "t1": 55.559,
+   "cam": {
+    "lat": 65.0,
+    "lon": -50,
+    "alt": 1.55,
+    "tilt": 6
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Most of the work",
+     "size": 96,
+     "at": 49.889
+    },
+    {
+     "text": "to foreign workers?",
+     "size": 96,
+     "color": "yellow",
+     "at": 50.189
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "warning",
+     "marker": "Nuuk",
+     "color": "orange",
+     "size": 44,
+     "at": 50.189
+    }
+   ]
+  },
+  {
+   "t0": 55.559,
+   "t1": 62.19,
+   "cam": {
+    "lat": 68,
+    "lon": -42,
+    "alt": 2.7,
+    "tilt": 4
+   },
+   "dots": null,
+   "focus": [
+    "Pituffik",
+    "Narsarsuaq",
+    "Mestersvig",
+    "Nuuk"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Bases into an economy?",
+     "size": 96,
+     "at": 55.609
+    },
+    {
+     "text": "If Greenland can do the work",
+     "size": 64,
+     "weight": 700,
+     "color": "red",
+     "say": "Only if Greenland",
+     "at": 58.824
+    }
+   ],
+   "labels": [],
+   "arcs": [
+    {
+     "from": "Nuuk",
+     "to": "Pituffik",
+     "color": "sky",
+     "at": 55.909
+    },
+    {
+     "from": "Nuuk",
+     "to": "Narsarsuaq",
+     "color": "sky",
+     "at": 55.909
+    },
+    {
+     "from": "Nuuk",
+     "to": "Mestersvig",
+     "color": "sky",
+     "at": 55.909
+    }
+   ],
+   "props": []
+  }
+ ],
+ "cams": [
+  {
+   "t0": 0.0,
+   "cam": {
+    "lat": 76,
+    "lon": -44,
+    "alt": 1.75,
+    "tilt": 8,
+    "push": 0.03
+   }
+  },
+  {
+   "t0": 4.869,
+   "cam": {
+    "lat": 65.3,
+    "lon": -49,
+    "alt": 1.55,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 7.853,
+   "cam": {
+    "lat": 65.4,
+    "lon": -51,
+    "alt": 1.3,
+    "tilt": 9
+   }
+  },
+  {
+   "t0": 11.34,
+   "cam": {
+    "lat": 75,
+    "lon": -42,
+    "alt": 2.1,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 16.005,
+   "cam": {
+    "lat": 67.5,
+    "lon": -54,
+    "alt": 1.5,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 19.219,
+   "cam": {
+    "lat": 65,
+    "lon": -16,
+    "alt": 2.9,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 23.96,
+   "cam": {
+    "lat": 68,
+    "lon": -26,
+    "alt": 3.0,
+    "tilt": 4,
+    "push": 0.03
+   }
+  },
+  {
+   "t0": 28.893,
+   "cam": {
+    "lat": 67,
+    "lon": -22,
+    "alt": 2.75,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 30.123,
+   "cam": {
+    "lat": 77.3,
+    "lon": -67,
+    "alt": 1.3,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 34.543,
+   "cam": {
+    "lat": 68.8,
+    "lon": -42,
+    "alt": 2.6,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 39.168,
+   "cam": {
+    "lat": 66,
+    "lon": -46,
+    "alt": 1.8,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 41.245,
+   "cam": {
+    "lat": 65,
+    "lon": -49,
+    "alt": 1.6,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 44.046,
+   "cam": {
+    "lat": 65.2,
+    "lon": -51.7,
+    "alt": 1.27,
+    "tilt": 9
+   }
+  },
+  {
+   "t0": 48.603,
+   "cam": {
+    "lat": 66.5,
+    "lon": -50,
+    "alt": 1.45,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 49.839,
+   "cam": {
+    "lat": 65.0,
+    "lon": -50,
+    "alt": 1.55,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 52.936,
+   "cam": {
+    "lat": 65.6,
+    "lon": -48,
+    "alt": 1.8,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 55.559,
+   "cam": {
+    "lat": 68,
+    "lon": -42,
+    "alt": 2.7,
+    "tilt": 4
+   }
+  },
+  {
+   "t0": 58.824,
+   "cam": {
+    "lat": 67.4,
+    "lon": -44,
+    "alt": 2.5,
+    "tilt": 5
+   }
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.727,
+   "t1": 1.61,
+   "words": [
+    {
+     "w": "Military",
+     "t": 0.727
+    },
+    {
+     "w": "bases",
+     "t": 0.903
+    },
+    {
+     "w": "are",
+     "t": 1.41
+    }
+   ]
+  },
+  {
+   "t0": 1.61,
+   "t1": 3.197,
+   "words": [
+    {
+     "w": "just",
+     "t": 1.61
+    },
+    {
+     "w": "about",
+     "t": 1.97
+    },
+    {
+     "w": "defence",
+     "t": 2.26
+    }
+   ]
+  },
+  {
+   "t0": 3.197,
+   "t1": 4.59,
+   "words": [
+    {
+     "w": "right?",
+     "t": 3.197
+    }
+   ]
+  },
+  {
+   "t0": 4.989,
+   "t1": 5.485,
+   "words": [
+    {
+     "w": "Greenland",
+     "t": 4.989
+    },
+    {
+     "w": "hopes",
+     "t": 5.186
+    }
+   ]
+  },
+  {
+   "t0": 5.485,
+   "t1": 5.973,
+   "words": [
+    {
+     "w": "they",
+     "t": 5.485
+    },
+    {
+     "w": "can",
+     "t": 5.653
+    },
+    {
+     "w": "pay",
+     "t": 5.813
+    }
+   ]
+  },
+  {
+   "t0": 5.973,
+   "t1": 7.913,
+   "words": [
+    {
+     "w": "the",
+     "t": 5.973
+    },
+    {
+     "w": "bills",
+     "t": 6.16
+    },
+    {
+     "w": "too",
+     "t": 6.613
+    }
+   ]
+  },
+  {
+   "t0": 7.973,
+   "t1": 8.699,
+   "words": [
+    {
+     "w": "Can",
+     "t": 7.973
+    },
+    {
+     "w": "soldiers",
+     "t": 8.084
+    }
+   ]
+  },
+  {
+   "t0": 8.699,
+   "t1": 9.293,
+   "words": [
+    {
+     "w": "become",
+     "t": 8.699
+    },
+    {
+     "w": "its",
+     "t": 9.033
+    }
+   ]
+  },
+  {
+   "t0": 9.293,
+   "t1": 11.46,
+   "words": [
+    {
+     "w": "next",
+     "t": 9.293
+    },
+    {
+     "w": "big",
+     "t": 9.673
+    },
+    {
+     "w": "industry?",
+     "t": 9.933
+    }
+   ]
+  },
+  {
+   "t0": 11.46,
+   "t1": 12.293,
+   "words": [
+    {
+     "w": "First",
+     "t": 11.46
+    }
+   ]
+  },
+  {
+   "t0": 12.293,
+   "t1": 13.181,
+   "words": [
+    {
+     "w": "the",
+     "t": 12.293
+    },
+    {
+     "w": "problem",
+     "t": 12.483
+    }
+   ]
+  },
+  {
+   "t0": 13.181,
+   "t1": 14.386,
+   "words": [
+    {
+     "w": "Only",
+     "t": 13.181
+    },
+    {
+     "w": "fifty-seven",
+     "t": 13.746
+    }
+   ]
+  },
+  {
+   "t0": 14.386,
+   "t1": 15.277,
+   "words": [
+    {
+     "w": "thousand",
+     "t": 14.386
+    },
+    {
+     "w": "people",
+     "t": 14.87
+    }
+   ]
+  },
+  {
+   "t0": 15.277,
+   "t1": 16.125,
+   "words": [
+    {
+     "w": "live",
+     "t": 15.277
+    },
+    {
+     "w": "here",
+     "t": 15.597
+    }
+   ]
+  },
+  {
+   "t0": 16.125,
+   "t1": 17.106,
+   "words": [
+    {
+     "w": "Fish",
+     "t": 16.125
+    },
+    {
+     "w": "are",
+     "t": 16.933
+    }
+   ]
+  },
+  {
+   "t0": 17.106,
+   "t1": 17.763,
+   "words": [
+    {
+     "w": "about",
+     "t": 17.106
+    },
+    {
+     "w": "ninety",
+     "t": 17.419
+    }
+   ]
+  },
+  {
+   "t0": 17.763,
+   "t1": 19.339,
+   "words": [
+    {
+     "w": "percent",
+     "t": 17.763
+    },
+    {
+     "w": "of",
+     "t": 18.28
+    },
+    {
+     "w": "exports",
+     "t": 18.423
+    }
+   ]
+  },
+  {
+   "t0": 19.339,
+   "t1": 21.093,
+   "words": [
+    {
+     "w": "Danish",
+     "t": 19.339
+    },
+    {
+     "w": "grants",
+     "t": 20.173
+    },
+    {
+     "w": "fund",
+     "t": 20.733
+    }
+   ]
+  },
+  {
+   "t0": 21.093,
+   "t1": 21.897,
+   "words": [
+    {
+     "w": "about",
+     "t": 21.093
+    },
+    {
+     "w": "half",
+     "t": 21.373
+    },
+    {
+     "w": "of",
+     "t": 21.746
+    }
+   ]
+  },
+  {
+   "t0": 21.897,
+   "t1": 23.473,
+   "words": [
+    {
+     "w": "government",
+     "t": 21.897
+    },
+    {
+     "w": "spending",
+     "t": 22.395
+    }
+   ]
+  },
+  {
+   "t0": 24.08,
+   "t1": 24.843,
+   "words": [
+    {
+     "w": "Second",
+     "t": 24.08
+    }
+   ]
+  },
+  {
+   "t0": 24.843,
+   "t1": 26.148,
+   "words": [
+    {
+     "w": "the",
+     "t": 24.843
+    },
+    {
+     "w": "money",
+     "t": 24.983
+    }
+   ]
+  },
+  {
+   "t0": 26.148,
+   "t1": 27.483,
+   "words": [
+    {
+     "w": "Denmark",
+     "t": 26.148
+    },
+    {
+     "w": "has",
+     "t": 26.803
+    },
+    {
+     "w": "pledged",
+     "t": 27.033
+    }
+   ]
+  },
+  {
+   "t0": 27.483,
+   "t1": 28.943,
+   "words": [
+    {
+     "w": "six",
+     "t": 27.483
+    },
+    {
+     "w": "billion",
+     "t": 27.853
+    },
+    {
+     "w": "dollars",
+     "t": 28.413
+    }
+   ]
+  },
+  {
+   "t0": 28.943,
+   "t1": 30.243,
+   "words": [
+    {
+     "w": "for",
+     "t": 28.943
+    },
+    {
+     "w": "Arctic",
+     "t": 29.12
+    },
+    {
+     "w": "defence",
+     "t": 29.533
+    }
+   ]
+  },
+  {
+   "t0": 30.243,
+   "t1": 31.916,
+   "words": [
+    {
+     "w": "America",
+     "t": 30.243
+    },
+    {
+     "w": "plans",
+     "t": 31.303
+    },
+    {
+     "w": "up",
+     "t": 31.756
+    }
+   ]
+  },
+  {
+   "t0": 31.916,
+   "t1": 32.723,
+   "words": [
+    {
+     "w": "to",
+     "t": 31.916
+    },
+    {
+     "w": "five",
+     "t": 32.087
+    },
+    {
+     "w": "hundred",
+     "t": 32.383
+    }
+   ]
+  },
+  {
+   "t0": 32.723,
+   "t1": 34.663,
+   "words": [
+    {
+     "w": "million",
+     "t": 32.723
+    },
+    {
+     "w": "at",
+     "t": 33.223
+    },
+    {
+     "w": "Pituffik",
+     "t": 33.463
+    }
+   ]
+  },
+  {
+   "t0": 34.663,
+   "t1": 35.396,
+   "words": [
+    {
+     "w": "plus",
+     "t": 34.663
+    },
+    {
+     "w": "new",
+     "t": 35.063
+    }
+   ]
+  },
+  {
+   "t0": 35.396,
+   "t1": 37.083,
+   "words": [
+    {
+     "w": "bases",
+     "t": 35.396
+    },
+    {
+     "w": "at",
+     "t": 35.916
+    },
+    {
+     "w": "Narsarsuaq",
+     "t": 36.103
+    }
+   ]
+  },
+  {
+   "t0": 37.083,
+   "t1": 38.843,
+   "words": [
+    {
+     "w": "and",
+     "t": 37.083
+    },
+    {
+     "w": "Mestersvig",
+     "t": 37.423
+    }
+   ]
+  },
+  {
+   "t0": 39.288,
+   "t1": 39.774,
+   "words": [
+    {
+     "w": "The",
+     "t": 39.288
+    },
+    {
+     "w": "deal",
+     "t": 39.383
+    }
+   ]
+  },
+  {
+   "t0": 39.774,
+   "t1": 40.756,
+   "words": [
+    {
+     "w": "promises",
+     "t": 39.774
+    },
+    {
+     "w": "local",
+     "t": 40.396
+    }
+   ]
+  },
+  {
+   "t0": 40.756,
+   "t1": 41.987,
+   "words": [
+    {
+     "w": "firms",
+     "t": 40.756
+    },
+    {
+     "w": "contracts",
+     "t": 41.295
+    }
+   ]
+  },
+  {
+   "t0": 41.987,
+   "t1": 44.083,
+   "words": [
+    {
+     "w": "wherever",
+     "t": 41.987
+    },
+    {
+     "w": "possible",
+     "t": 42.423
+    }
+   ]
+  },
+  {
+   "t0": 44.166,
+   "t1": 44.526,
+   "words": [
+    {
+     "w": "But",
+     "t": 44.166
+    },
+    {
+     "w": "here's",
+     "t": 44.234
+    }
+   ]
+  },
+  {
+   "t0": 44.526,
+   "t1": 45.338,
+   "words": [
+    {
+     "w": "the",
+     "t": 44.526
+    },
+    {
+     "w": "catch",
+     "t": 44.679
+    }
+   ]
+  },
+  {
+   "t0": 45.338,
+   "t1": 46.686,
+   "words": [
+    {
+     "w": "Greenland",
+     "t": 45.338
+    },
+    {
+     "w": "has",
+     "t": 46.406
+    }
+   ]
+  },
+  {
+   "t0": 46.686,
+   "t1": 48.046,
+   "words": [
+    {
+     "w": "few",
+     "t": 46.686
+    },
+    {
+     "w": "big",
+     "t": 47.066
+    },
+    {
+     "w": "companies",
+     "t": 47.362
+    }
+   ]
+  },
+  {
+   "t0": 48.046,
+   "t1": 48.653,
+   "words": [
+    {
+     "w": "and",
+     "t": 48.046
+    },
+    {
+     "w": "is",
+     "t": 48.426
+    }
+   ]
+  },
+  {
+   "t0": 48.653,
+   "t1": 49.959,
+   "words": [
+    {
+     "w": "short",
+     "t": 48.653
+    },
+    {
+     "w": "on",
+     "t": 49.039
+    },
+    {
+     "w": "housing",
+     "t": 49.216
+    }
+   ]
+  },
+  {
+   "t0": 49.959,
+   "t1": 51.61,
+   "words": [
+    {
+     "w": "Advisers",
+     "t": 49.959
+    },
+    {
+     "w": "warn",
+     "t": 51.162
+    }
+   ]
+  },
+  {
+   "t0": 51.61,
+   "t1": 52.122,
+   "words": [
+    {
+     "w": "most",
+     "t": 51.61
+    },
+    {
+     "w": "of",
+     "t": 51.893
+    },
+    {
+     "w": "the",
+     "t": 51.966
+    }
+   ]
+  },
+  {
+   "t0": 52.122,
+   "t1": 53.199,
+   "words": [
+    {
+     "w": "work",
+     "t": 52.122
+    },
+    {
+     "w": "could",
+     "t": 52.573
+    },
+    {
+     "w": "go",
+     "t": 52.986
+    }
+   ]
+  },
+  {
+   "t0": 53.199,
+   "t1": 55.006,
+   "words": [
+    {
+     "w": "to",
+     "t": 53.199
+    },
+    {
+     "w": "foreign",
+     "t": 53.366
+    },
+    {
+     "w": "workers",
+     "t": 53.866
+    }
+   ]
+  },
+  {
+   "t0": 55.679,
+   "t1": 55.986,
+   "words": [
+    {
+     "w": "So",
+     "t": 55.679
+    }
+   ]
+  },
+  {
+   "t0": 55.986,
+   "t1": 57.053,
+   "words": [
+    {
+     "w": "can",
+     "t": 55.986
+    },
+    {
+     "w": "bases",
+     "t": 56.453
+    }
+   ]
+  },
+  {
+   "t0": 57.053,
+   "t1": 58.874,
+   "words": [
+    {
+     "w": "build",
+     "t": 57.053
+    },
+    {
+     "w": "an",
+     "t": 57.413
+    },
+    {
+     "w": "economy?",
+     "t": 57.546
+    }
+   ]
+  },
+  {
+   "t0": 58.874,
+   "t1": 60.246,
+   "words": [
+    {
+     "w": "Only",
+     "t": 58.874
+    },
+    {
+     "w": "if",
+     "t": 59.439
+    },
+    {
+     "w": "Greenland",
+     "t": 59.61
+    }
+   ]
+  },
+  {
+   "t0": 60.246,
+   "t1": 61.806,
+   "words": [
+    {
+     "w": "can",
+     "t": 60.246
+    },
+    {
+     "w": "do",
+     "t": 60.479
+    },
+    {
+     "w": "the",
+     "t": 60.626
+    },
+    {
+     "w": "work",
+     "t": 60.842
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.35,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 4.77,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 5.76,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 7.75,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 8.2,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 11.24,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 15.1,
+   "sfx": "impact",
+   "gain": 0.3
+  },
+  {
+   "t": 15.9,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 16.36,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 19.12,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 19.57,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 23.86,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 27.43,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 30.02,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 30.47,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 34.44,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 34.89,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 36.05,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 37.37,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 39.07,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 43.95,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 49.74,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 50.19,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 55.46,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 55.66,
+   "sfx": "impact",
+   "gain": 0.4
+  },
+  {
+   "t": 58.82,
+   "sfx": "data_tick",
+   "gain": 0.22
+  }
+ ],
+ "thumbnail": {
+  "lines": [
+   {
+    "text": "GREENLAND'S",
+    "color": "yellow",
+    "size": 160
+   },
+   {
+    "text": "NEW INDUSTRY?",
+    "color": "white",
+    "size": 130
+   }
+  ],
+  "at": 36.143
+ },
+ "patches": [
+  {
+   "file": "hires_0.jpg",
+   "lat0": 51.39999999999999,
+   "lat1": 85,
+   "lon0": -87.71428571428572,
+   "lon1": 3.7142857142857153
+  }
+ ]
+}
