@@ -26,7 +26,7 @@
 - Antarctica close-ups still show a dark radial wedge from the pole (2026-12-23-b, most frames): keep polar topics wide or skip polar close-ups until the kit is fixed.
 - A `compare` row with `say` appears after the rows without it, so the small row shows alone first: give rows no `say` (2026-12-24-a preview).
 - `net` stays on screen for every later beat: use it only in the finale, never in the opener (2026-12-24-long preview).
-- STATS (24 Dec): the long video got 6 views vs 550-1270 for "Why <country> …" Shorts; give long videos the same country-actor + fresh-news title.
+- STATS (25 Dec): long videos still flop (Hormuz 6, China chips 20 views) vs 800-1280 for "Why <country> …" Shorts; give long videos the same country-actor + fresh-news title and a close, moving opener.
 - Six beats in a row on one near-identical view (2026-12-24-a, Nigeria) look static: change alt/lat or add a route between consecutive beats on one place.
 - A `card` or `counter` with a late `say` leaves its beat empty until that word: drop the `say` unless the word comes in the first second.
 - Country-sized subjects (Korea): region view alt ~1.6, close-ups alt 1.25-1.35 with cam `lat` ~0.7° north; at alt 2.2 the country looks tiny (2026-12-24-b preview).
@@ -34,3 +34,4 @@
 - High latitudes (Greenland, 2026-12-25-a preview): a subject sits mid-frame with cam `lat` ~1° north of it at alt 1.3-1.6; 5° south of cam `lat` lands behind the captions. Whole Greenland: alt 2.6-2.7, cam lat ~68.
 - On-screen words "First" / "Only" trip the superlative fact check even as signposts: write "Problem: …" or "If …" on screen instead.
 - Mostly-ice subjects (Greenland interior) read as plain white: add a fill, route or prop on every close beat so the frame isn't empty.
+- Widescreen far views (whole globe, alt >2.5) fill only half the 16:9 frame and look empty (2026-12-24-long, ~10 beats): use regional cams alt 1.4-2.2; routes arcing north cross top-left headlines ("Supporters/Critics", "Second: the chemicals"), so keep arcs low or on the right.
