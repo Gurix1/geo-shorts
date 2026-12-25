@@ -1,0 +1,916 @@
+{
+  "id": "2026-12-25-b",
+  "title": "China's new canal to the sea",
+  "kind": "short",
+  "style": "fast-facts",
+  "script": "[building energy] Three numbers explain China's new canal. [short pause] This is the Pinglu Canal, in Guangxi. It opened on September sixteenth. It runs one hundred and thirty-four kilometres. Before it, goods from Nanning sailed east to Guangzhou to reach the sea. Now they cut south to Qinzhou, on the Beibu Gulf. [confident] Number three: five hundred and sixty. Kilometres saved on the trip. Number two: seventy-three billion yuan. About ten billion dollars to build. Beijing calls it its first river-to-sea canal since nineteen forty-nine. [serious] Ships up to five thousand tonnes fit through. Sichuan, Chongqing and Yunnan get a shorter way to Southeast Asia. [intrigued] Number one: five million. Tonnes of cargo in its first hundred days. [short pause] The first million took a month. [whispers] The next four took about two months.",
+  "markers": [
+    {
+      "name": "Nanning",
+      "lat": 22.817,
+      "lon": 108.366,
+      "color": "white"
+    },
+    {
+      "name": "Qinzhou",
+      "lat": 21.7,
+      "lon": 108.61,
+      "color": "yellow"
+    },
+    {
+      "name": "Guangzhou",
+      "lat": 23.129,
+      "lon": 113.264,
+      "color": "white"
+    },
+    {
+      "name": "Chengdu",
+      "lat": 30.66,
+      "lon": 104.06,
+      "color": "sky"
+    },
+    {
+      "name": "Chongqing",
+      "lat": 29.56,
+      "lon": 106.55,
+      "color": "sky"
+    },
+    {
+      "name": "Kunming",
+      "lat": 25.04,
+      "lon": 102.71,
+      "color": "sky"
+    }
+  ],
+  "beats": [
+    {
+      "cam": {
+        "lat": 23.0,
+        "lon": 108.75,
+        "alt": 1.28,
+        "tilt": 8,
+        "push": 0.022
+      },
+      "headline": [
+        {
+          "text": "Three numbers",
+          "size": 112,
+          "color": "yellow"
+        },
+        {
+          "text": "China's new canal",
+          "size": 60,
+          "weight": 700,
+          "flag": "cn"
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              22.7,
+              108.95
+            ],
+            [
+              22.5,
+              108.93
+            ],
+            [
+              22.25,
+              108.78
+            ],
+            [
+              21.98,
+              108.65
+            ],
+            [
+              21.72,
+              108.6
+            ]
+          ],
+          "color": "yellow",
+          "icon": "ship",
+          "dur": 2.0,
+          "hold": 2
+        }
+      ]
+    },
+    {
+      "say": "This is the Pinglu",
+      "cam": {
+        "lat": 22.9,
+        "lon": 108.9,
+        "alt": 1.34,
+        "tilt": 7
+      },
+      "dots": [
+        "Nanning",
+        "Qinzhou"
+      ],
+      "headline": [
+        {
+          "text": "Pinglu Canal",
+          "size": 108
+        },
+        {
+          "text": "Guangxi, southern China",
+          "size": 58,
+          "weight": 700
+        }
+      ],
+      "labels": [
+        {
+          "text": "Pinglu Canal",
+          "lat": 22.35,
+          "lon": 108.95,
+          "dx": 30,
+          "align": "left",
+          "size": 42,
+          "color": "yellow"
+        },
+        {
+          "text": "Nanning",
+          "marker": "Nanning",
+          "dx": -30,
+          "dy": -16,
+          "align": "right",
+          "size": 40
+        }
+      ]
+    },
+    {
+      "say": "It opened on September",
+      "cam": {
+        "lat": 22.6,
+        "lon": 108.7,
+        "alt": 1.25,
+        "tilt": 9
+      },
+      "headline": [
+        {
+          "text": "Opened",
+          "size": 100
+        },
+        {
+          "text": "16 Sept 2026",
+          "size": 104,
+          "color": "yellow"
+        }
+      ],
+      "props": [
+        {
+          "icon": "ship",
+          "lat": 22.5,
+          "lon": 108.93,
+          "to": {
+            "lat": 21.98,
+            "lon": 108.65
+          },
+          "dur": 3,
+          "color": "yellow",
+          "size": 32
+        }
+      ]
+    },
+    {
+      "say": "It runs one hundred",
+      "cam": {
+        "lat": 23.1,
+        "lon": 108.85,
+        "alt": 1.32,
+        "tilt": 6
+      },
+      "counter": {
+        "value": 134,
+        "suffix": " km",
+        "label": "long, river to sea",
+        "size": 150
+      },
+      "labels": [
+        {
+          "text": "Beibu Gulf",
+          "lat": 21.3,
+          "lon": 108.7,
+          "color": "sky",
+          "size": 40
+        }
+      ]
+    },
+    {
+      "say": "Before it, goods from",
+      "cam": {
+        "lat": 24.3,
+        "lon": 110.9,
+        "alt": 1.62,
+        "tilt": 5
+      },
+      "dots": [
+        "Guangzhou"
+      ],
+      "headline": [
+        {
+          "text": "Before:",
+          "size": 100
+        },
+        {
+          "text": "east via Guangzhou",
+          "size": 60,
+          "weight": 700,
+          "color": "orange"
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              22.82,
+              108.37
+            ],
+            [
+              22.78,
+              108.7
+            ],
+            [
+              22.68,
+              109.26
+            ],
+            [
+              23.1,
+              109.6
+            ],
+            [
+              23.39,
+              110.08
+            ],
+            [
+              23.54,
+              110.39
+            ],
+            [
+              23.48,
+              111.3
+            ],
+            [
+              23.15,
+              111.8
+            ],
+            [
+              23.05,
+              112.47
+            ],
+            [
+              23.1,
+              113.1
+            ],
+            [
+              22.4,
+              113.65
+            ],
+            [
+              21.9,
+              113.7
+            ]
+          ],
+          "color": "orange",
+          "icon": "ship",
+          "dur": 2.4,
+          "dashed": true,
+          "hold": 2
+        }
+      ],
+      "labels": [
+        {
+          "text": "Guangzhou",
+          "marker": "Guangzhou",
+          "dx": 0,
+          "dy": -26,
+          "size": 40
+        }
+      ],
+      "shots": [
+        {
+          "say": "to reach the sea",
+          "cam": {
+            "lat": 23.9,
+            "lon": 111.8,
+            "alt": 1.55,
+            "tilt": 6
+          }
+        }
+      ]
+    },
+    {
+      "say": "Now they cut south",
+      "cam": {
+        "lat": 23.9,
+        "lon": 110.2,
+        "alt": 1.58,
+        "tilt": 6
+      },
+      "headline": [
+        {
+          "text": "Now:",
+          "size": 100
+        },
+        {
+          "text": "south to Qinzhou",
+          "size": 60,
+          "weight": 700,
+          "color": "yellow"
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              22.82,
+              108.37
+            ],
+            [
+              22.78,
+              108.7
+            ],
+            [
+              22.7,
+              108.95
+            ],
+            [
+              22.5,
+              108.93
+            ],
+            [
+              22.25,
+              108.78
+            ],
+            [
+              21.98,
+              108.65
+            ],
+            [
+              21.72,
+              108.6
+            ],
+            [
+              21.35,
+              108.45
+            ]
+          ],
+          "color": "yellow",
+          "icon": "ship",
+          "dur": 1.8,
+          "hold": 2
+        }
+      ],
+      "labels": [
+        {
+          "text": "Qinzhou",
+          "marker": "Qinzhou",
+          "dx": 30,
+          "dy": 10,
+          "align": "left",
+          "size": 40
+        }
+      ],
+      "shots": [
+        {
+          "say": "on the Beibu Gulf",
+          "cam": {
+            "lat": 23.3,
+            "lon": 109.6,
+            "alt": 1.5,
+            "tilt": 7
+          }
+        }
+      ]
+    },
+    {
+      "say": "Number three: five hundred",
+      "cam": {
+        "lat": 24.0,
+        "lon": 110.6,
+        "alt": 1.66,
+        "tilt": 5
+      },
+      "headline": [
+        {
+          "text": "Number three",
+          "size": 80,
+          "color": "white"
+        },
+        {
+          "text": "560+ km",
+          "size": 120,
+          "color": "yellow"
+        },
+        {
+          "text": "saved on the trip",
+          "size": 58,
+          "weight": 700
+        }
+      ],
+      "shots": [
+        {
+          "say": "Kilometres saved on the",
+          "cam": {
+            "lat": 23.6,
+            "lon": 110.0,
+            "alt": 1.58,
+            "tilt": 6
+          }
+        }
+      ]
+    },
+    {
+      "say": "Number two: seventy-three billion",
+      "cam": {
+        "lat": 22.9,
+        "lon": 108.95,
+        "alt": 1.3,
+        "tilt": 8
+      },
+      "headline": [
+        {
+          "text": "Number two",
+          "size": 80,
+          "color": "white"
+        },
+        {
+          "text": "72.7 bn yuan",
+          "size": 116,
+          "color": "yellow"
+        },
+        {
+          "text": "about $10 billion",
+          "size": 58,
+          "weight": 700
+        }
+      ],
+      "props": [
+        {
+          "icon": "money",
+          "lat": 22.3,
+          "lon": 108.8,
+          "color": "yellow",
+          "size": 44
+        }
+      ],
+      "shots": [
+        {
+          "say": "About ten billion dollars",
+          "cam": {
+            "lat": 22.8,
+            "lon": 108.8,
+            "alt": 1.24,
+            "tilt": 9
+          }
+        }
+      ]
+    },
+    {
+      "say": "Beijing calls it its",
+      "cam": {
+        "lat": 22.9,
+        "lon": 108.9,
+        "alt": 1.4,
+        "tilt": 6
+      },
+      "card": {
+        "kicker": "Beijing says",
+        "text": "A river-to-sea canal",
+        "sub": "none like it built since 1949",
+        "source": "Xinhua"
+      },
+      "shots": [
+        {
+          "say": "since nineteen forty-nine",
+          "cam": {
+            "lat": 23.2,
+            "lon": 109.2,
+            "alt": 1.5,
+            "tilt": 5
+          }
+        }
+      ]
+    },
+    {
+      "say": "Ships up to five",
+      "cam": {
+        "lat": 22.55,
+        "lon": 108.75,
+        "alt": 1.24,
+        "tilt": 9
+      },
+      "headline": [
+        {
+          "text": "5,000-tonne",
+          "size": 110,
+          "color": "yellow"
+        },
+        {
+          "text": "ships fit through",
+          "size": 60,
+          "weight": 700
+        }
+      ],
+      "props": [
+        {
+          "icon": "ship",
+          "lat": 22.45,
+          "lon": 108.9,
+          "to": {
+            "lat": 22.0,
+            "lon": 108.66
+          },
+          "dur": 3,
+          "color": "white",
+          "size": 32,
+          "label": "5,000 t"
+        }
+      ]
+    },
+    {
+      "say": "Sichuan, Chongqing and Yunnan",
+      "cam": {
+        "lat": 27.0,
+        "lon": 106.2,
+        "alt": 2.25,
+        "tilt": 4
+      },
+      "dots": [
+        "Chengdu",
+        "Chongqing",
+        "Kunming"
+      ],
+      "focus": [
+        "Chengdu",
+        "Chongqing",
+        "Kunming"
+      ],
+      "labels": [
+        {
+          "text": "Sichuan",
+          "marker": "Chengdu",
+          "dx": -30,
+          "align": "right",
+          "size": 40
+        },
+        {
+          "text": "Chongqing",
+          "marker": "Chongqing",
+          "dx": 30,
+          "align": "left",
+          "size": 40
+        },
+        {
+          "text": "Yunnan",
+          "marker": "Kunming",
+          "dx": -30,
+          "align": "right",
+          "size": 40
+        }
+      ],
+      "arcs": [
+        {
+          "from": "Chengdu",
+          "to": "Qinzhou",
+          "color": "sky"
+        },
+        {
+          "from": "Chongqing",
+          "to": "Qinzhou",
+          "color": "sky"
+        },
+        {
+          "from": "Kunming",
+          "to": "Qinzhou",
+          "color": "sky"
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              21.6,
+              108.6
+            ],
+            [
+              21.0,
+              108.2
+            ],
+            [
+              20.0,
+              107.6
+            ],
+            [
+              18.0,
+              107.3
+            ],
+            [
+              16.6,
+              108.4
+            ]
+          ],
+          "color": "yellow",
+          "icon": "ship",
+          "dur": 2.0,
+          "hold": 0,
+          "say": "shorter way to Southeast"
+        }
+      ],
+      "headline": [
+        {
+          "text": "Inland China",
+          "size": 100
+        },
+        {
+          "text": "a shorter way out",
+          "size": 60,
+          "weight": 700,
+          "color": "sky"
+        }
+      ],
+      "shots": [
+        {
+          "say": "shorter way to Southeast",
+          "cam": {
+            "lat": 21.8,
+            "lon": 107.9,
+            "alt": 1.95,
+            "tilt": 5
+          }
+        }
+      ]
+    },
+    {
+      "say": "Number one: five million",
+      "cam": {
+        "lat": 22.6,
+        "lon": 108.7,
+        "alt": 1.3,
+        "tilt": 8
+      },
+      "headline": [
+        {
+          "text": "Number one",
+          "size": 80,
+          "color": "white"
+        }
+      ],
+      "counter": {
+        "value": 5,
+        "suffix": "m tonnes",
+        "label": "cargo in 100 days",
+        "size": 140
+      },
+      "props": [
+        {
+          "icon": "ship",
+          "lat": 21.95,
+          "lon": 108.64,
+          "to": {
+            "lat": 21.45,
+            "lon": 108.5
+          },
+          "dur": 3,
+          "color": "yellow",
+          "size": 32
+        }
+      ],
+      "shots": [
+        {
+          "say": "Tonnes of cargo in",
+          "cam": {
+            "lat": 22.3,
+            "lon": 108.6,
+            "alt": 1.24,
+            "tilt": 9
+          }
+        }
+      ]
+    },
+    {
+      "say": "The first million took",
+      "cam": {
+        "lat": 22.9,
+        "lon": 108.85,
+        "alt": 1.4,
+        "tilt": 6
+      },
+      "chart": {
+        "type": "bar",
+        "title": "Pinglu Canal cargo, 2026",
+        "unit": "million tonnes",
+        "points": [
+          [
+            "Days 1-32",
+            1,
+            "~1m"
+          ],
+          [
+            "Days 33-99",
+            4,
+            "~4m"
+          ]
+        ],
+        "suffix": "m",
+        "highlight": 1,
+        "color": "yellow",
+        "source": "https://www.globaltimes.cn/page/202612/1376861.shtml"
+      }
+    },
+    {
+      "say": "The next four took",
+      "cam": {
+        "lat": 23.4,
+        "lon": 109.6,
+        "alt": 1.55,
+        "tilt": 6,
+        "push": 0.02
+      },
+      "headline": [
+        {
+          "text": "4 million tonnes",
+          "size": 104,
+          "color": "red"
+        },
+        {
+          "text": "in about two months",
+          "size": 60,
+          "weight": 700
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              22.82,
+              108.37
+            ],
+            [
+              22.78,
+              108.7
+            ],
+            [
+              22.7,
+              108.95
+            ],
+            [
+              22.5,
+              108.93
+            ],
+            [
+              22.25,
+              108.78
+            ],
+            [
+              21.98,
+              108.65
+            ],
+            [
+              21.72,
+              108.6
+            ],
+            [
+              21.35,
+              108.45
+            ]
+          ],
+          "color": "yellow",
+          "icon": "ship",
+          "dur": 1.6,
+          "hold": 0
+        }
+      ],
+      "props": [
+        {
+          "icon": "ship",
+          "lat": 21.7,
+          "lon": 108.61,
+          "to": {
+            "lat": 21.3,
+            "lon": 108.4
+          },
+          "dur": 3,
+          "color": "white",
+          "size": 32
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "beat": 5,
+    "lines": [
+      {
+        "text": "CHINA'S NEW",
+        "color": "white",
+        "size": 130
+      },
+      {
+        "text": "SEA SHORTCUT",
+        "color": "yellow",
+        "size": 150
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Why China Dug a 134 km Canal to the Sea",
+    "description": "China's Pinglu Canal in Guangxi has carried more than 5 million tonnes of cargo in its first 100 days. The 134 km canal, opened on 16 September 2026, gives goods from Nanning and inland southwest China a route south to Qinzhou on the Beibu Gulf, instead of sailing east via Guangzhou, a trip more than 560 km longer.\n\nNotes: cargo figures are from Chinese official and state media as of 23-24 December 2026; the \"about 4 million tonnes in two months\" is our arithmetic from the reported 1 million tonnes after 32 days and 5 million after about 99 days. The dollar cost is an approximate conversion of 72.7 billion yuan. \"First river-to-sea canal since 1949\" is how Xinhua describes the project. The canal line on the map is approximate.\n\nSources:\n- https://www.globaltimes.cn/page/202612/1376861.shtml\n- https://www.bastillepost.com/global/article/6485370-chinas-pinglu-canal-handles-over-5-million-tons-of-cargo-in-first-100-days\n- https://english.news.cn/20261022/8a321327931840d6a60ce1763987d32d/c.html\n- https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/16/china-opens-major-river-to-sea-canal-creating-trade-shortcut-to-south-east-asia\n- https://www.malaymail.com/amp/news/world/2026/09/16/china-opens-major-pinglu-canal-giving-landlocked-regions-a-shorter-route-to-the-sea-and-boosting-regional-trade/235431\n- https://www.aljazeera.com/news/2026/9/16/whats-the-pinglu-canal-chinas-new-gateway-to-southeast-asia\n- https://en.people.cn/n3/2026/1225/c90000-20532878.html\n- https://en.wikipedia.org/wiki/Pinglu_Canal\n\nMap imagery: NASA Blue Marble / GIBS. Voice: AI-generated (ElevenLabs).\n#china #geography #geopolitics",
+    "tags": [
+      "Pinglu Canal",
+      "China canal",
+      "Guangxi",
+      "Beibu Gulf",
+      "Qinzhou port",
+      "Nanning",
+      "Gulf of Tonkin",
+      "China Southeast Asia trade",
+      "river to sea canal",
+      "New International Land-Sea Trade Corridor",
+      "geopolitics",
+      "geography shorts"
+    ]
+  },
+  "instagram": {
+    "caption": "China's new Pinglu Canal: 134 km, 100 days, 5 million tonnes of cargo.\n\n#china #canal #geography #geopolitics #maps #shipping #southeastasia",
+    "cover_ms": 2200
+  },
+  "facts": [
+    {
+      "claim": "The Pinglu Canal opened to navigation on 16 September 2026",
+      "value": "2026-09-16",
+      "source": "https://www.bastillepost.com/global/article/6485370-chinas-pinglu-canal-handles-over-5-million-tons-of-cargo-in-first-100-days",
+      "source2": "https://english.news.cn/20261022/8a321327931840d6a60ce1763987d32d/c.html"
+    },
+    {
+      "claim": "The canal is 134.2 km long",
+      "value": "134",
+      "source": "https://www.globaltimes.cn/page/202612/1376861.shtml",
+      "source2": "https://www.aljazeera.com/news/2026/9/16/whats-the-pinglu-canal-chinas-new-gateway-to-southeast-asia"
+    },
+    {
+      "claim": "Before the canal, goods from Guangxi went via Guangzhou / the Pearl River delta to reach the sea",
+      "value": "Guangzhou",
+      "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/16/china-opens-major-river-to-sea-canal-creating-trade-shortcut-to-south-east-asia",
+      "source2": "https://en.wikipedia.org/wiki/Pinglu_Canal"
+    },
+    {
+      "claim": "The canal shortens the route by more than 560 km compared with the route via Guangzhou",
+      "value": "560",
+      "source": "https://www.globaltimes.cn/page/202612/1376861.shtml",
+      "source2": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/16/china-opens-major-river-to-sea-canal-creating-trade-shortcut-to-south-east-asia"
+    },
+    {
+      "claim": "Total cost 72.7 billion yuan (about $10 billion: $10.2-10.8 billion depending on exchange rate)",
+      "value": "72.7",
+      "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/16/china-opens-major-river-to-sea-canal-creating-trade-shortcut-to-south-east-asia",
+      "source2": "https://www.aljazeera.com/news/2026/9/16/whats-the-pinglu-canal-chinas-new-gateway-to-southeast-asia"
+    },
+    {
+      "claim": "First river-to-sea canal project planned at national level since the PRC's founding in 1949 (official description)",
+      "value": "1949",
+      "source": "https://english.news.cn/20261022/8a321327931840d6a60ce1763987d32d/c.html",
+      "source2": "https://en.wikipedia.org/wiki/Pinglu_Canal"
+    },
+    {
+      "claim": "Designed for ships of 5,000 tonnes",
+      "value": "5000",
+      "source": "https://www.aljazeera.com/news/2026/9/16/whats-the-pinglu-canal-chinas-new-gateway-to-southeast-asia",
+      "source2": "https://en.wikipedia.org/wiki/Pinglu_Canal"
+    },
+    {
+      "claim": "Particularly important for Sichuan, Chongqing and Yunnan; shortens the route from southwest China to Southeast Asia",
+      "value": "Sichuan Chongqing Yunnan",
+      "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/16/china-opens-major-river-to-sea-canal-creating-trade-shortcut-to-south-east-asia",
+      "source2": "https://www.aljazeera.com/news/2026/9/16/whats-the-pinglu-canal-chinas-new-gateway-to-southeast-asia"
+    },
+    {
+      "claim": "More than 5 million tonnes of cargo in the first 100 days (5.003m at 9:05 pm on Wednesday 23 Dec)",
+      "value": "5000000",
+      "source": "https://www.globaltimes.cn/page/202612/1376861.shtml",
+      "source2": "https://www.bastillepost.com/global/article/6485370-chinas-pinglu-canal-handles-over-5-million-tons-of-cargo-in-first-100-days"
+    },
+    {
+      "claim": "The first 1 million tonnes took 32 days (milestone reported 21-22 Oct)",
+      "value": "1000000",
+      "source": "https://www.globaltimes.cn/page/202612/1376861.shtml",
+      "source2": "https://english.news.cn/20261022/8a321327931840d6a60ce1763987d32d/c.html"
+    },
+    {
+      "claim": "So about 4 million tonnes came in the following ~67 days (5m by day 99/100 minus 1m by day 32)",
+      "value": "4000000",
+      "source": "https://www.globaltimes.cn/page/202612/1376861.shtml",
+      "source2": "https://www.bastillepost.com/global/article/6485370-chinas-pinglu-canal-handles-over-5-million-tons-of-cargo-in-first-100-days"
+    }
+  ],
+  "sources": [
+    "https://www.globaltimes.cn/page/202612/1376861.shtml",
+    "https://www.bastillepost.com/global/article/6485370-chinas-pinglu-canal-handles-over-5-million-tons-of-cargo-in-first-100-days",
+    "https://english.news.cn/20261022/8a321327931840d6a60ce1763987d32d/c.html",
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/16/china-opens-major-river-to-sea-canal-creating-trade-shortcut-to-south-east-asia",
+    "https://www.malaymail.com/amp/news/world/2026/09/16/china-opens-major-pinglu-canal-giving-landlocked-regions-a-shorter-route-to-the-sea-and-boosting-regional-trade/235431",
+    "https://www.aljazeera.com/news/2026/9/16/whats-the-pinglu-canal-chinas-new-gateway-to-southeast-asia",
+    "https://en.people.cn/n3/2026/1225/c90000-20532878.html",
+    "https://en.wikipedia.org/wiki/Pinglu_Canal",
+    "https://www.archyde.com/pinglu-canal-marks-100-days-navigation-carried-5-0033/"
+  ]
+}

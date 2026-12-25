@@ -35,3 +35,4 @@
 - On-screen words "First" / "Only" trip the superlative fact check even as signposts: write "Problem: …" or "If …" on screen instead.
 - Mostly-ice subjects (Greenland interior) read as plain white: add a fill, route or prop on every close beat so the frame isn't empty.
 - Widescreen far views (whole globe, alt >2.5) fill only half the 16:9 frame and look empty (2026-12-24-long, ~10 beats): use regional cams alt 1.4-2.2; routes arcing north cross top-left headlines ("Supporters/Critics", "Second: the chemicals"), so keep arcs low or on the right.
+- Very small subjects (the 134 km Pinglu Canal, 2026-12-25-b preview) stay tiny even at alt 1.22-1.3: keep ship props at 32 px or less so they do not hide the line, and pair close-ups with a wider route view.
