@@ -1,0 +1,748 @@
+{
+  "id": "2026-12-25-a",
+  "title": "Can bases pay Greenland's bills?",
+  "kind": "short",
+  "style": "big-question",
+  "script": "[intrigued] Military bases are just about defence, right? [short pause] Greenland hopes they can pay the bills too. [serious] Can soldiers become its next big industry? First, the problem. Only fifty-seven thousand people live here. Fish are about ninety percent of exports. Danish grants fund about half of government spending. [short pause] Second, the money. Denmark has pledged six billion dollars for Arctic defence. America plans up to five hundred million at Pituffik, plus new bases at Narsarsuaq and Mestersvig. [building energy] The deal promises local firms contracts wherever possible. [short pause] But here's the catch. Greenland has few big companies, and is short on housing. Advisers warn most of the work could go to foreign workers. [confident] So, can bases build an economy? Only if Greenland can do the work.",
+  "markers": [
+    {
+      "name": "Nuuk",
+      "lat": 64.18,
+      "lon": -51.72,
+      "color": "white"
+    },
+    {
+      "name": "Pituffik",
+      "lat": 76.533,
+      "lon": -68.75,
+      "color": "sky"
+    },
+    {
+      "name": "Narsarsuaq",
+      "lat": 61.16,
+      "lon": -45.43,
+      "color": "yellow"
+    },
+    {
+      "name": "Mestersvig",
+      "lat": 72.233,
+      "lon": -23.917,
+      "color": "yellow"
+    },
+    {
+      "name": "Copenhagen",
+      "lat": 55.68,
+      "lon": 12.57,
+      "color": "white"
+    }
+  ],
+  "beats": [
+    {
+      "cam": {
+        "lat": 76,
+        "lon": -44,
+        "alt": 1.75,
+        "tilt": 8,
+        "push": 0.03
+      },
+      "dots": [
+        "Pituffik"
+      ],
+      "focus": [
+        "Pituffik"
+      ],
+      "fill": [
+        {
+          "id": "304",
+          "color": "white",
+          "alpha": 0.18
+        }
+      ],
+      "headline": [
+        {
+          "text": "Bases:",
+          "size": 104
+        },
+        {
+          "text": "just for defence?",
+          "size": 100,
+          "color": "sky"
+        }
+      ],
+      "props": [
+        {
+          "icon": "plane",
+          "lat": 72.5,
+          "lon": -58,
+          "to": {
+            "lat": 76.4,
+            "lon": -68.4
+          },
+          "dur": 2.4,
+          "color": "white",
+          "size": 40
+        }
+      ],
+      "labels": [
+        {
+          "text": "Pituffik",
+          "marker": "Pituffik",
+          "dx": 36,
+          "dy": 20,
+          "align": "left",
+          "size": 42
+        }
+      ]
+    },
+    {
+      "say": "Greenland hopes they can",
+      "cam": {
+        "lat": 65.3,
+        "lon": -49,
+        "alt": 1.55,
+        "tilt": 7
+      },
+      "dots": [
+        "Nuuk"
+      ],
+      "focus": [
+        "Nuuk"
+      ],
+      "headline": [
+        {
+          "text": "Greenland",
+          "size": 110,
+          "flag": "gl"
+        },
+        {
+          "text": "wants bases to pay",
+          "size": 60,
+          "weight": 700,
+          "color": "yellow",
+          "say": "pay the bills"
+        }
+      ],
+      "props": [
+        {
+          "icon": "money",
+          "marker": "Nuuk",
+          "color": "yellow",
+          "size": 44,
+          "say": "pay the bills"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Nuuk",
+          "marker": "Nuuk",
+          "dx": -36,
+          "dy": 20,
+          "align": "right",
+          "size": 42
+        }
+      ]
+    },
+    {
+      "say": "Can soldiers become its",
+      "cam": {
+        "lat": 65.4,
+        "lon": -51,
+        "alt": 1.3,
+        "tilt": 9
+      },
+      "headline": [
+        {
+          "text": "Soldiers as",
+          "size": 100
+        },
+        {
+          "text": "an industry?",
+          "size": 110,
+          "color": "yellow"
+        }
+      ],
+      "props": [
+        {
+          "icon": "troops",
+          "lat": 64.4,
+          "lon": -51.2,
+          "color": "white",
+          "size": 46
+        }
+      ]
+    },
+    {
+      "say": "First, the problem",
+      "cam": {
+        "lat": 75,
+        "lon": -42,
+        "alt": 2.1,
+        "tilt": 5
+      },
+      "fill": [
+        {
+          "id": "304",
+          "color": "sky",
+          "alpha": 0.28,
+          "hold": 1
+        }
+      ],
+      "headline": [
+        {
+          "text": "Problem: size",
+          "size": 96
+        }
+      ],
+      "counter": {
+        "value": 57000,
+        "prefix": "~",
+        "label": "people in all of Greenland",
+        "say": "fifty-seven thousand",
+        "size": 140
+      }
+    },
+    {
+      "say": "Fish are about ninety",
+      "cam": {
+        "lat": 67.5,
+        "lon": -54,
+        "alt": 1.5,
+        "tilt": 7
+      },
+      "headline": [
+        {
+          "text": "~90%",
+          "size": 120,
+          "color": "yellow"
+        },
+        {
+          "text": "of exports: fish",
+          "size": 60,
+          "weight": 700
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              61.0,
+              -50.5
+            ],
+            [
+              63.2,
+              -53.8
+            ],
+            [
+              65.5,
+              -55.6
+            ],
+            [
+              67.8,
+              -56.5
+            ]
+          ],
+          "color": "sky",
+          "icon": "ship",
+          "dur": 2.2,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "say": "Danish grants fund about",
+      "cam": {
+        "lat": 65,
+        "lon": -16,
+        "alt": 2.9,
+        "tilt": 5
+      },
+      "dots": [
+        "Copenhagen"
+      ],
+      "headline": [
+        {
+          "text": "~Half",
+          "size": 116,
+          "color": "yellow"
+        },
+        {
+          "text": "of public spending: Danish grants",
+          "size": 54,
+          "weight": 700
+        }
+      ],
+      "flags": [
+        {
+          "code": "dk",
+          "marker": "Copenhagen",
+          "size": 80
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              55.68,
+              12.57
+            ],
+            [
+              60,
+              -5
+            ],
+            [
+              63,
+              -28
+            ],
+            [
+              64.18,
+              -51.72
+            ]
+          ],
+          "color": "yellow",
+          "icon": "money",
+          "dur": 2.0,
+          "dashed": true
+        }
+      ]
+    },
+    {
+      "say": "Second, the money",
+      "cam": {
+        "lat": 68,
+        "lon": -26,
+        "alt": 3.0,
+        "tilt": 4,
+        "push": 0.03
+      },
+      "headline": [
+        {
+          "text": "The money",
+          "size": 96
+        },
+        {
+          "text": "Denmark: $6 billion",
+          "size": 64,
+          "weight": 700,
+          "color": "yellow",
+          "say": "six billion"
+        }
+      ],
+      "arcs": [
+        {
+          "from": "Copenhagen",
+          "to": "Nuuk",
+          "color": "yellow",
+          "say": "six billion"
+        },
+        {
+          "from": "Copenhagen",
+          "to": "Pituffik",
+          "color": "yellow",
+          "say": "Arctic defence"
+        }
+      ],
+      "fill": [
+        {
+          "id": "208",
+          "color": "red",
+          "alpha": 0.3
+        }
+      ],
+      "shots": [
+        {
+          "say": "for Arctic defence",
+          "cam": {
+            "lat": 67,
+            "lon": -22,
+            "alt": 2.75,
+            "tilt": 5
+          }
+        }
+      ]
+    },
+    {
+      "say": "America plans up to",
+      "cam": {
+        "lat": 77.3,
+        "lon": -67,
+        "alt": 1.3,
+        "tilt": 8
+      },
+      "focus": [
+        "Pituffik"
+      ],
+      "headline": [
+        {
+          "text": "Pituffik",
+          "size": 110,
+          "color": "sky",
+          "flag": "us"
+        },
+        {
+          "text": "up to $500m expansion",
+          "size": 60,
+          "weight": 700
+        }
+      ],
+      "props": [
+        {
+          "icon": "plane",
+          "lat": 74.8,
+          "lon": -62,
+          "to": {
+            "lat": 76.5,
+            "lon": -68.6
+          },
+          "dur": 2,
+          "color": "white",
+          "size": 40
+        }
+      ],
+      "labels": [
+        {
+          "text": "Pituffik Space Base",
+          "marker": "Pituffik",
+          "dx": 36,
+          "dy": 22,
+          "align": "left",
+          "size": 40
+        }
+      ]
+    },
+    {
+      "say": "plus new bases at",
+      "cam": {
+        "lat": 68.8,
+        "lon": -42,
+        "alt": 2.6,
+        "tilt": 5
+      },
+      "dots": [
+        "Narsarsuaq",
+        "Mestersvig"
+      ],
+      "focus": [
+        "Narsarsuaq",
+        "Mestersvig"
+      ],
+      "fill": [
+        {
+          "id": "304",
+          "color": "yellow",
+          "alpha": 0.22
+        }
+      ],
+      "headline": [
+        {
+          "text": "2 new U.S. bases",
+          "size": 104,
+          "color": "yellow"
+        },
+        {
+          "text": "deal signed Sept 2026",
+          "size": 56,
+          "weight": 700
+        }
+      ],
+      "props": [
+        {
+          "icon": "pin",
+          "marker": "Narsarsuaq",
+          "color": "yellow",
+          "size": 40,
+          "say": "Narsarsuaq"
+        },
+        {
+          "icon": "pin",
+          "marker": "Mestersvig",
+          "color": "yellow",
+          "size": 40,
+          "say": "Mestersvig"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Narsarsuaq",
+          "marker": "Narsarsuaq",
+          "dx": 36,
+          "dy": 20,
+          "align": "left",
+          "size": 40,
+          "say": "Narsarsuaq"
+        },
+        {
+          "text": "Mestersvig",
+          "marker": "Mestersvig",
+          "dx": 36,
+          "dy": 20,
+          "align": "left",
+          "size": 40,
+          "say": "Mestersvig"
+        }
+      ]
+    },
+    {
+      "say": "The deal promises local",
+      "cam": {
+        "lat": 66,
+        "lon": -46,
+        "alt": 1.8,
+        "tilt": 5
+      },
+      "card": {
+        "kicker": "U.S. deal, Sept 2026",
+        "text": "\"to the maximum possible extent\"",
+        "sub": "military contracts for Greenlandic firms",
+        "source": "Reuters"
+      },
+      "shots": [
+        {
+          "say": "contracts wherever possible",
+          "cam": {
+            "lat": 65,
+            "lon": -49,
+            "alt": 1.6,
+            "tilt": 6
+          }
+        }
+      ]
+    },
+    {
+      "say": "But here's the catch",
+      "cam": {
+        "lat": 65.2,
+        "lon": -51.7,
+        "alt": 1.27,
+        "tilt": 9
+      },
+      "focus": [
+        "Nuuk"
+      ],
+      "list": {
+        "title": "The catch",
+        "items": [
+          {
+            "text": "Few big companies",
+            "say": "few big companies"
+          },
+          {
+            "text": "Short on housing",
+            "say": "short on housing"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "say": "short on housing",
+          "cam": {
+            "lat": 66.5,
+            "lon": -50,
+            "alt": 1.45,
+            "tilt": 7
+          }
+        }
+      ]
+    },
+    {
+      "say": "Advisers warn most of",
+      "cam": {
+        "lat": 65.0,
+        "lon": -50,
+        "alt": 1.55,
+        "tilt": 6
+      },
+      "headline": [
+        {
+          "text": "Most of the work",
+          "size": 96
+        },
+        {
+          "text": "to foreign workers?",
+          "size": 96,
+          "color": "yellow"
+        }
+      ],
+      "props": [
+        {
+          "icon": "warning",
+          "marker": "Nuuk",
+          "color": "orange",
+          "size": 44
+        }
+      ],
+      "shots": [
+        {
+          "say": "go to foreign workers",
+          "cam": {
+            "lat": 65.6,
+            "lon": -48,
+            "alt": 1.8,
+            "tilt": 5
+          }
+        }
+      ]
+    },
+    {
+      "say": "So, can bases build",
+      "cam": {
+        "lat": 68,
+        "lon": -42,
+        "alt": 2.7,
+        "tilt": 4
+      },
+      "focus": [
+        "Pituffik",
+        "Narsarsuaq",
+        "Mestersvig",
+        "Nuuk"
+      ],
+      "arcs": [
+        {
+          "from": "Nuuk",
+          "to": "Pituffik",
+          "color": "sky"
+        },
+        {
+          "from": "Nuuk",
+          "to": "Narsarsuaq",
+          "color": "sky"
+        },
+        {
+          "from": "Nuuk",
+          "to": "Mestersvig",
+          "color": "sky"
+        }
+      ],
+      "headline": [
+        {
+          "text": "Bases into an economy?",
+          "size": 96
+        },
+        {
+          "text": "If Greenland can do the work",
+          "size": 64,
+          "weight": 700,
+          "color": "red",
+          "say": "Only if Greenland"
+        }
+      ],
+      "shots": [
+        {
+          "say": "Only if Greenland",
+          "cam": {
+            "lat": 67.4,
+            "lon": -44,
+            "alt": 2.5,
+            "tilt": 5
+          }
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "beat": 8,
+    "lines": [
+      {
+        "text": "GREENLAND'S",
+        "color": "yellow",
+        "size": 160
+      },
+      {
+        "text": "NEW INDUSTRY?",
+        "color": "white",
+        "size": 130
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Why Greenland Wants Military Bases to Grow Its Economy",
+    "description": "Greenland wants the US and Danish military buildup to become a new pillar of its economy. With about 57,000 people, an economy built on fishing and grants from Denmark, it hopes defence contracts can help it rely less on those grants. The September 2026 deal lets the US build two new bases and says Greenlandic firms should get US military contracts \"to the maximum possible extent\".\n\nNotes: the Pituffik expansion is a US Army Corps of Engineers estimate of $250-500 million; most of Denmark's $6 billion Arctic defence pledge arrives from 2027; the share of exports from fish (about 90%) and the grants' share of public spending (about half) are approximate and vary by year. The warning about foreign labour comes from Torben M. Andersen, chairman of Greenland's Economic Council, as reported by Reuters.\n\nSources:\n- Reuters via Defense News (22 Dec 2026): https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/\n- Reuters via gCaptain (22 Dec 2026): https://gcaptain.com/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/\n- Latin Times (22 Dec 2026): https://www.latintimes.com/greenland-defense-expansion-economic-growth-603266\n- The Korea Times (23 Sept 2026): https://www.koreatimes.co.kr/world/20260923/us-to-build-2-military-bases-in-southern-and-eastern-greenland\n- Al Jazeera (22 Sept 2026): https://www.aljazeera.com/news/2026/9/22/where-is-the-us-opening-new-military-bases-in\n- CBS News: https://www.cbsnews.com/news/trump-greenland-deal-denmark-united-nations/\n- Newsweek via Yahoo (25 Nov 2026): https://www.yahoo.com/news/us/articles/us-plans-500-million-military-215056864.html\n- Arctic Today: https://www.arctictoday.com/the-greenlandic-economy-a-small-island-with-huge-potential/\n- Voronoi / Statistics Greenland: https://www.voronoiapp.com/economy/Greenlands-Economy-Depends-on-Fishing-and-Danish-Subsidies-4474\n\nMap imagery: NASA Blue Marble / GIBS. Voice: AI-generated (ElevenLabs).\n\n#greenland #geopolitics #arctic",
+    "tags": [
+      "Greenland",
+      "Greenland economy",
+      "Pituffik Space Base",
+      "Narsarsuaq",
+      "Mestersvig",
+      "Greenland military bases",
+      "Denmark Arctic defence",
+      "Jens-Frederik Nielsen",
+      "Arctic geopolitics",
+      "Nuuk",
+      "US Greenland deal",
+      "Greenland independence"
+    ]
+  },
+  "instagram": {
+    "caption": "Greenland wants new US and Danish military spending to become part of its economy. Can it work?\n\n#greenland #arctic #geopolitics #maps #geography #denmark",
+    "cover_ms": 2200
+  },
+  "facts": [
+    {
+      "claim": "Greenland has about 57,000 people",
+      "value": "57000",
+      "source": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+      "source2": "https://www.arctictoday.com/the-greenlandic-economy-a-small-island-with-huge-potential/"
+    },
+    {
+      "claim": "Fish products account for about 90% of Greenland's exports",
+      "value": "90",
+      "source": "https://www.arctictoday.com/the-greenlandic-economy-a-small-island-with-huge-potential/",
+      "source2": "https://en.wikipedia.org/wiki/Fishing_industry_in_Greenland"
+    },
+    {
+      "claim": "Denmark's block grant funds about half of Greenland's government spending/revenue (just under half of 2023 spending)",
+      "value": "50",
+      "source": "https://www.voronoiapp.com/economy/Greenlands-Economy-Depends-on-Fishing-and-Danish-Subsidies-4474",
+      "source2": "https://www.arctictoday.com/the-greenlandic-economy-a-small-island-with-huge-potential/"
+    },
+    {
+      "claim": "Denmark has pledged $6 billion to strengthen Arctic defences, most arriving from 2027",
+      "value": "6",
+      "source": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+      "source2": "https://www.jpost.com/international/article-918973"
+    },
+    {
+      "claim": "US military outlined a $250-500 million expansion of Pituffik Space Base",
+      "value": "500",
+      "source": "https://www.yahoo.com/news/us/articles/us-plans-500-million-military-215056864.html",
+      "source2": "https://gcaptain.com/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/"
+    },
+    {
+      "claim": "The deal signed 22 Sept 2026 lets the US build two new bases, at Narsarsuaq (south) and Mestersvig (east)",
+      "value": "2",
+      "source": "https://www.koreatimes.co.kr/world/20260923/us-to-build-2-military-bases-in-southern-and-eastern-greenland",
+      "source2": "https://www.aljazeera.com/news/2026/9/22/where-is-the-us-opening-new-military-bases-in"
+    },
+    {
+      "claim": "The deal says the US will award military contracts to Greenlandic firms 'to the maximum possible extent'",
+      "value": "",
+      "source": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+      "source2": "https://www.yahoo.com/news/us/articles/us-plans-500-million-military-215056864.html"
+    },
+    {
+      "claim": "Greenland has few large companies and is short on housing and hotels",
+      "value": "",
+      "source": "https://gcaptain.com/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+      "source2": "https://www.latintimes.com/greenland-defense-expansion-economic-growth-603266"
+    },
+    {
+      "claim": "Economic Council chairman Torben M. Andersen warns most work could rely on foreign labour",
+      "value": "",
+      "source": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+      "source2": "https://www.latintimes.com/greenland-defense-expansion-economic-growth-603266"
+    }
+  ],
+  "sources": [
+    "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+    "https://gcaptain.com/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+    "https://www.latintimes.com/greenland-defense-expansion-economic-growth-603266",
+    "https://www.koreatimes.co.kr/world/20260923/us-to-build-2-military-bases-in-southern-and-eastern-greenland",
+    "https://www.aljazeera.com/news/2026/9/22/where-is-the-us-opening-new-military-bases-in",
+    "https://www.cbsnews.com/news/trump-greenland-deal-denmark-united-nations/",
+    "https://www.yahoo.com/news/us/articles/us-plans-500-million-military-215056864.html",
+    "https://www.jpost.com/international/article-918973",
+    "https://www.arctictoday.com/the-greenlandic-economy-a-small-island-with-huge-potential/",
+    "https://www.voronoiapp.com/economy/Greenlands-Economy-Depends-on-Fishing-and-Danish-Subsidies-4474",
+    "https://en.wikipedia.org/wiki/Fishing_industry_in_Greenland"
+  ]
+}

@@ -31,3 +31,6 @@
 - A `card` or `counter` with a late `say` leaves its beat empty until that word: drop the `say` unless the word comes in the first second.
 - Country-sized subjects (Korea): region view alt ~1.6, close-ups alt 1.25-1.35 with cam `lat` ~0.7° north; at alt 2.2 the country looks tiny (2026-12-24-b preview).
 - 9:16 card kickers over ~28 characters get cut off at both edges: keep kickers short ("PM Han, 23 Dec").
+- High latitudes (Greenland, 2026-12-25-a preview): a subject sits mid-frame with cam `lat` ~1° north of it at alt 1.3-1.6; 5° south of cam `lat` lands behind the captions. Whole Greenland: alt 2.6-2.7, cam lat ~68.
+- On-screen words "First" / "Only" trip the superlative fact check even as signposts: write "Problem: …" or "If …" on screen instead.
+- Mostly-ice subjects (Greenland interior) read as plain white: add a fill, route or prop on every close beat so the frame isn't empty.
