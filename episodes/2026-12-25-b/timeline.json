@@ -1,0 +1,2090 @@
+{
+ "id": "2026-12-25-b",
+ "title": "China's new canal to the sea",
+ "kind": "short",
+ "chapters": [],
+ "duration": 62.51,
+ "bgm": "docu_drone",
+ "markers": [
+  {
+   "name": "Nanning",
+   "lat": 22.817,
+   "lon": 108.366,
+   "color": "white"
+  },
+  {
+   "name": "Qinzhou",
+   "lat": 21.7,
+   "lon": 108.61,
+   "color": "yellow"
+  },
+  {
+   "name": "Guangzhou",
+   "lat": 23.129,
+   "lon": 113.264,
+   "color": "white"
+  },
+  {
+   "name": "Chengdu",
+   "lat": 30.66,
+   "lon": 104.06,
+   "color": "sky"
+  },
+  {
+   "name": "Chongqing",
+   "lat": 29.56,
+   "lon": 106.55,
+   "color": "sky"
+  },
+  {
+   "name": "Kunming",
+   "lat": 25.04,
+   "lon": 102.71,
+   "color": "sky"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.0,
+   "t1": 4.002,
+   "cam": {
+    "lat": 23.0,
+    "lon": 108.75,
+    "alt": 1.28,
+    "tilt": 8,
+    "push": 0.022
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       22.7,
+       108.95
+      ],
+      [
+       22.5,
+       108.93
+      ],
+      [
+       22.25,
+       108.78
+      ],
+      [
+       21.98,
+       108.65
+      ],
+      [
+       21.72,
+       108.6
+      ]
+     ],
+     "color": "yellow",
+     "icon": "ship",
+     "dur": 2.0,
+     "hold": 2,
+     "at": 0.05,
+     "t1": 9.277
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Three numbers",
+     "size": 112,
+     "color": "yellow",
+     "at": 0.05
+    },
+    {
+     "text": "China's new canal",
+     "size": 60,
+     "weight": 700,
+     "flag": "cn",
+     "at": 0.35
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 4.002,
+   "t1": 6.93,
+   "cam": {
+    "lat": 22.9,
+    "lon": 108.9,
+    "alt": 1.34,
+    "tilt": 7
+   },
+   "dots": [
+    "Nanning",
+    "Qinzhou"
+   ],
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Pinglu Canal",
+     "size": 108,
+     "at": 4.052
+    },
+    {
+     "text": "Guangxi, southern China",
+     "size": 58,
+     "weight": 700,
+     "at": 4.352
+    }
+   ],
+   "labels": [
+    {
+     "text": "Pinglu Canal",
+     "lat": 22.35,
+     "lon": 108.95,
+     "dx": 30,
+     "align": "left",
+     "size": 42,
+     "color": "yellow",
+     "at": 4.352
+    },
+    {
+     "text": "Nanning",
+     "marker": "Nanning",
+     "dx": -30,
+     "dy": -16,
+     "align": "right",
+     "size": 40,
+     "at": 4.652
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 6.93,
+   "t1": 9.277,
+   "cam": {
+    "lat": 22.6,
+    "lon": 108.7,
+    "alt": 1.25,
+    "tilt": 9
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Opened",
+     "size": 100,
+     "at": 6.98
+    },
+    {
+     "text": "16 Sept 2026",
+     "size": 104,
+     "color": "yellow",
+     "at": 7.28
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "ship",
+     "lat": 22.5,
+     "lon": 108.93,
+     "to": {
+      "lat": 21.98,
+      "lon": 108.65
+     },
+     "dur": 3,
+     "color": "yellow",
+     "size": 32,
+     "at": 7.28
+    }
+   ]
+  },
+  {
+   "t0": 9.277,
+   "t1": 12.336,
+   "cam": {
+    "lat": 23.1,
+    "lon": 108.85,
+    "alt": 1.32,
+    "tilt": 6
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [
+    {
+     "text": "Beibu Gulf",
+     "lat": 21.3,
+     "lon": 108.7,
+     "color": "sky",
+     "size": 40,
+     "at": 9.627
+    }
+   ],
+   "arcs": [],
+   "counter": {
+    "value": 134,
+    "suffix": " km",
+    "label": "long, river to sea",
+    "size": 150,
+    "at": 9.327
+   },
+   "props": []
+  },
+  {
+   "t0": 12.336,
+   "t1": 17.57,
+   "cam": {
+    "lat": 24.3,
+    "lon": 110.9,
+    "alt": 1.62,
+    "tilt": 5
+   },
+   "dots": [
+    "Guangzhou"
+   ],
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       22.82,
+       108.37
+      ],
+      [
+       22.78,
+       108.7
+      ],
+      [
+       22.68,
+       109.26
+      ],
+      [
+       23.1,
+       109.6
+      ],
+      [
+       23.39,
+       110.08
+      ],
+      [
+       23.54,
+       110.39
+      ],
+      [
+       23.48,
+       111.3
+      ],
+      [
+       23.15,
+       111.8
+      ],
+      [
+       23.05,
+       112.47
+      ],
+      [
+       23.1,
+       113.1
+      ],
+      [
+       22.4,
+       113.65
+      ],
+      [
+       21.9,
+       113.7
+      ]
+     ],
+     "color": "orange",
+     "icon": "ship",
+     "dur": 2.4,
+     "dashed": true,
+     "hold": 2,
+     "at": 12.386,
+     "t1": 27.89
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Before:",
+     "size": 100,
+     "at": 12.386
+    },
+    {
+     "text": "east via Guangzhou",
+     "size": 60,
+     "weight": 700,
+     "color": "orange",
+     "at": 12.686
+    }
+   ],
+   "labels": [
+    {
+     "text": "Guangzhou",
+     "marker": "Guangzhou",
+     "dx": 0,
+     "dy": -26,
+     "size": 40,
+     "at": 12.686
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 17.57,
+   "t1": 22.736,
+   "cam": {
+    "lat": 23.9,
+    "lon": 110.2,
+    "alt": 1.58,
+    "tilt": 6
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       22.82,
+       108.37
+      ],
+      [
+       22.78,
+       108.7
+      ],
+      [
+       22.7,
+       108.95
+      ],
+      [
+       22.5,
+       108.93
+      ],
+      [
+       22.25,
+       108.78
+      ],
+      [
+       21.98,
+       108.65
+      ],
+      [
+       21.72,
+       108.6
+      ],
+      [
+       21.35,
+       108.45
+      ]
+     ],
+     "color": "yellow",
+     "icon": "ship",
+     "dur": 1.8,
+     "hold": 2,
+     "at": 17.62,
+     "t1": 34.83
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Now:",
+     "size": 100,
+     "at": 17.62
+    },
+    {
+     "text": "south to Qinzhou",
+     "size": 60,
+     "weight": 700,
+     "color": "yellow",
+     "at": 17.92
+    }
+   ],
+   "labels": [
+    {
+     "text": "Qinzhou",
+     "marker": "Qinzhou",
+     "dx": 30,
+     "dy": 10,
+     "align": "left",
+     "size": 40,
+     "at": 17.92
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 22.736,
+   "t1": 27.89,
+   "cam": {
+    "lat": 24.0,
+    "lon": 110.6,
+    "alt": 1.66,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Number three",
+     "size": 80,
+     "color": "white",
+     "at": 22.786
+    },
+    {
+     "text": "560+ km",
+     "size": 120,
+     "color": "yellow",
+     "at": 23.086
+    },
+    {
+     "text": "saved on the trip",
+     "size": 58,
+     "weight": 700,
+     "at": 23.386
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 27.89,
+   "t1": 34.83,
+   "cam": {
+    "lat": 22.9,
+    "lon": 108.95,
+    "alt": 1.3,
+    "tilt": 8
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Number two",
+     "size": 80,
+     "color": "white",
+     "at": 27.94
+    },
+    {
+     "text": "72.7 bn yuan",
+     "size": 116,
+     "color": "yellow",
+     "at": 28.24
+    },
+    {
+     "text": "about $10 billion",
+     "size": 58,
+     "weight": 700,
+     "at": 28.54
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "money",
+     "lat": 22.3,
+     "lon": 108.8,
+     "color": "yellow",
+     "size": 44,
+     "at": 28.24
+    }
+   ]
+  },
+  {
+   "t0": 34.83,
+   "t1": 40.783,
+   "cam": {
+    "lat": 22.9,
+    "lon": 108.9,
+    "alt": 1.4,
+    "tilt": 6
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "card": {
+    "kicker": "Beijing says",
+    "text": "A river-to-sea canal",
+    "sub": "none like it built since 1949",
+    "source": "Xinhua",
+    "at": 34.88
+   }
+  },
+  {
+   "t0": 40.783,
+   "t1": 43.79,
+   "cam": {
+    "lat": 22.55,
+    "lon": 108.75,
+    "alt": 1.24,
+    "tilt": 9
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "5,000-tonne",
+     "size": 110,
+     "color": "yellow",
+     "at": 40.833
+    },
+    {
+     "text": "ships fit through",
+     "size": 60,
+     "weight": 700,
+     "at": 41.133
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "ship",
+     "lat": 22.45,
+     "lon": 108.9,
+     "to": {
+      "lat": 22.0,
+      "lon": 108.66
+     },
+     "dur": 3,
+     "color": "white",
+     "size": 32,
+     "label": "5,000 t",
+     "at": 41.133
+    }
+   ]
+  },
+  {
+   "t0": 43.79,
+   "t1": 49.833,
+   "cam": {
+    "lat": 27.0,
+    "lon": 106.2,
+    "alt": 2.25,
+    "tilt": 4
+   },
+   "dots": [
+    "Chengdu",
+    "Chongqing",
+    "Kunming"
+   ],
+   "focus": [
+    "Chengdu",
+    "Chongqing",
+    "Kunming"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       21.6,
+       108.6
+      ],
+      [
+       21.0,
+       108.2
+      ],
+      [
+       20.0,
+       107.6
+      ],
+      [
+       18.0,
+       107.3
+      ],
+      [
+       16.6,
+       108.4
+      ]
+     ],
+     "color": "yellow",
+     "icon": "ship",
+     "dur": 2.0,
+     "hold": 0,
+     "say": "shorter way to Southeast",
+     "at": 46.64,
+     "t1": 49.833
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Inland China",
+     "size": 100,
+     "at": 43.84
+    },
+    {
+     "text": "a shorter way out",
+     "size": 60,
+     "weight": 700,
+     "color": "sky",
+     "at": 44.14
+    }
+   ],
+   "labels": [
+    {
+     "text": "Sichuan",
+     "marker": "Chengdu",
+     "dx": -30,
+     "align": "right",
+     "size": 40,
+     "at": 44.14
+    },
+    {
+     "text": "Chongqing",
+     "marker": "Chongqing",
+     "dx": 30,
+     "align": "left",
+     "size": 40,
+     "at": 44.44
+    },
+    {
+     "text": "Yunnan",
+     "marker": "Kunming",
+     "dx": -30,
+     "align": "right",
+     "size": 40,
+     "at": 44.74
+    }
+   ],
+   "arcs": [
+    {
+     "from": "Chengdu",
+     "to": "Qinzhou",
+     "color": "sky",
+     "at": 44.14
+    },
+    {
+     "from": "Chongqing",
+     "to": "Qinzhou",
+     "color": "sky",
+     "at": 44.14
+    },
+    {
+     "from": "Kunming",
+     "to": "Qinzhou",
+     "color": "sky",
+     "at": 44.14
+    }
+   ],
+   "props": []
+  },
+  {
+   "t0": 49.833,
+   "t1": 56.829,
+   "cam": {
+    "lat": 22.6,
+    "lon": 108.7,
+    "alt": 1.3,
+    "tilt": 8
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Number one",
+     "size": 80,
+     "color": "white",
+     "at": 49.883
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "counter": {
+    "value": 5,
+    "suffix": "m tonnes",
+    "label": "cargo in 100 days",
+    "size": 140,
+    "at": 49.883
+   },
+   "props": [
+    {
+     "icon": "ship",
+     "lat": 21.95,
+     "lon": 108.64,
+     "to": {
+      "lat": 21.45,
+      "lon": 108.5
+     },
+     "dur": 3,
+     "color": "yellow",
+     "size": 32,
+     "at": 50.183
+    }
+   ]
+  },
+  {
+   "t0": 56.829,
+   "t1": 59.084,
+   "cam": {
+    "lat": 22.9,
+    "lon": 108.85,
+    "alt": 1.4,
+    "tilt": 6
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "chart": {
+    "type": "bar",
+    "title": "Pinglu Canal cargo, 2026",
+    "unit": "million tonnes",
+    "points": [
+     [
+      "Days 1-32",
+      1,
+      "~1m"
+     ],
+     [
+      "Days 33-99",
+      4,
+      "~4m"
+     ]
+    ],
+    "suffix": "m",
+    "highlight": 1,
+    "color": "yellow",
+    "source": "https://www.globaltimes.cn/page/202612/1376861.shtml",
+    "at": 56.879
+   }
+  },
+  {
+   "t0": 59.084,
+   "t1": 62.51,
+   "cam": {
+    "lat": 23.4,
+    "lon": 109.6,
+    "alt": 1.55,
+    "tilt": 6,
+    "push": 0.02
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       22.82,
+       108.37
+      ],
+      [
+       22.78,
+       108.7
+      ],
+      [
+       22.7,
+       108.95
+      ],
+      [
+       22.5,
+       108.93
+      ],
+      [
+       22.25,
+       108.78
+      ],
+      [
+       21.98,
+       108.65
+      ],
+      [
+       21.72,
+       108.6
+      ],
+      [
+       21.35,
+       108.45
+      ]
+     ],
+     "color": "yellow",
+     "icon": "ship",
+     "dur": 1.6,
+     "hold": 0,
+     "at": 59.134,
+     "t1": 63.51
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "4 million tonnes",
+     "size": 104,
+     "color": "red",
+     "at": 59.134
+    },
+    {
+     "text": "in about two months",
+     "size": 60,
+     "weight": 700,
+     "at": 59.434
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "ship",
+     "lat": 21.7,
+     "lon": 108.61,
+     "to": {
+      "lat": 21.3,
+      "lon": 108.4
+     },
+     "dur": 3,
+     "color": "white",
+     "size": 32,
+     "at": 59.434
+    }
+   ]
+  }
+ ],
+ "cams": [
+  {
+   "t0": 0.0,
+   "cam": {
+    "lat": 23.0,
+    "lon": 108.75,
+    "alt": 1.28,
+    "tilt": 8,
+    "push": 0.022
+   }
+  },
+  {
+   "t0": 4.002,
+   "cam": {
+    "lat": 22.9,
+    "lon": 108.9,
+    "alt": 1.34,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 6.93,
+   "cam": {
+    "lat": 22.6,
+    "lon": 108.7,
+    "alt": 1.25,
+    "tilt": 9
+   }
+  },
+  {
+   "t0": 9.277,
+   "cam": {
+    "lat": 23.1,
+    "lon": 108.85,
+    "alt": 1.32,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 12.336,
+   "cam": {
+    "lat": 24.3,
+    "lon": 110.9,
+    "alt": 1.62,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 16.413,
+   "cam": {
+    "lat": 23.9,
+    "lon": 111.8,
+    "alt": 1.55,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 17.57,
+   "cam": {
+    "lat": 23.9,
+    "lon": 110.2,
+    "alt": 1.58,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 20.467,
+   "cam": {
+    "lat": 23.3,
+    "lon": 109.6,
+    "alt": 1.5,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 22.736,
+   "cam": {
+    "lat": 24.0,
+    "lon": 110.6,
+    "alt": 1.66,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 25.58,
+   "cam": {
+    "lat": 23.6,
+    "lon": 110.0,
+    "alt": 1.58,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 27.89,
+   "cam": {
+    "lat": 22.9,
+    "lon": 108.95,
+    "alt": 1.3,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 32.067,
+   "cam": {
+    "lat": 22.8,
+    "lon": 108.8,
+    "alt": 1.24,
+    "tilt": 9
+   }
+  },
+  {
+   "t0": 34.83,
+   "cam": {
+    "lat": 22.9,
+    "lon": 108.9,
+    "alt": 1.4,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 38.107,
+   "cam": {
+    "lat": 23.2,
+    "lon": 109.2,
+    "alt": 1.5,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 40.783,
+   "cam": {
+    "lat": 22.55,
+    "lon": 108.75,
+    "alt": 1.24,
+    "tilt": 9
+   }
+  },
+  {
+   "t0": 43.79,
+   "cam": {
+    "lat": 27.0,
+    "lon": 106.2,
+    "alt": 2.25,
+    "tilt": 4
+   }
+  },
+  {
+   "t0": 46.64,
+   "cam": {
+    "lat": 21.8,
+    "lon": 107.9,
+    "alt": 1.95,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 49.833,
+   "cam": {
+    "lat": 22.6,
+    "lon": 108.7,
+    "alt": 1.3,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 52.52,
+   "cam": {
+    "lat": 22.3,
+    "lon": 108.6,
+    "alt": 1.24,
+    "tilt": 9
+   }
+  },
+  {
+   "t0": 56.829,
+   "cam": {
+    "lat": 22.9,
+    "lon": 108.85,
+    "alt": 1.4,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 59.084,
+   "cam": {
+    "lat": 23.4,
+    "lon": 109.6,
+    "alt": 1.55,
+    "tilt": 6,
+    "push": 0.02
+   }
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.45,
+   "t1": 1.03,
+   "words": [
+    {
+     "w": "Three",
+     "t": 0.45
+    },
+    {
+     "w": "numbers",
+     "t": 0.55
+    }
+   ]
+  },
+  {
+   "t0": 1.03,
+   "t1": 2.07,
+   "words": [
+    {
+     "w": "explain",
+     "t": 1.03
+    },
+    {
+     "w": "China's",
+     "t": 1.53
+    }
+   ]
+  },
+  {
+   "t0": 2.07,
+   "t1": 3.39,
+   "words": [
+    {
+     "w": "new",
+     "t": 2.07
+    },
+    {
+     "w": "canal",
+     "t": 2.343
+    }
+   ]
+  },
+  {
+   "t0": 4.122,
+   "t1": 4.67,
+   "words": [
+    {
+     "w": "This",
+     "t": 4.122
+    },
+    {
+     "w": "is",
+     "t": 4.49
+    }
+   ]
+  },
+  {
+   "t0": 4.67,
+   "t1": 5.903,
+   "words": [
+    {
+     "w": "the",
+     "t": 4.67
+    },
+    {
+     "w": "Pinglu",
+     "t": 4.81
+    },
+    {
+     "w": "Canal",
+     "t": 5.37
+    }
+   ]
+  },
+  {
+   "t0": 5.903,
+   "t1": 7.05,
+   "words": [
+    {
+     "w": "in",
+     "t": 5.903
+    },
+    {
+     "w": "Guangxi",
+     "t": 6.077
+    }
+   ]
+  },
+  {
+   "t0": 7.05,
+   "t1": 7.947,
+   "words": [
+    {
+     "w": "It",
+     "t": 7.05
+    },
+    {
+     "w": "opened",
+     "t": 7.427
+    },
+    {
+     "w": "on",
+     "t": 7.797
+    }
+   ]
+  },
+  {
+   "t0": 7.906,
+   "t1": 9.397,
+   "words": [
+    {
+     "w": "September",
+     "t": 7.906
+    },
+    {
+     "w": "sixteenth",
+     "t": 8.51
+    }
+   ]
+  },
+  {
+   "t0": 9.397,
+   "t1": 10.71,
+   "words": [
+    {
+     "w": "It",
+     "t": 9.397
+    },
+    {
+     "w": "runs",
+     "t": 9.85
+    },
+    {
+     "w": "one",
+     "t": 10.23
+    },
+    {
+     "w": "hundred",
+     "t": 10.44
+    }
+   ]
+  },
+  {
+   "t0": 10.71,
+   "t1": 11.443,
+   "words": [
+    {
+     "w": "and",
+     "t": 10.71
+    },
+    {
+     "w": "thirty-four",
+     "t": 10.913
+    }
+   ]
+  },
+  {
+   "t0": 11.443,
+   "t1": 12.456,
+   "words": [
+    {
+     "w": "kilometres",
+     "t": 11.443
+    }
+   ]
+  },
+  {
+   "t0": 12.456,
+   "t1": 13.663,
+   "words": [
+    {
+     "w": "Before",
+     "t": 12.456
+    },
+    {
+     "w": "it",
+     "t": 13.263
+    }
+   ]
+  },
+  {
+   "t0": 13.663,
+   "t1": 14.17,
+   "words": [
+    {
+     "w": "goods",
+     "t": 13.663
+    },
+    {
+     "w": "from",
+     "t": 13.962
+    }
+   ]
+  },
+  {
+   "t0": 14.17,
+   "t1": 15.583,
+   "words": [
+    {
+     "w": "Nanning",
+     "t": 14.17
+    },
+    {
+     "w": "sailed",
+     "t": 14.867
+    },
+    {
+     "w": "east",
+     "t": 15.274
+    }
+   ]
+  },
+  {
+   "t0": 15.583,
+   "t1": 16.613,
+   "words": [
+    {
+     "w": "to",
+     "t": 15.583
+    },
+    {
+     "w": "Guangzhou",
+     "t": 15.757
+    },
+    {
+     "w": "to",
+     "t": 16.463
+    }
+   ]
+  },
+  {
+   "t0": 16.61,
+   "t1": 17.69,
+   "words": [
+    {
+     "w": "reach",
+     "t": 16.61
+    },
+    {
+     "w": "the",
+     "t": 16.83
+    },
+    {
+     "w": "sea",
+     "t": 17.01
+    }
+   ]
+  },
+  {
+   "t0": 17.69,
+   "t1": 18.97,
+   "words": [
+    {
+     "w": "Now",
+     "t": 17.69
+    },
+    {
+     "w": "they",
+     "t": 18.458
+    },
+    {
+     "w": "cut",
+     "t": 18.71
+    }
+   ]
+  },
+  {
+   "t0": 18.97,
+   "t1": 20.517,
+   "words": [
+    {
+     "w": "south",
+     "t": 18.97
+    },
+    {
+     "w": "to",
+     "t": 19.423
+    },
+    {
+     "w": "Qinzhou",
+     "t": 19.61
+    }
+   ]
+  },
+  {
+   "t0": 20.517,
+   "t1": 22.35,
+   "words": [
+    {
+     "w": "on",
+     "t": 20.517
+    },
+    {
+     "w": "the",
+     "t": 20.59
+    },
+    {
+     "w": "Beibu",
+     "t": 20.73
+    },
+    {
+     "w": "Gulf",
+     "t": 21.322
+    }
+   ]
+  },
+  {
+   "t0": 22.856,
+   "t1": 24.074,
+   "words": [
+    {
+     "w": "Number",
+     "t": 22.856
+    },
+    {
+     "w": "three",
+     "t": 22.983
+    }
+   ]
+  },
+  {
+   "t0": 24.074,
+   "t1": 24.71,
+   "words": [
+    {
+     "w": "five",
+     "t": 24.074
+    },
+    {
+     "w": "hundred",
+     "t": 24.37
+    }
+   ]
+  },
+  {
+   "t0": 24.71,
+   "t1": 25.63,
+   "words": [
+    {
+     "w": "and",
+     "t": 24.71
+    },
+    {
+     "w": "sixty",
+     "t": 24.97
+    }
+   ]
+  },
+  {
+   "t0": 25.63,
+   "t1": 27.103,
+   "words": [
+    {
+     "w": "Kilometres",
+     "t": 25.63
+    },
+    {
+     "w": "saved",
+     "t": 26.65
+    }
+   ]
+  },
+  {
+   "t0": 27.103,
+   "t1": 28.01,
+   "words": [
+    {
+     "w": "on",
+     "t": 27.103
+    },
+    {
+     "w": "the",
+     "t": 27.23
+    },
+    {
+     "w": "trip",
+     "t": 27.386
+    }
+   ]
+  },
+  {
+   "t0": 28.01,
+   "t1": 29.63,
+   "words": [
+    {
+     "w": "Number",
+     "t": 28.01
+    },
+    {
+     "w": "two",
+     "t": 29.07
+    }
+   ]
+  },
+  {
+   "t0": 29.63,
+   "t1": 30.66,
+   "words": [
+    {
+     "w": "seventy-three",
+     "t": 29.63
+    }
+   ]
+  },
+  {
+   "t0": 30.66,
+   "t1": 32.117,
+   "words": [
+    {
+     "w": "billion",
+     "t": 30.66
+    },
+    {
+     "w": "yuan",
+     "t": 31.402
+    }
+   ]
+  },
+  {
+   "t0": 32.117,
+   "t1": 33.66,
+   "words": [
+    {
+     "w": "About",
+     "t": 32.117
+    },
+    {
+     "w": "ten",
+     "t": 32.75
+    },
+    {
+     "w": "billion",
+     "t": 33.12
+    }
+   ]
+  },
+  {
+   "t0": 33.66,
+   "t1": 34.95,
+   "words": [
+    {
+     "w": "dollars",
+     "t": 33.66
+    },
+    {
+     "w": "to",
+     "t": 34.063
+    },
+    {
+     "w": "build",
+     "t": 34.25
+    }
+   ]
+  },
+  {
+   "t0": 34.95,
+   "t1": 36.623,
+   "words": [
+    {
+     "w": "Beijing",
+     "t": 34.95
+    },
+    {
+     "w": "calls",
+     "t": 35.983
+    },
+    {
+     "w": "it",
+     "t": 36.277
+    },
+    {
+     "w": "its",
+     "t": 36.39
+    }
+   ]
+  },
+  {
+   "t0": 36.623,
+   "t1": 37.857,
+   "words": [
+    {
+     "w": "first",
+     "t": 36.623
+    },
+    {
+     "w": "river-to-sea",
+     "t": 36.943
+    }
+   ]
+  },
+  {
+   "t0": 37.857,
+   "t1": 38.534,
+   "words": [
+    {
+     "w": "canal",
+     "t": 37.857
+    },
+    {
+     "w": "since",
+     "t": 38.157
+    }
+   ]
+  },
+  {
+   "t0": 38.534,
+   "t1": 40.35,
+   "words": [
+    {
+     "w": "nineteen",
+     "t": 38.534
+    },
+    {
+     "w": "forty-nine",
+     "t": 38.957
+    }
+   ]
+  },
+  {
+   "t0": 40.903,
+   "t1": 41.21,
+   "words": [
+    {
+     "w": "Ships",
+     "t": 40.903
+    },
+    {
+     "w": "up",
+     "t": 41.023
+    }
+   ]
+  },
+  {
+   "t0": 41.21,
+   "t1": 42.17,
+   "words": [
+    {
+     "w": "to",
+     "t": 41.21
+    },
+    {
+     "w": "five",
+     "t": 41.418
+    },
+    {
+     "w": "thousand",
+     "t": 41.663
+    }
+   ]
+  },
+  {
+   "t0": 42.17,
+   "t1": 43.91,
+   "words": [
+    {
+     "w": "tonnes",
+     "t": 42.17
+    },
+    {
+     "w": "fit",
+     "t": 42.71
+    },
+    {
+     "w": "through",
+     "t": 42.95
+    }
+   ]
+  },
+  {
+   "t0": 43.91,
+   "t1": 44.677,
+   "words": [
+    {
+     "w": "Sichuan",
+     "t": 43.91
+    }
+   ]
+  },
+  {
+   "t0": 44.677,
+   "t1": 46.31,
+   "words": [
+    {
+     "w": "Chongqing",
+     "t": 44.677
+    },
+    {
+     "w": "and",
+     "t": 45.43
+    },
+    {
+     "w": "Yunnan",
+     "t": 45.65
+    }
+   ]
+  },
+  {
+   "t0": 46.31,
+   "t1": 47.343,
+   "words": [
+    {
+     "w": "get",
+     "t": 46.31
+    },
+    {
+     "w": "a",
+     "t": 46.57
+    },
+    {
+     "w": "shorter",
+     "t": 46.69
+    },
+    {
+     "w": "way",
+     "t": 47.05
+    }
+   ]
+  },
+  {
+   "t0": 47.343,
+   "t1": 49.097,
+   "words": [
+    {
+     "w": "to",
+     "t": 47.343
+    },
+    {
+     "w": "Southeast",
+     "t": 47.514
+    },
+    {
+     "w": "Asia",
+     "t": 48.186
+    }
+   ]
+  },
+  {
+   "t0": 49.953,
+   "t1": 50.906,
+   "words": [
+    {
+     "w": "Number",
+     "t": 49.953
+    },
+    {
+     "w": "one",
+     "t": 50.21
+    }
+   ]
+  },
+  {
+   "t0": 50.906,
+   "t1": 52.57,
+   "words": [
+    {
+     "w": "five",
+     "t": 50.906
+    },
+    {
+     "w": "million",
+     "t": 51.69
+    }
+   ]
+  },
+  {
+   "t0": 52.57,
+   "t1": 53.627,
+   "words": [
+    {
+     "w": "Tonnes",
+     "t": 52.57
+    },
+    {
+     "w": "of",
+     "t": 53.477
+    }
+   ]
+  },
+  {
+   "t0": 53.623,
+   "t1": 54.543,
+   "words": [
+    {
+     "w": "cargo",
+     "t": 53.623
+    },
+    {
+     "w": "in",
+     "t": 54.143
+    },
+    {
+     "w": "its",
+     "t": 54.31
+    }
+   ]
+  },
+  {
+   "t0": 54.543,
+   "t1": 56.87,
+   "words": [
+    {
+     "w": "first",
+     "t": 54.543
+    },
+    {
+     "w": "hundred",
+     "t": 54.86
+    },
+    {
+     "w": "days",
+     "t": 55.338
+    }
+   ]
+  },
+  {
+   "t0": 56.949,
+   "t1": 57.827,
+   "words": [
+    {
+     "w": "The",
+     "t": 56.949
+    },
+    {
+     "w": "first",
+     "t": 57.019
+    },
+    {
+     "w": "million",
+     "t": 57.289
+    }
+   ]
+  },
+  {
+   "t0": 57.827,
+   "t1": 59.204,
+   "words": [
+    {
+     "w": "took",
+     "t": 57.827
+    },
+    {
+     "w": "a",
+     "t": 58.059
+    },
+    {
+     "w": "month",
+     "t": 58.179
+    }
+   ]
+  },
+  {
+   "t0": 59.204,
+   "t1": 60.486,
+   "words": [
+    {
+     "w": "The",
+     "t": 59.204
+    },
+    {
+     "w": "next",
+     "t": 59.267
+    },
+    {
+     "w": "four",
+     "t": 59.539
+    },
+    {
+     "w": "took",
+     "t": 59.971
+    }
+   ]
+  },
+  {
+   "t0": 60.486,
+   "t1": 62.119,
+   "words": [
+    {
+     "w": "about",
+     "t": 60.486
+    },
+    {
+     "w": "two",
+     "t": 60.859
+    },
+    {
+     "w": "months",
+     "t": 61.059
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.35,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 3.9,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 4.35,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 6.83,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 7.28,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 9.18,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 9.63,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 10.73,
+   "sfx": "impact",
+   "gain": 0.3
+  },
+  {
+   "t": 12.24,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 12.69,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 17.47,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 17.92,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 22.64,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 23.09,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 27.79,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 28.24,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 34.73,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 40.68,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 41.13,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 43.69,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 44.14,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 44.74,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 46.64,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 49.73,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 50.18,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 51.28,
+   "sfx": "impact",
+   "gain": 0.3
+  },
+  {
+   "t": 56.73,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 58.98,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 59.18,
+   "sfx": "impact",
+   "gain": 0.4
+  },
+  {
+   "t": 59.43,
+   "sfx": "data_tick",
+   "gain": 0.22
+  }
+ ],
+ "thumbnail": {
+  "lines": [
+   {
+    "text": "CHINA'S NEW",
+    "color": "white",
+    "size": 130
+   },
+   {
+    "text": "SEA SHORTCUT",
+    "color": "yellow",
+    "size": 150
+   }
+  ],
+  "at": 19.17
+ },
+ "patches": [
+  {
+   "file": "hires_0.jpg",
+   "lat0": 5.800000000000001,
+   "lat1": 43.0,
+   "lon0": 88.24278019785024,
+   "lon1": 125.13235782041953
+  }
+ ]
+}
