@@ -1,0 +1,2410 @@
+{
+ "id": "2026-12-26-a",
+ "title": "The railway back to Medina",
+ "kind": "short",
+ "chapters": [],
+ "duration": 66.67,
+ "bgm": "docu_drone",
+ "markers": [
+  {
+   "name": "Riyadh",
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "color": "white"
+  },
+  {
+   "name": "Damascus",
+   "lat": 33.5138,
+   "lon": 36.2765,
+   "color": "sky"
+  },
+  {
+   "name": "Amman",
+   "lat": 31.9454,
+   "lon": 35.9284,
+   "color": "sky"
+  },
+  {
+   "name": "Medina",
+   "lat": 24.4672,
+   "lon": 39.6024,
+   "color": "yellow"
+  },
+  {
+   "name": "Istanbul",
+   "lat": 41.0082,
+   "lon": 28.9784,
+   "color": "white"
+  },
+  {
+   "name": "Al-Haditha",
+   "lat": 31.46,
+   "lon": 37.14,
+   "color": "green"
+  },
+  {
+   "name": "Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "color": "orange"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.0,
+   "t1": 4.01,
+   "cam": {
+    "lat": 26.0,
+    "lon": 46.7,
+    "alt": 1.3,
+    "tilt": 8,
+    "push": 0.02
+   },
+   "dots": [
+    "Riyadh"
+   ],
+   "focus": [
+    "Riyadh"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "682",
+     "color": "green",
+     "alpha": 0.18,
+     "at": 0.05
+    }
+   ],
+   "flags": [],
+   "routes": [],
+   "areas": [
+    {
+     "lat": 24.7136,
+     "lon": 46.6753,
+     "radius": 0.4,
+     "to": 1.0,
+     "color": "white",
+     "alpha": 0.22,
+     "hold": 0,
+     "at": 0.05,
+     "t1": 4.01
+    }
+   ],
+   "headline": [
+    {
+     "text": "22 December 2026",
+     "size": 104,
+     "color": "sky",
+     "at": 0.05
+    },
+    {
+     "text": "Saudi cabinet, Riyadh",
+     "size": 58,
+     "weight": 700,
+     "flag": "sa",
+     "at": 0.35
+    }
+   ],
+   "labels": [
+    {
+     "text": "Riyadh",
+     "marker": "Riyadh",
+     "dx": 36,
+     "dy": -18,
+     "align": "left",
+     "size": 44,
+     "at": 0.35
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 4.01,
+   "t1": 7.599,
+   "cam": {
+    "lat": 27.0,
+    "lon": 45.0,
+    "alt": 1.6,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "card": {
+    "kicker": "Saudi cabinet, 22 Dec",
+    "text": "\"a railway cooperation memorandum with Syria\"",
+    "source": "Saudi Press Agency",
+    "at": 4.06
+   }
+  },
+  {
+   "t0": 7.599,
+   "t1": 13.249,
+   "cam": {
+    "lat": 31.5,
+    "lon": 41.0,
+    "alt": 2.2,
+    "tilt": 5
+   },
+   "dots": [
+    "Damascus"
+   ],
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [
+    {
+     "code": "sy",
+     "marker": "Damascus",
+     "size": 80,
+     "dx": 0,
+     "dy": -20,
+     "say": "trains in Syria",
+     "at": 9.1
+    }
+   ],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Why would Riyadh",
+     "size": 100,
+     "at": 7.649
+    },
+    {
+     "text": "care about Syria's trains?",
+     "size": 60,
+     "weight": 700,
+     "color": "sky",
+     "at": 7.949
+    }
+   ],
+   "labels": [],
+   "arcs": [
+    {
+     "from": "Riyadh",
+     "to": "Damascus",
+     "color": "yellow",
+     "say": "trains in Syria",
+     "at": 9.1
+    }
+   ],
+   "props": []
+  },
+  {
+   "t0": 13.249,
+   "t1": 17.042,
+   "cam": {
+    "lat": 31.0,
+    "lon": 37.6,
+    "alt": 2.3,
+    "tilt": 5
+   },
+   "dots": [
+    "Medina",
+    "Amman"
+   ],
+   "focus": [
+    "Medina"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       33.5138,
+       36.2765
+      ],
+      [
+       32.62,
+       36.1
+      ],
+      [
+       31.9454,
+       35.9284
+      ],
+      [
+       31.24,
+       36.04
+      ],
+      [
+       30.19,
+       35.73
+      ],
+      [
+       29.33,
+       36.0
+      ],
+      [
+       28.38,
+       36.57
+      ],
+      [
+       26.81,
+       37.95
+      ],
+      [
+       25.6,
+       38.9
+      ],
+      [
+       24.4672,
+       39.6024
+      ]
+     ],
+     "color": "yellow",
+     "icon": "train",
+     "dur": 2.2,
+     "hold": 2,
+     "size": 30,
+     "at": 13.299,
+     "t1": 26.142
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "1908",
+     "size": 120,
+     "color": "yellow",
+     "at": 13.299
+    },
+    {
+     "text": "Hejaz Railway reaches Medina",
+     "size": 56,
+     "weight": 700,
+     "at": 13.599
+    }
+   ],
+   "labels": [
+    {
+     "text": "Damascus",
+     "marker": "Damascus",
+     "dx": 34,
+     "dy": -16,
+     "align": "left",
+     "size": 40,
+     "at": 13.599
+    },
+    {
+     "text": "Medina",
+     "marker": "Medina",
+     "dx": 34,
+     "dy": 18,
+     "align": "left",
+     "size": 40,
+     "at": 13.899
+    },
+    {
+     "text": "~1,300 km",
+     "lat": 28.6,
+     "lon": 39.4,
+     "color": "yellow",
+     "size": 42,
+     "at": 14.199
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 17.042,
+   "t1": 21.084,
+   "cam": {
+    "lat": 30.0,
+    "lon": 38.0,
+    "alt": 2.1,
+    "tilt": 5
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "compare": {
+    "title": "Damascus to Medina",
+    "rows": [
+     {
+      "label": "Before the railway",
+      "value": 40,
+      "display": "40 days",
+      "color": "white",
+      "at": 17.092
+     },
+     {
+      "label": "By train",
+      "value": 5,
+      "display": "under 1 week",
+      "color": "yellow",
+      "at": 17.392
+     }
+    ]
+   },
+   "props": []
+  },
+  {
+   "t0": 21.084,
+   "t1": 26.142,
+   "cam": {
+    "lat": 30.4,
+    "lon": 36.6,
+    "alt": 1.55,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [
+    {
+     "text": "World War One",
+     "size": 104,
+     "color": "yellow",
+     "at": 21.134
+    },
+    {
+     "text": "Raids on the line",
+     "size": 60,
+     "weight": 700,
+     "at": 21.434
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "warning",
+     "lat": 29.33,
+     "lon": 36.0,
+     "color": "orange",
+     "size": 40,
+     "say": "Arab Revolt raiders",
+     "at": 22.452
+    },
+    {
+     "icon": "warning",
+     "lat": 28.38,
+     "lon": 36.57,
+     "color": "orange",
+     "size": 40,
+     "say": "kept attacking it",
+     "at": 24.996
+    }
+   ]
+  },
+  {
+   "t0": 26.142,
+   "t1": 31.282,
+   "cam": {
+    "lat": 28.2,
+    "lon": 38.2,
+    "alt": 1.75,
+    "tilt": 6
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "682",
+     "color": "green",
+     "alpha": 0.2,
+     "at": 26.192
+    }
+   ],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       29.33,
+       36.0
+      ],
+      [
+       28.38,
+       36.57
+      ],
+      [
+       26.81,
+       37.95
+      ],
+      [
+       25.6,
+       38.9
+      ],
+      [
+       24.4672,
+       39.6024
+      ]
+     ],
+     "color": "white",
+     "icon": false,
+     "dur": 1.5,
+     "dashed": true,
+     "at": 26.192,
+     "t1": 31.282
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Saudi stretch",
+     "size": 104,
+     "at": 26.192
+    },
+    {
+     "text": "Silent for ~100 years",
+     "size": 60,
+     "weight": 700,
+     "color": "sky",
+     "at": 26.492
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 31.282,
+   "t1": 38.715,
+   "cam": {
+    "lat": 34.6,
+    "lon": 36.6,
+    "alt": 1.5,
+    "tilt": 7
+   },
+   "dots": null,
+   "focus": [
+    "Damascus"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [
+    {
+     "code": "tr",
+     "lat": 37.2,
+     "lon": 37.6,
+     "size": 80,
+     "say": "Turkey",
+     "at": 32.829
+    },
+    {
+     "code": "sy",
+     "lat": 34.9,
+     "lon": 38.2,
+     "size": 80,
+     "say": "Syria and Jordan",
+     "at": 33.972
+    },
+    {
+     "code": "jo",
+     "lat": 31.7,
+     "lon": 36.8,
+     "size": 80,
+     "say": "and Jordan",
+     "at": 34.432
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       33.5138,
+       36.2765
+      ],
+      [
+       33.0,
+       36.15
+      ],
+      [
+       32.62,
+       36.1
+      ],
+      [
+       32.52,
+       36.2
+      ]
+     ],
+     "color": "sky",
+     "icon": "train",
+     "dur": 1.6,
+     "hold": 0,
+     "size": 28,
+     "say": "restore its Syrian sections",
+     "at": 36.842,
+     "t1": 38.715
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "2 December 2026",
+     "size": 104,
+     "color": "sky",
+     "at": 31.332
+    },
+    {
+     "text": "Deal signed in Damascus",
+     "size": 58,
+     "weight": 700,
+     "at": 31.632
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 38.715,
+   "t1": 42.462,
+   "cam": {
+    "lat": 32.9,
+    "lon": 38.0,
+    "alt": 1.7,
+    "tilt": 6
+   },
+   "dots": [
+    "Al-Haditha"
+   ],
+   "focus": [
+    "Al-Haditha"
+   ],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [
+    {
+     "id": "400",
+     "color": "sky",
+     "alpha": 0.2,
+     "say": "Jordanian border",
+     "at": 41.229
+    }
+   ],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       29.97,
+       40.2
+      ],
+      [
+       30.9,
+       38.6
+      ],
+      [
+       31.33,
+       37.34
+      ],
+      [
+       31.46,
+       37.14
+      ]
+     ],
+     "color": "green",
+     "icon": "train",
+     "dur": 1.8,
+     "hold": 0,
+     "size": 28,
+     "at": 38.765,
+     "t1": 42.462
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Saudi rail",
+     "size": 104,
+     "color": "green",
+     "at": 38.765
+    },
+    {
+     "text": "already at Jordan's border",
+     "size": 58,
+     "weight": 700,
+     "at": 39.065
+    }
+   ],
+   "labels": [
+    {
+     "text": "Al-Haditha",
+     "marker": "Al-Haditha",
+     "dx": 34,
+     "dy": 20,
+     "align": "left",
+     "size": 40,
+     "at": 39.065
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 42.462,
+   "t1": 48.198,
+   "cam": {
+    "lat": 34.5,
+    "lon": 38.5,
+    "alt": 3.0,
+    "tilt": 4
+   },
+   "dots": [
+    "Istanbul"
+   ],
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       24.7136,
+       46.6753
+      ],
+      [
+       26.33,
+       43.97
+      ],
+      [
+       27.52,
+       41.69
+      ],
+      [
+       29.97,
+       40.2
+      ],
+      [
+       31.33,
+       37.34
+      ],
+      [
+       31.46,
+       37.14
+      ],
+      [
+       31.9454,
+       35.9284
+      ],
+      [
+       32.62,
+       36.1
+      ],
+      [
+       33.5138,
+       36.2765
+      ],
+      [
+       34.73,
+       36.71
+      ],
+      [
+       35.13,
+       36.75
+      ],
+      [
+       36.2,
+       37.16
+      ],
+      [
+       37.07,
+       37.38
+      ],
+      [
+       38.72,
+       35.48
+      ],
+      [
+       39.93,
+       32.86
+      ],
+      [
+       40.6,
+       30.4
+      ],
+      [
+       41.0082,
+       28.9784
+      ]
+     ],
+     "color": "yellow",
+     "icon": "train",
+     "dur": 1.5,
+     "hold": 0,
+     "size": 30,
+     "at": 42.512,
+     "t1": 48.198
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Gulf to Europe",
+     "size": 104,
+     "color": "yellow",
+     "at": 42.512
+    },
+    {
+     "text": "by land",
+     "size": 64,
+     "weight": 700,
+     "at": 42.812
+    }
+   ],
+   "labels": [
+    {
+     "text": "Istanbul",
+     "marker": "Istanbul",
+     "dx": -30,
+     "dy": -18,
+     "align": "right",
+     "size": 40,
+     "at": 42.812
+    },
+    {
+     "text": "Riyadh",
+     "marker": "Riyadh",
+     "dx": 34,
+     "dy": 18,
+     "align": "left",
+     "size": 40,
+     "at": 43.112
+    }
+   ],
+   "arcs": [],
+   "props": []
+  },
+  {
+   "t0": 48.198,
+   "t1": 54.604,
+   "cam": {
+    "lat": 25.0,
+    "lon": 47.0,
+    "alt": 3.0,
+    "tilt": 4
+   },
+   "dots": [
+    "Hormuz"
+   ],
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       29.0,
+       48.6
+      ],
+      [
+       27.6,
+       50.6
+      ],
+      [
+       26.3,
+       53.5
+      ],
+      [
+       26.57,
+       56.25
+      ],
+      [
+       24.8,
+       58.6
+      ],
+      [
+       21.5,
+       60.0
+      ],
+      [
+       16.5,
+       55.5
+      ],
+      [
+       13.2,
+       49.5
+      ],
+      [
+       12.6,
+       43.4
+      ],
+      [
+       15.5,
+       41.8
+      ],
+      [
+       20.5,
+       38.6
+      ],
+      [
+       25.5,
+       35.6
+      ],
+      [
+       27.9,
+       33.7
+      ],
+      [
+       29.9,
+       32.55
+      ]
+     ],
+     "color": "orange",
+     "icon": "tanker",
+     "dur": 2.4,
+     "dashed": true,
+     "hold": 0,
+     "size": 30,
+     "at": 48.248,
+     "t1": 54.604
+    }
+   ],
+   "areas": [],
+   "headline": [
+    {
+     "text": "Hormuz crisis",
+     "size": 104,
+     "color": "orange",
+     "at": 48.248
+    },
+    {
+     "text": "Gulf sea trade exposed",
+     "size": 58,
+     "weight": 700,
+     "at": 48.548
+    }
+   ],
+   "labels": [
+    {
+     "text": "Hormuz",
+     "marker": "Hormuz",
+     "dx": 30,
+     "dy": 26,
+     "align": "left",
+     "size": 40,
+     "at": 48.548
+    }
+   ],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "warning",
+     "lat": 27.6,
+     "lon": 56.4,
+     "color": "red",
+     "size": 42,
+     "say": "Hormuz crisis",
+     "at": 49.876
+    }
+   ]
+  },
+  {
+   "t0": 54.604,
+   "t1": 59.504,
+   "cam": {
+    "lat": 33.6,
+    "lon": 36.8,
+    "alt": 1.6,
+    "tilt": 6
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "counter": {
+    "value": 400,
+    "prefix": "~",
+    "suffix": " km",
+    "label": "of track needing work in Syria and Jordan",
+    "size": 150,
+    "at": 54.654
+   },
+   "props": [
+    {
+     "icon": "factory",
+     "lat": 32.9,
+     "lon": 36.2,
+     "color": "sky",
+     "size": 38,
+     "at": 54.954
+    }
+   ]
+  },
+  {
+   "t0": 59.504,
+   "t1": 62.844,
+   "cam": {
+    "lat": 33.0,
+    "lon": 37.5,
+    "alt": 1.9,
+    "tilt": 4
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [],
+   "areas": [],
+   "headline": [],
+   "labels": [],
+   "arcs": [],
+   "props": [],
+   "list": {
+    "title": "Still open",
+    "items": [
+     {
+      "text": "Who pays for the full corridor",
+      "at": 59.554
+     },
+     {
+      "text": "Saudi funds: not committed yet",
+      "at": 59.854
+     }
+    ]
+   }
+  },
+  {
+   "t0": 62.844,
+   "t1": 66.67,
+   "cam": {
+    "lat": 33.5,
+    "lon": 36.2,
+    "alt": 1.27,
+    "tilt": 8
+   },
+   "dots": null,
+   "focus": [],
+   "dimOthers": false,
+   "outline": [],
+   "fill": [],
+   "flags": [],
+   "routes": [
+    {
+     "points": [
+      [
+       33.5138,
+       36.2765
+      ],
+      [
+       33.0,
+       36.15
+      ],
+      [
+       32.62,
+       36.1
+      ],
+      [
+       32.52,
+       36.2
+      ]
+     ],
+     "color": "red",
+     "icon": false,
+     "dur": 1.2,
+     "dashed": true,
+     "at": 62.894,
+     "t1": 67.67
+    }
+   ],
+   "areas": [
+    {
+     "lat": 32.9,
+     "lon": 36.15,
+     "radius": 0.25,
+     "to": 0.5,
+     "color": "red",
+     "alpha": 0.22,
+     "at": 62.894,
+     "t1": 67.67
+    }
+   ],
+   "headline": [
+    {
+     "text": "Watch this gap",
+     "size": 104,
+     "at": 62.894
+    },
+    {
+     "text": "southern Syria",
+     "size": 64,
+     "weight": 700,
+     "color": "red",
+     "at": 63.194
+    }
+   ],
+   "labels": [],
+   "arcs": [],
+   "props": [
+    {
+     "icon": "warning",
+     "lat": 32.62,
+     "lon": 36.1,
+     "color": "red",
+     "size": 40,
+     "at": 63.194
+    }
+   ]
+  }
+ ],
+ "cams": [
+  {
+   "t0": 0.0,
+   "cam": {
+    "lat": 26.0,
+    "lon": 46.7,
+    "alt": 1.3,
+    "tilt": 8,
+    "push": 0.02
+   }
+  },
+  {
+   "t0": 2.724,
+   "cam": {
+    "lat": 25.6,
+    "lon": 46.2,
+    "alt": 1.24,
+    "tilt": 9
+   }
+  },
+  {
+   "t0": 4.01,
+   "cam": {
+    "lat": 27.0,
+    "lon": 45.0,
+    "alt": 1.6,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 7.599,
+   "cam": {
+    "lat": 31.5,
+    "lon": 41.0,
+    "alt": 2.2,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 11.443,
+   "cam": {
+    "lat": 32.5,
+    "lon": 38.5,
+    "alt": 2.0,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 13.249,
+   "cam": {
+    "lat": 31.0,
+    "lon": 37.6,
+    "alt": 2.3,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 17.042,
+   "cam": {
+    "lat": 30.0,
+    "lon": 38.0,
+    "alt": 2.1,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 21.084,
+   "cam": {
+    "lat": 30.4,
+    "lon": 36.6,
+    "alt": 1.55,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 24.996,
+   "cam": {
+    "lat": 29.8,
+    "lon": 36.9,
+    "alt": 1.45,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 26.142,
+   "cam": {
+    "lat": 28.2,
+    "lon": 38.2,
+    "alt": 1.75,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 31.282,
+   "cam": {
+    "lat": 34.6,
+    "lon": 36.6,
+    "alt": 1.5,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 35.172,
+   "cam": {
+    "lat": 34.3,
+    "lon": 36.5,
+    "alt": 1.44,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 38.785,
+   "cam": {
+    "lat": 34.0,
+    "lon": 36.4,
+    "alt": 1.38,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 38.715,
+   "cam": {
+    "lat": 32.9,
+    "lon": 38.0,
+    "alt": 1.7,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 42.462,
+   "cam": {
+    "lat": 34.5,
+    "lon": 38.5,
+    "alt": 3.0,
+    "tilt": 4
+   }
+  },
+  {
+   "t0": 45.385,
+   "cam": {
+    "lat": 36.0,
+    "lon": 36.5,
+    "alt": 2.8,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 48.198,
+   "cam": {
+    "lat": 25.0,
+    "lon": 47.0,
+    "alt": 3.0,
+    "tilt": 4
+   }
+  },
+  {
+   "t0": 51.452,
+   "cam": {
+    "lat": 25.5,
+    "lon": 52.0,
+    "alt": 2.6,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 54.604,
+   "cam": {
+    "lat": 33.6,
+    "lon": 36.8,
+    "alt": 1.6,
+    "tilt": 6
+   }
+  },
+  {
+   "t0": 56.278,
+   "cam": {
+    "lat": 33.2,
+    "lon": 36.6,
+    "alt": 1.5,
+    "tilt": 7
+   }
+  },
+  {
+   "t0": 59.504,
+   "cam": {
+    "lat": 33.0,
+    "lon": 37.5,
+    "alt": 1.9,
+    "tilt": 4
+   }
+  },
+  {
+   "t0": 61.074,
+   "cam": {
+    "lat": 33.4,
+    "lon": 37.0,
+    "alt": 1.75,
+    "tilt": 5
+   }
+  },
+  {
+   "t0": 62.844,
+   "cam": {
+    "lat": 33.5,
+    "lon": 36.2,
+    "alt": 1.27,
+    "tilt": 8
+   }
+  },
+  {
+   "t0": 64.328,
+   "cam": {
+    "lat": 33.3,
+    "lon": 36.15,
+    "alt": 1.23,
+    "tilt": 9
+   }
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.389,
+   "t1": 0.933,
+   "words": [
+    {
+     "w": "This",
+     "t": 0.389
+    },
+    {
+     "w": "line",
+     "t": 0.474
+    },
+    {
+     "w": "is",
+     "t": 0.783
+    }
+   ]
+  },
+  {
+   "t0": 0.922,
+   "t1": 2.0,
+   "words": [
+    {
+     "w": "from",
+     "t": 0.922
+    },
+    {
+     "w": "Saudi",
+     "t": 1.117
+    },
+    {
+     "w": "Arabia's",
+     "t": 1.507
+    }
+   ]
+  },
+  {
+   "t0": 2.0,
+   "t1": 3.164,
+   "words": [
+    {
+     "w": "cabinet",
+     "t": 2.0
+    },
+    {
+     "w": "on",
+     "t": 2.57
+    },
+    {
+     "w": "December",
+     "t": 2.774
+    }
+   ]
+  },
+  {
+   "t0": 3.164,
+   "t1": 4.13,
+   "words": [
+    {
+     "w": "twenty-second",
+     "t": 3.164
+    }
+   ]
+  },
+  {
+   "t0": 4.13,
+   "t1": 5.722,
+   "words": [
+    {
+     "w": "A",
+     "t": 4.13
+    },
+    {
+     "w": "railway",
+     "t": 4.4
+    },
+    {
+     "w": "memorandum",
+     "t": 4.963
+    }
+   ]
+  },
+  {
+   "t0": 5.722,
+   "t1": 6.99,
+   "words": [
+    {
+     "w": "with",
+     "t": 5.722
+    },
+    {
+     "w": "Syria",
+     "t": 5.943
+    }
+   ]
+  },
+  {
+   "t0": 7.719,
+   "t1": 8.11,
+   "words": [
+    {
+     "w": "Why",
+     "t": 7.719
+    },
+    {
+     "w": "would",
+     "t": 7.819
+    }
+   ]
+  },
+  {
+   "t0": 8.11,
+   "t1": 9.15,
+   "words": [
+    {
+     "w": "Riyadh",
+     "t": 8.11
+    },
+    {
+     "w": "care",
+     "t": 8.707
+    },
+    {
+     "w": "about",
+     "t": 8.926
+    }
+   ]
+  },
+  {
+   "t0": 9.15,
+   "t1": 11.259,
+   "words": [
+    {
+     "w": "trains",
+     "t": 9.15
+    },
+    {
+     "w": "in",
+     "t": 9.752
+    },
+    {
+     "w": "Syria?",
+     "t": 9.952
+    }
+   ]
+  },
+  {
+   "t0": 11.259,
+   "t1": 11.739,
+   "words": [
+    {
+     "w": "Let's",
+     "t": 11.259
+    },
+    {
+     "w": "follow",
+     "t": 11.493
+    }
+   ]
+  },
+  {
+   "t0": 11.739,
+   "t1": 13.359,
+   "words": [
+    {
+     "w": "the",
+     "t": 11.739
+    },
+    {
+     "w": "clues",
+     "t": 11.952
+    }
+   ]
+  },
+  {
+   "t0": 13.369,
+   "t1": 13.519,
+   "words": [
+    {
+     "w": "In",
+     "t": 13.369
+    }
+   ]
+  },
+  {
+   "t0": 13.426,
+   "t1": 14.602,
+   "words": [
+    {
+     "w": "nineteen-oh-eight",
+     "t": 13.426
+    }
+   ]
+  },
+  {
+   "t0": 14.602,
+   "t1": 15.752,
+   "words": [
+    {
+     "w": "the",
+     "t": 14.602
+    },
+    {
+     "w": "Hejaz",
+     "t": 14.715
+    },
+    {
+     "w": "Railway",
+     "t": 15.282
+    }
+   ]
+  },
+  {
+   "t0": 15.752,
+   "t1": 17.162,
+   "words": [
+    {
+     "w": "reached",
+     "t": 15.752
+    },
+    {
+     "w": "Medina",
+     "t": 16.182
+    }
+   ]
+  },
+  {
+   "t0": 17.162,
+   "t1": 18.235,
+   "words": [
+    {
+     "w": "Pilgrims",
+     "t": 17.162
+    },
+    {
+     "w": "went",
+     "t": 17.814
+    },
+    {
+     "w": "from",
+     "t": 17.99
+    }
+   ]
+  },
+  {
+   "t0": 18.235,
+   "t1": 19.43,
+   "words": [
+    {
+     "w": "forty",
+     "t": 18.235
+    },
+    {
+     "w": "days",
+     "t": 18.598
+    },
+    {
+     "w": "to",
+     "t": 19.115
+    }
+   ]
+  },
+  {
+   "t0": 19.43,
+   "t1": 20.842,
+   "words": [
+    {
+     "w": "less",
+     "t": 19.43
+    },
+    {
+     "w": "than",
+     "t": 19.654
+    },
+    {
+     "w": "a",
+     "t": 19.822
+    },
+    {
+     "w": "week",
+     "t": 19.942
+    }
+   ]
+  },
+  {
+   "t0": 21.204,
+   "t1": 22.502,
+   "words": [
+    {
+     "w": "In",
+     "t": 21.204
+    },
+    {
+     "w": "World",
+     "t": 21.275
+    },
+    {
+     "w": "War",
+     "t": 21.602
+    },
+    {
+     "w": "One",
+     "t": 21.902
+    }
+   ]
+  },
+  {
+   "t0": 22.502,
+   "t1": 23.206,
+   "words": [
+    {
+     "w": "Arab",
+     "t": 22.502
+    },
+    {
+     "w": "Revolt",
+     "t": 22.862
+    }
+   ]
+  },
+  {
+   "t0": 23.206,
+   "t1": 24.302,
+   "words": [
+    {
+     "w": "raiders",
+     "t": 23.206
+    },
+    {
+     "w": "with",
+     "t": 23.75
+    },
+    {
+     "w": "T",
+     "t": 24.062
+    }
+   ]
+  },
+  {
+   "t0": 24.302,
+   "t1": 24.484,
+   "words": [
+    {
+     "w": "E",
+     "t": 24.302
+    }
+   ]
+  },
+  {
+   "t0": 24.484,
+   "t1": 25.35,
+   "words": [
+    {
+     "w": "Lawrence",
+     "t": 24.484
+    },
+    {
+     "w": "kept",
+     "t": 25.046
+    }
+   ]
+  },
+  {
+   "t0": 25.35,
+   "t1": 26.262,
+   "words": [
+    {
+     "w": "attacking",
+     "t": 25.35
+    },
+    {
+     "w": "it",
+     "t": 25.835
+    }
+   ]
+  },
+  {
+   "t0": 26.262,
+   "t1": 27.969,
+   "words": [
+    {
+     "w": "In",
+     "t": 26.262
+    },
+    {
+     "w": "Saudi",
+     "t": 26.809
+    },
+    {
+     "w": "Arabia",
+     "t": 27.211
+    }
+   ]
+  },
+  {
+   "t0": 27.969,
+   "t1": 28.192,
+   "words": [
+    {
+     "w": "it",
+     "t": 27.969
+    },
+    {
+     "w": "has",
+     "t": 28.042
+    }
+   ]
+  },
+  {
+   "t0": 28.134,
+   "t1": 29.182,
+   "words": [
+    {
+     "w": "been",
+     "t": 28.134
+    },
+    {
+     "w": "silent",
+     "t": 28.353
+    },
+    {
+     "w": "for",
+     "t": 28.962
+    }
+   ]
+  },
+  {
+   "t0": 29.182,
+   "t1": 30.682,
+   "words": [
+    {
+     "w": "about",
+     "t": 29.182
+    },
+    {
+     "w": "a",
+     "t": 29.462
+    },
+    {
+     "w": "century",
+     "t": 29.602
+    }
+   ]
+  },
+  {
+   "t0": 31.402,
+   "t1": 31.604,
+   "words": [
+    {
+     "w": "Now",
+     "t": 31.402
+    }
+   ]
+  },
+  {
+   "t0": 31.604,
+   "t1": 32.879,
+   "words": [
+    {
+     "w": "December",
+     "t": 31.604
+    },
+    {
+     "w": "second",
+     "t": 32.171
+    }
+   ]
+  },
+  {
+   "t0": 32.879,
+   "t1": 34.022,
+   "words": [
+    {
+     "w": "Turkey",
+     "t": 32.879
+    }
+   ]
+  },
+  {
+   "t0": 34.022,
+   "t1": 34.731,
+   "words": [
+    {
+     "w": "Syria",
+     "t": 34.022
+    },
+    {
+     "w": "and",
+     "t": 34.482
+    }
+   ]
+  },
+  {
+   "t0": 34.731,
+   "t1": 35.879,
+   "words": [
+    {
+     "w": "Jordan",
+     "t": 34.731
+    },
+    {
+     "w": "agreed",
+     "t": 35.222
+    },
+    {
+     "w": "in",
+     "t": 35.729
+    }
+   ]
+  },
+  {
+   "t0": 35.862,
+   "t1": 37.442,
+   "words": [
+    {
+     "w": "Damascus",
+     "t": 35.862
+    },
+    {
+     "w": "to",
+     "t": 36.609
+    },
+    {
+     "w": "restore",
+     "t": 36.892
+    }
+   ]
+  },
+  {
+   "t0": 37.442,
+   "t1": 38.835,
+   "words": [
+    {
+     "w": "its",
+     "t": 37.442
+    },
+    {
+     "w": "Syrian",
+     "t": 37.679
+    },
+    {
+     "w": "sections",
+     "t": 38.084
+    }
+   ]
+  },
+  {
+   "t0": 38.835,
+   "t1": 40.172,
+   "words": [
+    {
+     "w": "Saudi",
+     "t": 38.835
+    },
+    {
+     "w": "rail",
+     "t": 39.782
+    }
+   ]
+  },
+  {
+   "t0": 40.172,
+   "t1": 41.279,
+   "words": [
+    {
+     "w": "already",
+     "t": 40.172
+    },
+    {
+     "w": "reaches",
+     "t": 40.712
+    },
+    {
+     "w": "the",
+     "t": 41.102
+    }
+   ]
+  },
+  {
+   "t0": 41.279,
+   "t1": 42.582,
+   "words": [
+    {
+     "w": "Jordanian",
+     "t": 41.279
+    },
+    {
+     "w": "border",
+     "t": 41.919
+    }
+   ]
+  },
+  {
+   "t0": 42.582,
+   "t1": 44.462,
+   "words": [
+    {
+     "w": "Join",
+     "t": 42.582
+    },
+    {
+     "w": "the",
+     "t": 43.562
+    },
+    {
+     "w": "pieces",
+     "t": 43.713
+    }
+   ]
+  },
+  {
+   "t0": 44.462,
+   "t1": 44.758,
+   "words": [
+    {
+     "w": "and",
+     "t": 44.462
+    },
+    {
+     "w": "the",
+     "t": 44.602
+    }
+   ]
+  },
+  {
+   "t0": 44.758,
+   "t1": 45.771,
+   "words": [
+    {
+     "w": "Gulf",
+     "t": 44.758
+    },
+    {
+     "w": "could",
+     "t": 45.182
+    },
+    {
+     "w": "reach",
+     "t": 45.435
+    }
+   ]
+  },
+  {
+   "t0": 45.771,
+   "t1": 47.802,
+   "words": [
+    {
+     "w": "Europe",
+     "t": 45.771
+    },
+    {
+     "w": "by",
+     "t": 46.315
+    },
+    {
+     "w": "land",
+     "t": 46.694
+    }
+   ]
+  },
+  {
+   "t0": 48.318,
+   "t1": 49.046,
+   "words": [
+    {
+     "w": "One",
+     "t": 48.318
+    },
+    {
+     "w": "analyst",
+     "t": 48.422
+    }
+   ]
+  },
+  {
+   "t0": 49.046,
+   "t1": 49.926,
+   "words": [
+    {
+     "w": "says",
+     "t": 49.046
+    },
+    {
+     "w": "this",
+     "t": 49.35
+    },
+    {
+     "w": "year's",
+     "t": 49.59
+    }
+   ]
+  },
+  {
+   "t0": 49.926,
+   "t1": 51.502,
+   "words": [
+    {
+     "w": "Hormuz",
+     "t": 49.926
+    },
+    {
+     "w": "crisis",
+     "t": 50.491
+    },
+    {
+     "w": "showed",
+     "t": 50.982
+    }
+   ]
+  },
+  {
+   "t0": 51.502,
+   "t1": 52.882,
+   "words": [
+    {
+     "w": "how",
+     "t": 51.502
+    },
+    {
+     "w": "exposed",
+     "t": 51.732
+    },
+    {
+     "w": "Gulf",
+     "t": 52.566
+    }
+   ]
+  },
+  {
+   "t0": 52.882,
+   "t1": 54.442,
+   "words": [
+    {
+     "w": "sea",
+     "t": 52.882
+    },
+    {
+     "w": "trade",
+     "t": 53.129
+    },
+    {
+     "w": "is",
+     "t": 53.595
+    }
+   ]
+  },
+  {
+   "t0": 54.724,
+   "t1": 55.264,
+   "words": [
+    {
+     "w": "But",
+     "t": 54.724
+    },
+    {
+     "w": "Turkish",
+     "t": 54.804
+    }
+   ]
+  },
+  {
+   "t0": 55.264,
+   "t1": 55.997,
+   "words": [
+    {
+     "w": "officials",
+     "t": 55.264
+    },
+    {
+     "w": "say",
+     "t": 55.704
+    }
+   ]
+  },
+  {
+   "t0": 55.997,
+   "t1": 56.962,
+   "words": [
+    {
+     "w": "about",
+     "t": 55.997
+    },
+    {
+     "w": "four",
+     "t": 56.328
+    },
+    {
+     "w": "hundred",
+     "t": 56.624
+    }
+   ]
+  },
+  {
+   "t0": 56.962,
+   "t1": 58.171,
+   "words": [
+    {
+     "w": "kilometres",
+     "t": 56.962
+    },
+    {
+     "w": "of",
+     "t": 57.597
+    },
+    {
+     "w": "track",
+     "t": 57.771
+    }
+   ]
+  },
+  {
+   "t0": 58.171,
+   "t1": 59.624,
+   "words": [
+    {
+     "w": "still",
+     "t": 58.171
+    },
+    {
+     "w": "need",
+     "t": 58.552
+    },
+    {
+     "w": "work",
+     "t": 58.84
+    }
+   ]
+  },
+  {
+   "t0": 59.624,
+   "t1": 60.034,
+   "words": [
+    {
+     "w": "And",
+     "t": 59.624
+    },
+    {
+     "w": "the",
+     "t": 59.884
+    }
+   ]
+  },
+  {
+   "t0": 60.024,
+   "t1": 62.124,
+   "words": [
+    {
+     "w": "money",
+     "t": 60.024
+    },
+    {
+     "w": "isn't",
+     "t": 60.564
+    },
+    {
+     "w": "settled",
+     "t": 61.124
+    }
+   ]
+  },
+  {
+   "t0": 62.964,
+   "t1": 64.378,
+   "words": [
+    {
+     "w": "So",
+     "t": 62.964
+    },
+    {
+     "w": "watch",
+     "t": 63.151
+    },
+    {
+     "w": "the",
+     "t": 63.591
+    },
+    {
+     "w": "gap",
+     "t": 63.851
+    }
+   ]
+  },
+  {
+   "t0": 64.378,
+   "t1": 66.291,
+   "words": [
+    {
+     "w": "in",
+     "t": 64.378
+    },
+    {
+     "w": "southern",
+     "t": 64.635
+    },
+    {
+     "w": "Syria",
+     "t": 65.098
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.35,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 3.91,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 7.5,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 7.95,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 9.1,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 13.15,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 13.6,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 14.2,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 16.94,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 20.98,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 21.43,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 22.45,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 25.0,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 26.04,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 26.49,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 31.18,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 31.63,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 32.83,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 33.97,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 34.43,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 36.84,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 38.62,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 39.06,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 42.36,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 42.81,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 48.1,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 48.55,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 49.88,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 54.5,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 54.95,
+   "sfx": "data_tick",
+   "gain": 0.22
+  },
+  {
+   "t": 56.05,
+   "sfx": "impact",
+   "gain": 0.3
+  },
+  {
+   "t": 59.4,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 62.74,
+   "sfx": "whoosh",
+   "gain": 0.28
+  },
+  {
+   "t": 62.94,
+   "sfx": "impact",
+   "gain": 0.4
+  },
+  {
+   "t": 63.19,
+   "sfx": "data_tick",
+   "gain": 0.22
+  }
+ ],
+ "thumbnail": {
+  "lines": [
+   {
+    "text": "GULF TO EUROPE",
+    "color": "yellow",
+    "size": 150
+   },
+   {
+    "text": "BY TRAIN?",
+    "color": "white",
+    "size": 130
+   }
+  ],
+  "at": 44.062000000000005
+ },
+ "patches": [
+  {
+   "file": "hires_0.jpg",
+   "lat0": 14.0,
+   "lat1": 48.599999999999994,
+   "lon0": 18.899132631759223,
+   "lon1": 59.765243145824144
+  }
+ ]
+}
