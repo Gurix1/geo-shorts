@@ -1,7 +1,8 @@
 name: stats
 # Daily numbers for posted videos, read by the scheduled runs before they choose topics.
 on:
-  schedule: [{ cron: "23 2 * * *" }]
+  # paused by the owner on 2026-12-26; to resume, uncomment:
+  # schedule: [{ cron: "23 2 * * *" }]
   workflow_dispatch: {}
 permissions: { contents: write }
 jobs:
