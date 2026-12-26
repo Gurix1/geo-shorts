@@ -106,6 +106,7 @@ const ICON={
  troops(g,c){g.fillStyle=c;for(const x of[-.55,0,.55]){g.beginPath();g.arc(x,-.45,.2,0,7);g.fill();g.fillRect(x-.2,-.2,.4,.75);}},
  money(g,c){g.fillStyle=c;g.beginPath();g.arc(0,0,.9,0,7);g.fill();g.fillStyle="#0b1f38";g.font="900 1.3px Frank";g.textAlign="center";g.textBaseline="middle";g.fillText("$",0,.08);},
  warning(g,c){g.fillStyle=c;g.beginPath();g.moveTo(0,-.95);g.lineTo(.95,.75);g.lineTo(-.95,.75);g.closePath();g.fill();g.fillStyle="#0b1f38";g.fillRect(-.08,-.35,.16,.62);g.beginPath();g.arc(0,.5,.1,0,7);g.fill();},
+ train(g,c){g.fillStyle=c;g.beginPath();g.moveTo(-.95,-.55);g.lineTo(.55,-.55);g.lineTo(.95,-.1);g.lineTo(.95,.35);g.lineTo(-.95,.35);g.closePath();g.fill();g.fillStyle="#0b1f38";for(const x of[-.7,-.3,.1])g.fillRect(x,-.38,.28,.26);g.fillStyle="#fff";for(const x of[-.6,.05,.6]){g.beginPath();g.arc(x,.5,.17,0,7);g.fill();}},
  pin(g,c){g.fillStyle=c;g.beginPath();g.arc(0,-.35,.55,Math.PI,0);g.lineTo(0,.9);g.closePath();g.fill();g.fillStyle="#fff";g.beginPath();g.arc(0,-.35,.22,0,7);g.fill();},
  gas(g,c){g.fillStyle=c;g.beginPath();g.moveTo(0,-1);g.bezierCurveTo(.7,-.2,.75,.3,.55,.6);g.arc(0,.45,.55,0,Math.PI);g.bezierCurveTo(-.75,.3,-.5,-.3,0,-1);g.fill();},
  chip(g,c){g.fillStyle=c;g.fillRect(-.6,-.6,1.2,1.2);g.strokeStyle=c;g.lineWidth=.14;for(const k of[-.35,0,.35]){g.beginPath();g.moveTo(k,-.6);g.lineTo(k,-.9);g.moveTo(k,.6);g.lineTo(k,.9);g.moveTo(-.6,k);g.lineTo(-.9,k);g.moveTo(.6,k);g.lineTo(.9,k);g.stroke();}g.fillStyle="#0b1f38";g.fillRect(-.3,-.3,.6,.6);},

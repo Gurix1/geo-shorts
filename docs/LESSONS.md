@@ -10,13 +10,12 @@
 - Small subjects (a canal, a narrow strait) need `alt` 1.22–1.3 (1.22 is the minimum) with `lat` about 0.5° north of the subject.
 - A `compare` panel clashes with a headline in the same beat: drop the headline and put the date or context in the compare title.
 - Keep accented letters (ñ, é) out of the script and `say` phrases; the phrase matcher drops them. Use them only in on-screen text.
-- Preview locally before pushing (see the fake-alignment line below).
 - The thumbnail frame is taken 1.6 s into its beat: pick a beat whose fills/routes have no `say` (they draw at beat start), never a panel beat (globe is dimmed).
 - A plain wide globe with one tiny marker makes a dull thumbnail (2026-12-22-a): use a closer view (alt ~2.2) with a fill or route.
 - STATS (23 Dec): "Why <country> wants/moved …" with a fresh news hook won big (Arctic 1276, Caspian 591 views); generic chokepoint explainers flopped (Malacca 7, Panama 4). Lead with a country actor and a current reason.
 - A `say` phrase must fall inside its own beat's words (before the next beat's `say`), or the element never shows (caught in the 2026-12-22-b preview).
 - Widescreen: markers near the top-left can sit behind headlines (2026-12-22-long: "1.8m barrels", "Opened 2012", "Pipeline #2" beats); check every beat that reuses that cam and move `lat` so markers sit mid-frame.
-- Fake-alignment preview: `npm install` in vendor/, then timeline.py, copy kit to vendor/projects/<id>, render.mjs --fps 1 --ss 0.5; tile frames with ffmpeg to review.
+- Always preview locally before pushing. Fake-alignment preview: `npm install` in vendor/, then timeline.py, copy kit to vendor/projects/<id>, render.mjs --fps 1 --ss 0.5; tile frames with ffmpeg to review.
 - Every beat needs a `cam`, card and compare beats too, or timeline.py fails with KeyError 'cam' (2026-12-23-a preview).
 - To put a subject mid-frame at alt 1.5–2.4, set cam `lat` 2–4° north of it; a cam south of it pushes the subject up under the headlines.
 - Don't put a `say` on a headline's main line when its sub-line has none: the sub-line then shows alone first.
@@ -33,6 +32,7 @@
 - 9:16 card kickers over ~28 characters get cut off at both edges: keep kickers short ("PM Han, 23 Dec").
 - High latitudes (Greenland, 2026-12-25-a preview): a subject sits mid-frame with cam `lat` ~1° north of it at alt 1.3-1.6; 5° south of cam `lat` lands behind the captions. Whole Greenland: alt 2.6-2.7, cam lat ~68.
 - On-screen words "First" / "Only" trip the superlative fact check even as signposts: write "Problem: …" or "If …" on screen instead.
-- Mostly-ice subjects (Greenland interior) read as plain white: add a fill, route or prop on every close beat so the frame isn't empty.
+- Mostly-ice subjects (Greenland interior) read as plain white: add a fill, route or prop on every close beat; counters over bright ice or desert are hard to read (2026-12-25-a "~57,000"), so frame them over darker ground or sea.
 - Widescreen far views (whole globe, alt >2.5) fill only half the 16:9 frame and look empty (2026-12-24-long, ~10 beats): use regional cams alt 1.4-2.2; routes arcing north cross top-left headlines ("Supporters/Critics", "Second: the chemicals"), so keep arcs low or on the right.
 - Very small subjects (the 134 km Pinglu Canal, 2026-12-25-b preview) stay tiny even at alt 1.22-1.3: keep ship props at 32 px or less so they do not hide the line, and pair close-ups with a wider route view.
+- Rail routes: the kit has a `train` icon (added 26 Dec) for route tips and props; `"icon": false` draws a route with no tip icon. A beat should start on the sentence's first spoken words (e.g. the year), or they play over the previous scene.

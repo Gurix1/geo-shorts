@@ -1,0 +1,1122 @@
+{
+  "id": "2026-12-26-a",
+  "title": "The railway back to Medina",
+  "kind": "short",
+  "style": "investigative",
+  "script": "[intrigued] This line is from Saudi Arabia's cabinet on December twenty-second. A railway memorandum with Syria. [short pause] Why would Riyadh care about trains in Syria? Let's follow the clues. [storytelling] In nineteen-oh-eight, the Hejaz Railway reached Medina. Pilgrims went from forty days to less than a week. [serious] In World War One, Arab Revolt raiders with T. E. Lawrence kept attacking it. In Saudi Arabia, it has been silent for about a century. [short pause] Now, December second. Turkey, Syria and Jordan agreed in Damascus to restore its Syrian sections. Saudi rail already reaches the Jordanian border. Join the pieces, and the Gulf could reach Europe by land. [intrigued] One analyst says this year's Hormuz crisis showed how exposed Gulf sea trade is. [confident] But Turkish officials say about four hundred kilometres of track still need work. And the money isn't settled. [whispers] So watch the gap in southern Syria.",
+  "markers": [
+    {
+      "name": "Riyadh",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "color": "white"
+    },
+    {
+      "name": "Damascus",
+      "lat": 33.5138,
+      "lon": 36.2765,
+      "color": "sky"
+    },
+    {
+      "name": "Amman",
+      "lat": 31.9454,
+      "lon": 35.9284,
+      "color": "sky"
+    },
+    {
+      "name": "Medina",
+      "lat": 24.4672,
+      "lon": 39.6024,
+      "color": "yellow"
+    },
+    {
+      "name": "Istanbul",
+      "lat": 41.0082,
+      "lon": 28.9784,
+      "color": "white"
+    },
+    {
+      "name": "Al-Haditha",
+      "lat": 31.46,
+      "lon": 37.14,
+      "color": "green"
+    },
+    {
+      "name": "Hormuz",
+      "lat": 26.57,
+      "lon": 56.25,
+      "color": "orange"
+    }
+  ],
+  "beats": [
+    {
+      "cam": {
+        "lat": 26.0,
+        "lon": 46.7,
+        "alt": 1.3,
+        "tilt": 8,
+        "push": 0.02
+      },
+      "dots": [
+        "Riyadh"
+      ],
+      "focus": [
+        "Riyadh"
+      ],
+      "headline": [
+        {
+          "text": "22 December 2026",
+          "size": 104,
+          "color": "sky"
+        },
+        {
+          "text": "Saudi cabinet, Riyadh",
+          "size": 58,
+          "weight": 700,
+          "flag": "sa"
+        }
+      ],
+      "fill": [
+        {
+          "id": "682",
+          "color": "green",
+          "alpha": 0.18
+        }
+      ],
+      "areas": [
+        {
+          "lat": 24.7136,
+          "lon": 46.6753,
+          "radius": 0.4,
+          "to": 1.0,
+          "color": "white",
+          "alpha": 0.22,
+          "hold": 0
+        }
+      ],
+      "labels": [
+        {
+          "text": "Riyadh",
+          "marker": "Riyadh",
+          "dx": 36,
+          "dy": -18,
+          "align": "left",
+          "size": 44
+        }
+      ],
+      "shots": [
+        {
+          "say": "December twenty-second",
+          "cam": {
+            "lat": 25.6,
+            "lon": 46.2,
+            "alt": 1.24,
+            "tilt": 9
+          }
+        }
+      ]
+    },
+    {
+      "say": "A railway memorandum with Syria",
+      "cam": {
+        "lat": 27.0,
+        "lon": 45.0,
+        "alt": 1.6,
+        "tilt": 5
+      },
+      "card": {
+        "kicker": "Saudi cabinet, 22 Dec",
+        "text": "\"a railway cooperation memorandum with Syria\"",
+        "source": "Saudi Press Agency"
+      }
+    },
+    {
+      "say": "Why would Riyadh care",
+      "cam": {
+        "lat": 31.5,
+        "lon": 41.0,
+        "alt": 2.2,
+        "tilt": 5
+      },
+      "dots": [
+        "Damascus"
+      ],
+      "headline": [
+        {
+          "text": "Why would Riyadh",
+          "size": 100
+        },
+        {
+          "text": "care about Syria's trains?",
+          "size": 60,
+          "weight": 700,
+          "color": "sky"
+        }
+      ],
+      "arcs": [
+        {
+          "from": "Riyadh",
+          "to": "Damascus",
+          "color": "yellow",
+          "say": "trains in Syria"
+        }
+      ],
+      "flags": [
+        {
+          "code": "sy",
+          "marker": "Damascus",
+          "size": 80,
+          "dx": 0,
+          "dy": -20,
+          "say": "trains in Syria"
+        }
+      ],
+      "shots": [
+        {
+          "say": "follow the clues",
+          "cam": {
+            "lat": 32.5,
+            "lon": 38.5,
+            "alt": 2.0,
+            "tilt": 6
+          }
+        }
+      ]
+    },
+    {
+      "say": "In nineteen-oh-eight, the Hejaz",
+      "cam": {
+        "lat": 31.0,
+        "lon": 37.6,
+        "alt": 2.3,
+        "tilt": 5
+      },
+      "dots": [
+        "Medina",
+        "Amman"
+      ],
+      "focus": [
+        "Medina"
+      ],
+      "headline": [
+        {
+          "text": "1908",
+          "size": 120,
+          "color": "yellow"
+        },
+        {
+          "text": "Hejaz Railway reaches Medina",
+          "size": 56,
+          "weight": 700
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              33.5138,
+              36.2765
+            ],
+            [
+              32.62,
+              36.1
+            ],
+            [
+              31.9454,
+              35.9284
+            ],
+            [
+              31.24,
+              36.04
+            ],
+            [
+              30.19,
+              35.73
+            ],
+            [
+              29.33,
+              36.0
+            ],
+            [
+              28.38,
+              36.57
+            ],
+            [
+              26.81,
+              37.95
+            ],
+            [
+              25.6,
+              38.9
+            ],
+            [
+              24.4672,
+              39.6024
+            ]
+          ],
+          "color": "yellow",
+          "icon": "train",
+          "dur": 2.2,
+          "hold": 2,
+          "size": 30
+        }
+      ],
+      "labels": [
+        {
+          "text": "Damascus",
+          "marker": "Damascus",
+          "dx": 34,
+          "dy": -16,
+          "align": "left",
+          "size": 40
+        },
+        {
+          "text": "Medina",
+          "marker": "Medina",
+          "dx": 34,
+          "dy": 18,
+          "align": "left",
+          "size": 40
+        },
+        {
+          "text": "~1,300 km",
+          "lat": 28.6,
+          "lon": 39.4,
+          "color": "yellow",
+          "size": 42
+        }
+      ]
+    },
+    {
+      "say": "Pilgrims went from forty days",
+      "cam": {
+        "lat": 30.0,
+        "lon": 38.0,
+        "alt": 2.1,
+        "tilt": 5
+      },
+      "compare": {
+        "title": "Damascus to Medina",
+        "rows": [
+          {
+            "label": "Before the railway",
+            "value": 40,
+            "display": "40 days",
+            "color": "white"
+          },
+          {
+            "label": "By train",
+            "value": 5,
+            "display": "under 1 week",
+            "color": "yellow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "In World War One",
+      "cam": {
+        "lat": 30.4,
+        "lon": 36.6,
+        "alt": 1.55,
+        "tilt": 7
+      },
+      "headline": [
+        {
+          "text": "World War One",
+          "size": 104,
+          "color": "yellow"
+        },
+        {
+          "text": "Raids on the line",
+          "size": 60,
+          "weight": 700
+        }
+      ],
+      "props": [
+        {
+          "icon": "warning",
+          "lat": 29.33,
+          "lon": 36.0,
+          "color": "orange",
+          "size": 40,
+          "say": "Arab Revolt raiders"
+        },
+        {
+          "icon": "warning",
+          "lat": 28.38,
+          "lon": 36.57,
+          "color": "orange",
+          "size": 40,
+          "say": "kept attacking it"
+        }
+      ],
+      "shots": [
+        {
+          "say": "kept attacking it",
+          "cam": {
+            "lat": 29.8,
+            "lon": 36.9,
+            "alt": 1.45,
+            "tilt": 8
+          }
+        }
+      ]
+    },
+    {
+      "say": "In Saudi Arabia, it has",
+      "cam": {
+        "lat": 28.2,
+        "lon": 38.2,
+        "alt": 1.75,
+        "tilt": 6
+      },
+      "fill": [
+        {
+          "id": "682",
+          "color": "green",
+          "alpha": 0.2
+        }
+      ],
+      "headline": [
+        {
+          "text": "Saudi stretch",
+          "size": 104
+        },
+        {
+          "text": "Silent for ~100 years",
+          "size": 60,
+          "weight": 700,
+          "color": "sky"
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              29.33,
+              36.0
+            ],
+            [
+              28.38,
+              36.57
+            ],
+            [
+              26.81,
+              37.95
+            ],
+            [
+              25.6,
+              38.9
+            ],
+            [
+              24.4672,
+              39.6024
+            ]
+          ],
+          "color": "white",
+          "icon": false,
+          "dur": 1.5,
+          "dashed": true
+        }
+      ]
+    },
+    {
+      "say": "Now, December second",
+      "cam": {
+        "lat": 34.6,
+        "lon": 36.6,
+        "alt": 1.5,
+        "tilt": 7
+      },
+      "focus": [
+        "Damascus"
+      ],
+      "headline": [
+        {
+          "text": "2 December 2026",
+          "size": 104,
+          "color": "sky"
+        },
+        {
+          "text": "Deal signed in Damascus",
+          "size": 58,
+          "weight": 700
+        }
+      ],
+      "flags": [
+        {
+          "code": "tr",
+          "lat": 37.2,
+          "lon": 37.6,
+          "size": 80,
+          "say": "Turkey"
+        },
+        {
+          "code": "sy",
+          "lat": 34.9,
+          "lon": 38.2,
+          "size": 80,
+          "say": "Syria and Jordan"
+        },
+        {
+          "code": "jo",
+          "lat": 31.7,
+          "lon": 36.8,
+          "size": 80,
+          "say": "and Jordan"
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              33.5138,
+              36.2765
+            ],
+            [
+              33.0,
+              36.15
+            ],
+            [
+              32.62,
+              36.1
+            ],
+            [
+              32.52,
+              36.2
+            ]
+          ],
+          "color": "sky",
+          "icon": "train",
+          "dur": 1.6,
+          "hold": 0,
+          "size": 28,
+          "say": "restore its Syrian sections"
+        }
+      ],
+      "shots": [
+        {
+          "say": "agreed in Damascus",
+          "cam": {
+            "lat": 34.3,
+            "lon": 36.5,
+            "alt": 1.44,
+            "tilt": 8
+          }
+        },
+        {
+          "say": "Saudi rail",
+          "cam": {
+            "lat": 34.0,
+            "lon": 36.4,
+            "alt": 1.38,
+            "tilt": 8
+          }
+        }
+      ]
+    },
+    {
+      "say": "Saudi rail already reaches",
+      "cam": {
+        "lat": 32.9,
+        "lon": 38.0,
+        "alt": 1.7,
+        "tilt": 6
+      },
+      "dots": [
+        "Al-Haditha"
+      ],
+      "focus": [
+        "Al-Haditha"
+      ],
+      "headline": [
+        {
+          "text": "Saudi rail",
+          "size": 104,
+          "color": "green"
+        },
+        {
+          "text": "already at Jordan's border",
+          "size": 58,
+          "weight": 700
+        }
+      ],
+      "fill": [
+        {
+          "id": "400",
+          "color": "sky",
+          "alpha": 0.2,
+          "say": "Jordanian border"
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              29.97,
+              40.2
+            ],
+            [
+              30.9,
+              38.6
+            ],
+            [
+              31.33,
+              37.34
+            ],
+            [
+              31.46,
+              37.14
+            ]
+          ],
+          "color": "green",
+          "icon": "train",
+          "dur": 1.8,
+          "hold": 0,
+          "size": 28
+        }
+      ],
+      "labels": [
+        {
+          "text": "Al-Haditha",
+          "marker": "Al-Haditha",
+          "dx": 34,
+          "dy": 20,
+          "align": "left",
+          "size": 40
+        }
+      ]
+    },
+    {
+      "say": "Join the pieces, and",
+      "cam": {
+        "lat": 34.5,
+        "lon": 38.5,
+        "alt": 3.0,
+        "tilt": 4
+      },
+      "dots": [
+        "Istanbul"
+      ],
+      "headline": [
+        {
+          "text": "Gulf to Europe",
+          "size": 104,
+          "color": "yellow"
+        },
+        {
+          "text": "by land",
+          "size": 64,
+          "weight": 700
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              24.7136,
+              46.6753
+            ],
+            [
+              26.33,
+              43.97
+            ],
+            [
+              27.52,
+              41.69
+            ],
+            [
+              29.97,
+              40.2
+            ],
+            [
+              31.33,
+              37.34
+            ],
+            [
+              31.46,
+              37.14
+            ],
+            [
+              31.9454,
+              35.9284
+            ],
+            [
+              32.62,
+              36.1
+            ],
+            [
+              33.5138,
+              36.2765
+            ],
+            [
+              34.73,
+              36.71
+            ],
+            [
+              35.13,
+              36.75
+            ],
+            [
+              36.2,
+              37.16
+            ],
+            [
+              37.07,
+              37.38
+            ],
+            [
+              38.72,
+              35.48
+            ],
+            [
+              39.93,
+              32.86
+            ],
+            [
+              40.6,
+              30.4
+            ],
+            [
+              41.0082,
+              28.9784
+            ]
+          ],
+          "color": "yellow",
+          "icon": "train",
+          "dur": 1.5,
+          "hold": 0,
+          "size": 30
+        }
+      ],
+      "labels": [
+        {
+          "text": "Istanbul",
+          "marker": "Istanbul",
+          "dx": -30,
+          "dy": -18,
+          "align": "right",
+          "size": 40
+        },
+        {
+          "text": "Riyadh",
+          "marker": "Riyadh",
+          "dx": 34,
+          "dy": 18,
+          "align": "left",
+          "size": 40
+        }
+      ],
+      "shots": [
+        {
+          "say": "reach Europe by land",
+          "cam": {
+            "lat": 36.0,
+            "lon": 36.5,
+            "alt": 2.8,
+            "tilt": 5
+          }
+        }
+      ]
+    },
+    {
+      "say": "One analyst says this",
+      "cam": {
+        "lat": 25.0,
+        "lon": 47.0,
+        "alt": 3.0,
+        "tilt": 4
+      },
+      "dots": [
+        "Hormuz"
+      ],
+      "headline": [
+        {
+          "text": "Hormuz crisis",
+          "size": 104,
+          "color": "orange"
+        },
+        {
+          "text": "Gulf sea trade exposed",
+          "size": 58,
+          "weight": 700
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              29.0,
+              48.6
+            ],
+            [
+              27.6,
+              50.6
+            ],
+            [
+              26.3,
+              53.5
+            ],
+            [
+              26.57,
+              56.25
+            ],
+            [
+              24.8,
+              58.6
+            ],
+            [
+              21.5,
+              60.0
+            ],
+            [
+              16.5,
+              55.5
+            ],
+            [
+              13.2,
+              49.5
+            ],
+            [
+              12.6,
+              43.4
+            ],
+            [
+              15.5,
+              41.8
+            ],
+            [
+              20.5,
+              38.6
+            ],
+            [
+              25.5,
+              35.6
+            ],
+            [
+              27.9,
+              33.7
+            ],
+            [
+              29.9,
+              32.55
+            ]
+          ],
+          "color": "orange",
+          "icon": "tanker",
+          "dur": 2.4,
+          "dashed": true,
+          "hold": 0,
+          "size": 30
+        }
+      ],
+      "props": [
+        {
+          "icon": "warning",
+          "lat": 27.6,
+          "lon": 56.4,
+          "color": "red",
+          "size": 42,
+          "say": "Hormuz crisis"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Hormuz",
+          "marker": "Hormuz",
+          "dx": 30,
+          "dy": 26,
+          "align": "left",
+          "size": 40
+        }
+      ],
+      "shots": [
+        {
+          "say": "how exposed Gulf sea",
+          "cam": {
+            "lat": 25.5,
+            "lon": 52.0,
+            "alt": 2.6,
+            "tilt": 6
+          }
+        }
+      ]
+    },
+    {
+      "say": "But Turkish officials say",
+      "cam": {
+        "lat": 33.6,
+        "lon": 36.8,
+        "alt": 1.6,
+        "tilt": 6
+      },
+      "counter": {
+        "value": 400,
+        "prefix": "~",
+        "suffix": " km",
+        "label": "of track needing work in Syria and Jordan",
+        "size": 150
+      },
+      "props": [
+        {
+          "icon": "factory",
+          "lat": 32.9,
+          "lon": 36.2,
+          "color": "sky",
+          "size": 38
+        }
+      ],
+      "shots": [
+        {
+          "say": "four hundred kilometres",
+          "cam": {
+            "lat": 33.2,
+            "lon": 36.6,
+            "alt": 1.5,
+            "tilt": 7
+          }
+        }
+      ]
+    },
+    {
+      "say": "And the money",
+      "cam": {
+        "lat": 33.0,
+        "lon": 37.5,
+        "alt": 1.9,
+        "tilt": 4
+      },
+      "list": {
+        "title": "Still open",
+        "items": [
+          {
+            "text": "Who pays for the full corridor"
+          },
+          {
+            "text": "Saudi funds: not committed yet"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "say": "settled",
+          "cam": {
+            "lat": 33.4,
+            "lon": 37.0,
+            "alt": 1.75,
+            "tilt": 5
+          }
+        }
+      ]
+    },
+    {
+      "say": "So watch the gap",
+      "cam": {
+        "lat": 33.5,
+        "lon": 36.2,
+        "alt": 1.27,
+        "tilt": 8
+      },
+      "headline": [
+        {
+          "text": "Watch this gap",
+          "size": 104
+        },
+        {
+          "text": "southern Syria",
+          "size": 64,
+          "weight": 700,
+          "color": "red"
+        }
+      ],
+      "routes": [
+        {
+          "points": [
+            [
+              33.5138,
+              36.2765
+            ],
+            [
+              33.0,
+              36.15
+            ],
+            [
+              32.62,
+              36.1
+            ],
+            [
+              32.52,
+              36.2
+            ]
+          ],
+          "color": "red",
+          "icon": false,
+          "dur": 1.2,
+          "dashed": true
+        }
+      ],
+      "props": [
+        {
+          "icon": "warning",
+          "lat": 32.62,
+          "lon": 36.1,
+          "color": "red",
+          "size": 40
+        }
+      ],
+      "areas": [
+        {
+          "lat": 32.9,
+          "lon": 36.15,
+          "radius": 0.25,
+          "to": 0.5,
+          "color": "red",
+          "alpha": 0.22
+        }
+      ],
+      "shots": [
+        {
+          "say": "in southern Syria",
+          "cam": {
+            "lat": 33.3,
+            "lon": 36.15,
+            "alt": 1.23,
+            "tilt": 9
+          }
+        }
+      ]
+    }
+  ],
+  "thumbnail": {
+    "beat": 9,
+    "lines": [
+      {
+        "text": "GULF TO EUROPE",
+        "color": "yellow",
+        "size": 150
+      },
+      {
+        "text": "BY TRAIN?",
+        "color": "white",
+        "size": 130
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Why Saudi Arabia Wants a Railway Through Syria",
+    "description": "Why does Saudi Arabia want a railway through Syria? On 22 December 2026 the Saudi cabinet approved a railway cooperation memorandum with Syria. Earlier in December, Turkey, Syria and Jordan agreed in Damascus to restore Syrian sections of the Hejaz Railway, the Ottoman line that reached Medina in 1908 and was raided during the Arab Revolt. Joined to Saudi rail, which already reaches the Jordanian border, it could give the Gulf a land route to Europe.\n\nNotes: the line's length is given as about 1,287-1,300 km; journey-time figures vary (about 3-5 days by train vs about 40 before). The ~400 km of track needing work is an estimate by Turkish officials as reported by IntelliNews. The Hormuz remark is one analyst's view (Times of Central Asia). Financing is not settled and no completion date has been set. Map lines and icons are approximate.\n\nSources:\n- Saudi cabinet session, 22 Dec 2026 (INDiplomacy, SPA text): https://indiplomacy.com/2026/12/23/saudi-cabinet-reviews-regional-developments-and-approves-key-economic-and-international-cooperation-agreements/\n- Saudi Press Agency: https://www.spa.gov.sa/en/N2762403\n- The Telegraph via Yahoo News (25 Dec 2026): https://www.yahoo.com/news/world/articles/lawrence-arabia-blew-magnificent-railway-050000192.html\n- Gulf News (3 Dec 2026): https://gulfnews.com/world/mena/jordan-syria-and-turkey-agree-roadmap-for-new-middle-east-trade-and-transport-corridor-1.500769966\n- Yeni Safak / Anadolu (3 Dec 2026): https://en.yenisafak.com/life/turkiye-syria-and-jordan-sign-rail-and-road-deal-3726268\n- Times of Central Asia (10 Dec 2026): https://timesca.com/what-the-hejaz-railway-could-mean-for-kazakhstan-and-central-asia/\n- Khayrion (18 Dec 2026): https://www.khayrion.com/2026/12/18/the-railway-that-could-bring-central-asia-closer-to-the-gulf/\n- IntelliNews via Yahoo Finance (17 Dec 2026): https://finance.yahoo.com/economy/articles/revived-hejaz-railway-could-open-212116322.html\n- Arab News (27 Aug 2026): https://www.arabnews.com/node/2656019/business-economy\n- AramcoWorld (Jul 2026): https://www.aramcoworld.com/articles/2026/ja26/ottoman-era-hijaz-railways-legacy-endures-chugging-toward-revival\n- Wikipedia, Hejaz railway: https://en.wikipedia.org/wiki/Hejaz_railway\n\nMap imagery: NASA Blue Marble / GIBS. Voice: AI-generated (ElevenLabs).\n\n#hejazrailway #saudiarabia #geopolitics",
+    "tags": [
+      "Hejaz Railway",
+      "Saudi Arabia",
+      "Syria",
+      "Jordan",
+      "Turkey",
+      "Saudi Syria railway",
+      "Gulf Europe rail corridor",
+      "Damascus",
+      "Medina",
+      "Lawrence of Arabia",
+      "Strait of Hormuz",
+      "Middle East railway",
+      "geopolitics",
+      "maps explained"
+    ]
+  },
+  "instagram": {
+    "caption": "An Ottoman railway that once ran from Damascus to Medina could come back as a Gulf-to-Europe land route. Here's why Saudi Arabia, Turkey, Syria and Jordan are talking about it.\n\n#hejazrailway #saudiarabia #syria #jordan #geopolitics #maps #geography",
+    "cover_ms": 2200
+  },
+  "facts": [
+    {
+      "claim": "At its session of 22 December 2026 the Saudi cabinet approved a railway cooperation memorandum with Syria",
+      "value": "22",
+      "source": "https://indiplomacy.com/2026/12/23/saudi-cabinet-reviews-regional-developments-and-approves-key-economic-and-international-cooperation-agreements/",
+      "source2": "https://www.yahoo.com/news/world/articles/lawrence-arabia-blew-magnificent-railway-050000192.html"
+    },
+    {
+      "claim": "The Hejaz Railway reached Medina on 1 September 1908 (completed 1908)",
+      "value": "1908",
+      "source": "https://en.wikipedia.org/wiki/Hejaz_railway",
+      "source2": "https://www.aramcoworld.com/articles/2026/ja26/ottoman-era-hijaz-railways-legacy-endures-chugging-toward-revival"
+    },
+    {
+      "claim": "Damascus to Medina section was about 1,300 km (Wikipedia 1,300 km; AramcoWorld 1,287 km; Telegraph ~800 miles)",
+      "value": "1300",
+      "source": "https://en.wikipedia.org/wiki/Hejaz_railway",
+      "source2": "https://www.aramcoworld.com/articles/2026/ja26/ottoman-era-hijaz-railways-legacy-endures-chugging-toward-revival"
+    },
+    {
+      "claim": "Before the railway Damascus-Medina took 40 days; the train cut it to about 5 days (AramcoWorld: as few as 3), i.e. under 1 week",
+      "value": "40",
+      "source": "https://en.wikipedia.org/wiki/Hejaz_railway",
+      "source2": "https://www.aramcoworld.com/articles/2026/ja26/ottoman-era-hijaz-railways-legacy-endures-chugging-toward-revival"
+    },
+    {
+      "claim": "During World War One the line was repeatedly attacked in the Arab Revolt by forces with T. E. Lawrence",
+      "value": "",
+      "source": "https://en.wikipedia.org/wiki/Hejaz_railway",
+      "source2": "https://www.yahoo.com/news/world/articles/lawrence-arabia-blew-magnificent-railway-050000192.html"
+    },
+    {
+      "claim": "The last Hejaz train in what is now Saudi Arabia ran in 1925, about 100 years ago; only stations and embankment remain there",
+      "value": "100",
+      "source": "https://www.aramcoworld.com/articles/2026/ja26/ottoman-era-hijaz-railways-legacy-endures-chugging-toward-revival",
+      "source2": "https://www.yahoo.com/news/world/articles/lawrence-arabia-blew-magnificent-railway-050000192.html"
+    },
+    {
+      "claim": "On 2 December 2026 Turkey, Syria and Jordan signed an agreement in Damascus including restoring Hejaz Railway sections in Syria",
+      "value": "2",
+      "source": "https://en.yenisafak.com/life/turkiye-syria-and-jordan-sign-rail-and-road-deal-3726268",
+      "source2": "https://gulfnews.com/world/mena/jordan-syria-and-turkey-agree-roadmap-for-new-middle-east-trade-and-transport-corridor-1.500769966"
+    },
+    {
+      "claim": "Saudi Arabia's rail network already reaches the Jordanian border at Al-Haditha",
+      "value": "",
+      "source": "https://timesca.com/what-the-hejaz-railway-could-mean-for-kazakhstan-and-central-asia/",
+      "source2": "https://finance.yahoo.com/economy/articles/revived-hejaz-railway-could-open-212116322.html"
+    },
+    {
+      "claim": "The corridor would link the Gulf/Red Sea via Jordan and Syria to Turkish ports and Europe by land; Saudi-Turkey corridor agreements signed 9 June 2026",
+      "value": "",
+      "source": "https://gulfnews.com/world/mena/jordan-syria-and-turkey-agree-roadmap-for-new-middle-east-trade-and-transport-corridor-1.500769966",
+      "source2": "https://en.wikipedia.org/wiki/Hejaz_railway"
+    },
+    {
+      "claim": "Analyst (Ozpinar, Times of Central Asia): this year's Hormuz crisis exposed how vulnerable seaborne trade with the Gulf is",
+      "value": "",
+      "source": "https://timesca.com/what-the-hejaz-railway-could-mean-for-kazakhstan-and-central-asia/",
+      "source2": "https://www.khayrion.com/2026/12/18/the-railway-that-could-bring-central-asia-closer-to-the-gulf/"
+    },
+    {
+      "claim": "Turkish officials say about 400 km of track in Syria and Jordan needs rebuilding or renewal",
+      "value": "400",
+      "source": "https://finance.yahoo.com/economy/articles/revived-hejaz-railway-could-open-212116322.html"
+    },
+    {
+      "claim": "Financing for the full corridor is still open; Saudi Arabia has yet to commit funds",
+      "value": "",
+      "source": "https://timesca.com/what-the-hejaz-railway-could-mean-for-kazakhstan-and-central-asia/",
+      "source2": "https://www.yahoo.com/news/world/articles/lawrence-arabia-blew-magnificent-railway-050000192.html"
+    },
+    {
+      "claim": "The missing link in southern Syria still has to be rebuilt",
+      "value": "",
+      "source": "https://timesca.com/what-the-hejaz-railway-could-mean-for-kazakhstan-and-central-asia/",
+      "source2": "https://www.khayrion.com/2026/12/18/the-railway-that-could-bring-central-asia-closer-to-the-gulf/"
+    }
+  ],
+  "sources": [
+    "https://www.yahoo.com/news/world/articles/lawrence-arabia-blew-magnificent-railway-050000192.html",
+    "https://indiplomacy.com/2026/12/23/saudi-cabinet-reviews-regional-developments-and-approves-key-economic-and-international-cooperation-agreements/",
+    "https://gulfnews.com/world/mena/jordan-syria-and-turkey-agree-roadmap-for-new-middle-east-trade-and-transport-corridor-1.500769966",
+    "https://en.yenisafak.com/life/turkiye-syria-and-jordan-sign-rail-and-road-deal-3726268",
+    "https://timesca.com/what-the-hejaz-railway-could-mean-for-kazakhstan-and-central-asia/",
+    "https://www.khayrion.com/2026/12/18/the-railway-that-could-bring-central-asia-closer-to-the-gulf/",
+    "https://finance.yahoo.com/economy/articles/revived-hejaz-railway-could-open-212116322.html",
+    "https://www.arabnews.com/node/2656019/business-economy",
+    "https://www.aramcoworld.com/articles/2026/ja26/ottoman-era-hijaz-railways-legacy-endures-chugging-toward-revival",
+    "https://en.wikipedia.org/wiki/Hejaz_railway",
+    "https://www.spa.gov.sa/en/N2762403"
+  ]
+}
